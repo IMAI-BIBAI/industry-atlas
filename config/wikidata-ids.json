@@ -1,0 +1,198 @@
+{
+  "c-000001": {
+    "nameEn": "NVIDIA",
+    "qid": "Q182477",
+    "matchMethod": "ticker",
+    "note": "ticker NVDA @ Nasdaq"
+  },
+  "c-000002": {
+    "nameEn": "Advanced Micro Devices",
+    "qid": "Q128896",
+    "matchMethod": "ticker",
+    "note": "ticker AMD @ Nasdaq"
+  },
+  "c-000003": {
+    "nameEn": "Qualcomm",
+    "qid": "Q544847",
+    "matchMethod": "ticker",
+    "note": "ticker QCOM @ Nasdaq"
+  },
+  "c-000004": {
+    "nameEn": "Broadcom",
+    "qid": "Q555925",
+    "matchMethod": "ticker",
+    "note": "ticker AVGO @ Nasdaq"
+  },
+  "c-000005": {
+    "nameEn": "MediaTek",
+    "qid": "Q699848",
+    "matchMethod": "ticker",
+    "note": "ticker 2454 @ Taiwan Stock Exchange"
+  },
+  "c-000006": {
+    "nameEn": "Taiwan Semiconductor Manufacturing",
+    "qid": "Q713418",
+    "matchMethod": "ticker",
+    "note": "ticker 2330 @ Taiwan Stock Exchange"
+  },
+  "c-000007": {
+    "nameEn": "GlobalFoundries",
+    "qid": "Q691592",
+    "matchMethod": "ticker",
+    "note": "ticker GFS @ Nasdaq"
+  },
+  "c-000008": {
+    "nameEn": "United Microelectronics",
+    "qid": "Q143616",
+    "matchMethod": "ticker",
+    "note": "ticker 2303 @ Taiwan Stock Exchange"
+  },
+  "c-000009": {
+    "nameEn": "Semiconductor Manufacturing International",
+    "qid": "Q648533",
+    "matchMethod": "ticker",
+    "note": "ticker 688981 @ Shanghai Stock Exchange"
+  },
+  "c-000010": {
+    "nameEn": "Intel",
+    "qid": "Q248",
+    "matchMethod": "ticker",
+    "note": "ticker INTC @ Nasdaq"
+  },
+  "c-000011": {
+    "nameEn": "Samsung Electronics",
+    "qid": "Q20718",
+    "matchMethod": "name",
+    "note": "名前検索の結果を目視で確認（2026-12-08）"
+  },
+  "c-000012": {
+    "nameEn": "Infineon Technologies",
+    "qid": "Q311394",
+    "matchMethod": "ticker",
+    "note": "ticker IFX @ Frankfurt Stock Exchange"
+  },
+  "c-000013": {
+    "nameEn": "Renesas Electronics",
+    "qid": "Q1196269",
+    "matchMethod": "ticker",
+    "note": "ticker 6723 @ Tokyo Stock Exchange"
+  },
+  "c-000014": {
+    "nameEn": "ROHM",
+    "qid": "Q1192667",
+    "matchMethod": "ticker",
+    "note": "ticker 6963 @ Tokyo Stock Exchange"
+  },
+  "c-000015": {
+    "nameEn": "SK hynix",
+    "qid": "Q370719",
+    "matchMethod": "name",
+    "note": "名前検索の結果を目視で確認（2026-12-08）"
+  },
+  "c-000016": {
+    "nameEn": "Micron Technology",
+    "qid": "Q1197548",
+    "matchMethod": "ticker",
+    "note": "ticker MU @ Nasdaq"
+  },
+  "c-000017": {
+    "nameEn": "Kioxia Holdings",
+    "qid": "Q28840043",
+    "matchMethod": "ticker",
+    "note": "ticker 285A @ Tokyo Stock Exchange"
+  },
+  "c-000018": {
+    "nameEn": "ASML Holding",
+    "qid": "Q297879",
+    "matchMethod": "ticker",
+    "note": "ticker ASML @ Nasdaq"
+  },
+  "c-000019": {
+    "nameEn": "Tokyo Electron",
+    "qid": "Q1351484",
+    "matchMethod": "ticker",
+    "note": "ticker 8035 @ Tokyo Stock Exchange"
+  },
+  "c-000020": {
+    "nameEn": "Applied Materials",
+    "qid": "Q621610",
+    "matchMethod": "ticker",
+    "note": "ticker AMAT @ Nasdaq"
+  },
+  "c-000021": {
+    "nameEn": "Lam Research",
+    "qid": "Q1342041",
+    "matchMethod": "ticker",
+    "note": "ticker LRCX @ Nasdaq"
+  },
+  "c-000022": {
+    "nameEn": "KLA",
+    "qid": "Q624649",
+    "matchMethod": "ticker",
+    "note": "ticker KLAC @ Nasdaq"
+  },
+  "c-000023": {
+    "nameEn": "Advantest",
+    "qid": "Q2722179",
+    "matchMethod": "ticker",
+    "note": "ticker 6857 @ Tokyo Stock Exchange"
+  },
+  "c-000024": {
+    "nameEn": "Lasertec",
+    "qid": "Q97310182",
+    "matchMethod": "name",
+    "note": "名前検索の結果を目視で確認（2026-12-08）"
+  },
+  "c-000025": {
+    "nameEn": "Shin-Etsu Chemical",
+    "qid": "Q904284",
+    "matchMethod": "ticker",
+    "note": "ticker 4063 @ Tokyo Stock Exchange"
+  },
+  "c-000026": {
+    "nameEn": "SUMCO",
+    "qid": "Q2208172",
+    "matchMethod": "ticker",
+    "note": "ticker 3436 @ Tokyo Stock Exchange"
+  },
+  "c-000027": {
+    "nameEn": "JSR",
+    "qid": null,
+    "reason": "名前検索で別の項目（Jonathan's Space Report）に一致したため使わない"
+  },
+  "c-000028": {
+    "nameEn": "Tokyo Ohka Kogyo",
+    "qid": "Q11524851",
+    "matchMethod": "name",
+    "note": "名前検索の結果を目視で確認（2026-12-08）"
+  },
+  "c-000029": {
+    "nameEn": "Resonac Holdings",
+    "qid": "Q905412",
+    "matchMethod": "ticker",
+    "note": "ticker 4004 @ Tokyo Stock Exchange"
+  },
+  "c-000030": {
+    "nameEn": "Synopsys",
+    "qid": "Q2303478",
+    "matchMethod": "ticker",
+    "note": "ticker SNPS @ Nasdaq"
+  },
+  "c-000031": {
+    "nameEn": "Cadence Design Systems",
+    "qid": "Q608776",
+    "matchMethod": "ticker",
+    "note": "ticker CDNS @ Nasdaq"
+  },
+  "c-000032": {
+    "nameEn": "Siemens EDA",
+    "qid": null,
+    "reason": "名前検索で旧社名の項目（Mentor Graphics）に一致。同一組織か未確認のため使わない"
+  },
+  "c-000033": {
+    "nameEn": "Arm Holdings",
+    "qid": "Q296782",
+    "matchMethod": "ticker",
+    "note": "ticker ARM @ Nasdaq"
+  }
+}

@@ -1,0 +1,3 @@
+# データ収集（scripts/pipeline）に要るものだけ。GitHub Actions はこれを入れる。
+# 第0段階の取得テスト（scripts/feasibility）は、ルートの requirements.txt を使う。
+requests>=2.32

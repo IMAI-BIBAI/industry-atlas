@@ -1,0 +1,23 @@
+{
+  "sourceId": "src-wikidata",
+  "provider": "Wikidata",
+  "regionJa": "世界",
+  "documentUrl": "https://www.wikidata.org/",
+  "apiUrl": "https://query.wikidata.org/",
+  "licenseId": "CC0-1.0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "free": true,
+  "apiKeyRequired": false,
+  "accessLimitJa": "問い合わせ1回60秒まで。混雑時は待つ",
+  "autoFetch": "auto",
+  "modificationAllowed": true,
+  "redistributionStatus": "allowed",
+  "attributionJa": "不要（CC0）。画面には取得元として表示する",
+  "itemsJa": "企業の基本情報・財務の登録値・関係性・国名の日本語",
+  "updateFrequencyJa": "随時（誰でも編集できる）",
+  "checkedAt": "2026-12-08",
+  "adoption": "adopted",
+  "noteJa": "誰でも編集できる百科事典型のデータベース。財務・従業員数は登録された時点の値で、決算書から直接取得した値ではない。",
+  "retrievedAt": "2026-12-09",
+  "modified": false
+}

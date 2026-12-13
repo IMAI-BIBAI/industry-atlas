@@ -1,0 +1,23 @@
+{
+  "sourceId": "src-oecd",
+  "provider": "OECD STAN 産業構造分析データベース（2025年版）",
+  "regionJa": "OECD 加盟国など約40か国",
+  "documentUrl": "https://www.oecd.org/en/data/datasets/structural-analysis-stan-database.html",
+  "apiUrl": "https://www.oecd.org/en/data/insights/data-explainers/2024/09/api.html",
+  "licenseId": "CC-BY-4.0",
+  "licenseUrl": "https://www.oecd.org/en/about/terms-conditions.html",
+  "free": true,
+  "apiKeyRequired": false,
+  "accessLimitJa": "1時間60回まで",
+  "autoFetch": "auto",
+  "modificationAllowed": true,
+  "redistributionStatus": "allowed",
+  "attributionJa": "「出典：OECD STAN Database」を表示。換算した場合はその旨を書く",
+  "itemsJa": "産業別（ISIC 第4版）の生産額・付加価値・就業者数",
+  "updateFrequencyJa": "年1回程度",
+  "checkedAt": "2026-12-09",
+  "adoption": "adopted",
+  "noteJa": "2024年7月以降、OECD のデータは原則 CC BY 4.0。中国・台湾は収録されていない。",
+  "retrievedAt": "2026-12-09",
+  "modified": true
+}

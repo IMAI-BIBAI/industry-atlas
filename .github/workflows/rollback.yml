@@ -1,0 +1,88 @@
+name: データのロールバック
+
+# 第8段階。公開中のデータを、前の更新のタグ（data-年月日-時分）の状態に戻して公開し直す。
+# タグの一覧：リポジトリの「Code → Tags」。戻した記録は公開サイトの「更新履歴」に残る。
+# 注意：原因（取得元の不具合など）を直さないと、次の定期更新で同じデータがまた公開されることがある。
+#       取得元を止めるには、データ用リポジトリの status/sources.json で "stopped": true にする（docs/github-setup.md）。
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: '戻す先のタグ（例 data-20270105-0330）'
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+concurrency:
+  group: data-update
+  cancel-in-progress: false
+
+jobs:
+  rollback:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+    env:
+      TAG: ${{ inputs.tag }}
+      IA_TRIGGER: rollback
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: タグの確認
+        run: |
+          if ! [[ "$TAG" =~ ^data-[0-9]{8}-[0-9]{4}$ ]]; then echo "::error::タグの形が違います（data-年月日-時分）"; exit 1; fi
+          git rev-parse -q --verify "refs/tags/$TAG" >/dev/null || { echo "::error::タグ $TAG がありません"; exit 1; }
+
+      - name: 公開用データをタグの状態に戻す
+        run: |
+          git rm -r -q public/data
+          git checkout "$TAG" -- public/data
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -q -r scripts/pipeline/requirements.txt
+      - run: python scripts/pipeline/rollback.py --record "$TAG"
+      - run: python scripts/pipeline/validate_public.py
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      - run: python scripts/pipeline/validate_public.py --also dist
+
+      - name: コミット
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A public/data
+          git commit -q -m "公開データを ${TAG} に戻す"
+          git push -q origin "HEAD:$GITHUB_REF_NAME"
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  deploy:
+    needs: rollback
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    concurrency:
+      group: pages
+      cancel-in-progress: false
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

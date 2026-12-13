@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "0.1",
+  "dataVersion": "20261209",
+  "generatedAt": "2026-12-09",
+  "dataAsOf": "2026-12",
+  "updateIntervalJa": "約3か月ごと",
+  "nextUpdatePlanned": "2027-03",
+  "dataStatus": "sample",
+  "noticeJa": "企業名・国・上場情報・分野は手入力の見本（出典確認前）。設立年・所在地・公式サイト・概要・財務の登録値・従業員数は Wikidata（CC0）、登記上の法人名・LEI・親会社は GLEIF（CC0）、国別の経済指標は World Bank（CC BY 4.0）、国別の産業規模は OECD STAN（CC BY 4.0）から取得。決算書の財務（EDINET・SEC）は取得元の登録後に対応。世界市場規模・市場シェアは、再配布できる統計が無いため未取得です。",
+  "sources": [
+    "src-wikidata",
+    "src-gleif",
+    "src-fed-g5a",
+    "src-worldbank",
+    "src-oecd"
+  ],
+  "industries": [
+    {
+      "industryId": "semiconductor",
+      "updatedAt": "2026-12-09",
+      "dataStatus": "sample"
+    }
+  ],
+  "generatedBy": "manual",
+  "updatesPath": "updates/history.json"
+}

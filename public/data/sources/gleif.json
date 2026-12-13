@@ -1,0 +1,23 @@
+{
+  "sourceId": "src-gleif",
+  "provider": "GLEIF（Global Legal Entity Identifier Foundation）",
+  "regionJa": "世界",
+  "documentUrl": "https://www.gleif.org/",
+  "apiUrl": "https://api.gleif.org/api/v1/",
+  "licenseId": "CC0-1.0",
+  "licenseUrl": "https://www.gleif.org/en/meta/lei-data-terms-of-use",
+  "free": true,
+  "apiKeyRequired": false,
+  "accessLimitJa": "1分60回まで",
+  "autoFetch": "auto",
+  "modificationAllowed": true,
+  "redistributionStatus": "allowed",
+  "attributionJa": "不要（CC0）",
+  "itemsJa": "登記上の法人名・LEI・所在地・会計上の親会社",
+  "updateFrequencyJa": "毎日",
+  "checkedAt": "2026-12-08",
+  "adoption": "adopted",
+  "noteJa": "法人識別子（LEI）の公式データベース。登記上の法人名・所在地・会計上の親会社を各法人が届け出たもの。",
+  "retrievedAt": "2026-12-09",
+  "modified": false
+}

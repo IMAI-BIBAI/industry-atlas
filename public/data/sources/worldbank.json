@@ -1,0 +1,23 @@
+{
+  "sourceId": "src-worldbank",
+  "provider": "World Bank 世界開発指標（WDI）",
+  "regionJa": "世界",
+  "documentUrl": "https://data.worldbank.org/",
+  "apiUrl": "https://datahelpdesk.worldbank.org/knowledgebase/articles/889392",
+  "licenseId": "CC-BY-4.0",
+  "licenseUrl": "https://www.worldbank.org/en/about/legal/terms-of-use-for-datasets",
+  "free": true,
+  "apiKeyRequired": false,
+  "accessLimitJa": "公表なし（間隔をあけて取得）",
+  "autoFetch": "auto",
+  "modificationAllowed": true,
+  "redistributionStatus": "allowed",
+  "attributionJa": "「出典：World Bank, World Development Indicators」と指標名を表示。換算・割合の計算をした場合はその旨を書く",
+  "itemsJa": "GDP・製造業付加価値・ハイテク輸出・ICT 財の輸出入割合・公定為替レート（約200か国）",
+  "updateFrequencyJa": "年数回",
+  "checkedAt": "2026-12-09",
+  "adoption": "adopted",
+  "noteJa": "台湾は収録されていない。ハイテク輸出・ICT 財の値の元データは国連 Comtrade・UNCTAD（World Bank が集計・加工したもの）。",
+  "retrievedAt": "2026-12-09",
+  "modified": true
+}

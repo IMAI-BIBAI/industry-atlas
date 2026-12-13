@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="世界の産業構造・主要企業・企業間の関係を地図で調べる Industry Atlas（世界の業界地図）" />
+    <title>Industry Atlas｜世界の業界地図</title>
+    <script>
+      // 表示モードを画面が出る前に決める（ちらつき防止）。保存した選択 → 端末の設定 の順。
+      (function () {
+        var t = null;
+        try { t = localStorage.getItem('ia-theme'); } catch (e) {}
+        if (location.hash.indexOf('theme=dark') >= 0) t = 'dark';
+        if (location.hash.indexOf('theme=light') >= 0) t = 'light';
+        if (!t) t = window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        if (t === 'dark') document.documentElement.classList.add('dark');
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

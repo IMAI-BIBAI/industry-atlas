@@ -1,0 +1,57 @@
+{
+  "industryId": "semiconductor",
+  "layoutVersion": "0.1",
+  "groups": [
+    { "groupId": "eda-ip", "col": 0, "row": 0, "cols": 2 },
+    { "groupId": "design", "col": 1, "row": 0, "cols": 2 },
+    { "groupId": "foundry", "col": 2, "row": 0, "cols": 2 },
+    { "groupId": "idm", "col": 3, "row": 0, "cols": 2 },
+    { "groupId": "materials", "col": 0, "row": 1, "cols": 2 },
+    { "groupId": "equipment", "col": 1, "row": 1, "cols": 2 },
+    { "groupId": "inspection", "col": 2, "row": 1, "cols": 2 },
+    { "groupId": "memory", "col": 3, "row": 1, "cols": 2 }
+  ],
+  "nodes": [
+    { "nodeId": "n-arm", "groupId": "eda-ip", "companyId": "c-000033", "order": 1, "locked": false },
+    { "nodeId": "n-snps", "groupId": "eda-ip", "companyId": "c-000030", "order": 2, "locked": false },
+    { "nodeId": "n-cdns", "groupId": "eda-ip", "companyId": "c-000031", "order": 3, "locked": false },
+    { "nodeId": "n-seda", "groupId": "eda-ip", "companyId": "c-000032", "order": 4, "locked": false },
+
+    { "nodeId": "n-nvda", "groupId": "design", "companyId": "c-000001", "order": 2, "locked": false },
+    { "nodeId": "n-amd", "groupId": "design", "companyId": "c-000002", "order": 1, "locked": false },
+    { "nodeId": "n-qcom", "groupId": "design", "companyId": "c-000003", "order": 3, "locked": false },
+    { "nodeId": "n-avgo", "groupId": "design", "companyId": "c-000004", "order": 4, "locked": false },
+    { "nodeId": "n-mtk", "groupId": "design", "companyId": "c-000005", "order": 5, "locked": false },
+
+    { "nodeId": "n-tsmc", "groupId": "foundry", "companyId": "c-000006", "order": 1, "locked": false },
+    { "nodeId": "n-gfs", "groupId": "foundry", "companyId": "c-000007", "order": 2, "locked": false },
+    { "nodeId": "n-umc", "groupId": "foundry", "companyId": "c-000008", "order": 3, "locked": false },
+    { "nodeId": "n-smic", "groupId": "foundry", "companyId": "c-000009", "order": 4, "locked": false },
+
+    { "nodeId": "n-intc", "groupId": "idm", "companyId": "c-000010", "order": 1, "locked": false },
+    { "nodeId": "n-sec-idm", "groupId": "idm", "companyId": "c-000011", "order": 2, "locked": false },
+    { "nodeId": "n-ifx", "groupId": "idm", "companyId": "c-000012", "order": 3, "locked": false },
+    { "nodeId": "n-rnss", "groupId": "idm", "companyId": "c-000013", "order": 4, "locked": false },
+    { "nodeId": "n-rohm", "groupId": "idm", "companyId": "c-000014", "order": 5, "locked": false },
+
+    { "nodeId": "n-shinetsu", "groupId": "materials", "companyId": "c-000025", "order": 1, "locked": false },
+    { "nodeId": "n-sumco", "groupId": "materials", "companyId": "c-000026", "order": 2, "locked": false },
+    { "nodeId": "n-jsr", "groupId": "materials", "companyId": "c-000027", "order": 3, "locked": false },
+    { "nodeId": "n-tok", "groupId": "materials", "companyId": "c-000028", "order": 4, "locked": false },
+    { "nodeId": "n-resonac", "groupId": "materials", "companyId": "c-000029", "order": 5, "locked": false },
+
+    { "nodeId": "n-asml", "groupId": "equipment", "companyId": "c-000018", "order": 1, "locked": false },
+    { "nodeId": "n-tel", "groupId": "equipment", "companyId": "c-000019", "order": 2, "locked": false },
+    { "nodeId": "n-amat", "groupId": "equipment", "companyId": "c-000020", "order": 3, "locked": false },
+    { "nodeId": "n-lrcx", "groupId": "equipment", "companyId": "c-000021", "order": 4, "locked": false },
+
+    { "nodeId": "n-klac", "groupId": "inspection", "companyId": "c-000022", "order": 1, "locked": false },
+    { "nodeId": "n-advantest", "groupId": "inspection", "companyId": "c-000023", "order": 2, "locked": false },
+    { "nodeId": "n-lasertec", "groupId": "inspection", "companyId": "c-000024", "order": 3, "locked": false },
+
+    { "nodeId": "n-sec-mem", "groupId": "memory", "companyId": "c-000011", "order": 1, "locked": false },
+    { "nodeId": "n-skh", "groupId": "memory", "companyId": "c-000015", "order": 2, "locked": false },
+    { "nodeId": "n-mu", "groupId": "memory", "companyId": "c-000016", "order": 3, "locked": false },
+    { "nodeId": "n-kioxia", "groupId": "memory", "companyId": "c-000017", "order": 4, "locked": false }
+  ]
+}

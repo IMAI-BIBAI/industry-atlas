@@ -1,0 +1,103 @@
+{
+  "noteJa": "第7段階の統計の設定。国別の共通指標（World Bank）と、業界ごとの産業統計（OECD STAN の産業分類）・参考リンク。定義の日本語は取得元の定義を訳した固定文（自動翻訳ではない）。",
+  "worldBankIndicators": [
+    {
+      "id": "NY.GDP.MKTP.CD",
+      "labelJa": "GDP（国内総生産）",
+      "shortJa": "GDP",
+      "unit": "USD",
+      "definitionJa": "その国の中で1年間に生み出された付加価値の合計。名目（その年の価格）を、その年の為替レートで米ドルにしたもの。",
+      "worldShare": true
+    },
+    {
+      "id": "NV.IND.MANF.CD",
+      "labelJa": "製造業の付加価値",
+      "shortJa": "製造業付加価値",
+      "unit": "USD",
+      "definitionJa": "製造業（国際標準産業分類 ISIC の大分類 C）が1年間に生み出した付加価値。売上高ではなく、売上から原材料などの中間投入を引いたもの。名目・米ドル。",
+      "worldShare": true
+    },
+    {
+      "id": "NV.IND.MANF.ZS",
+      "labelJa": "製造業の付加価値（GDP に占める割合）",
+      "shortJa": "製造業の GDP 比",
+      "unit": "%",
+      "definitionJa": "製造業の付加価値が GDP に占める割合。"
+    },
+    {
+      "id": "TX.VAL.TECH.CD",
+      "labelJa": "ハイテク製品の輸出額",
+      "shortJa": "ハイテク輸出",
+      "unit": "USD",
+      "definitionJa": "研究開発の比重が高い製品（航空宇宙・コンピュータ・医薬品・科学機器・電気機械など）の輸出額。半導体だけの金額ではない。名目・米ドル。",
+      "worldShare": true,
+      "originJa": "元データは国連 Comtrade（World Bank WITS で集計）"
+    },
+    {
+      "id": "TX.VAL.ICTG.ZS.UN",
+      "labelJa": "ICT 財の輸出割合",
+      "shortJa": "ICT 財の輸出割合",
+      "unit": "%",
+      "definitionJa": "財（モノ）の輸出額のうち、ICT 財（コンピュータ・通信機器・電子部品など。半導体を含む）が占める割合。",
+      "originJa": "元データは UNCTAD・国連 Comtrade"
+    },
+    {
+      "id": "TM.VAL.ICTG.ZS.UN",
+      "labelJa": "ICT 財の輸入割合",
+      "shortJa": "ICT 財の輸入割合",
+      "unit": "%",
+      "definitionJa": "財（モノ）の輸入額のうち、ICT 財（コンピュータ・通信機器・電子部品など。半導体を含む）が占める割合。",
+      "originJa": "元データは UNCTAD・国連 Comtrade"
+    },
+    {
+      "id": "PA.NUS.FCRF",
+      "labelJa": "公定為替レート（年平均、1米ドルあたりの自国通貨）",
+      "shortJa": "為替レート",
+      "unit": "LCU",
+      "definitionJa": "各国の通貨当局が定めた為替レートの年平均。OECD STAN の自国通貨の金額を米ドル・円に換算するときだけ使う（地図・比較の指標には出さない）。",
+      "fxOnly": true
+    }
+  ],
+  "oecdStanMeasures": [
+    {
+      "id": "P1",
+      "labelJa": "生産額",
+      "definitionJa": "その産業が1年間に生産した財・サービスの価値（産出額）。売上高に近いが、在庫の増減などを含む。名目・その国の通貨。"
+    },
+    {
+      "id": "B1G",
+      "labelJa": "付加価値",
+      "definitionJa": "生産額から原材料などの中間投入を引いた、その産業が新たに生み出した価値。名目・その国の通貨。"
+    },
+    {
+      "id": "EMP",
+      "labelJa": "就業者数",
+      "definitionJa": "その産業で働く人の数（自営業者を含む）。"
+    }
+  ],
+  "industries": {
+    "semiconductor": {
+      "isic": "C26",
+      "isicLabelJa": "コンピュータ・電子製品・光学製品の製造業（ISIC 第4版 C26）",
+      "isicNoteJa": "半導体だけの統計ではありません。電子部品（半導体を含む）・コンピュータ・通信機器・家電・計測機器・光学機器の製造をまとめた産業の値です。半導体の製造装置（C28）・材料（C20 など）は含みません。",
+      "marketSizeStatus": "国際的な半導体市場の統計（WSTS など）は、転載に取得元の書面の許可が必要なため、数値は載せていません。下の公式発表で確認できます。",
+      "referenceLinks": [
+        {
+          "labelJa": "WSTS（世界半導体市場統計）の公式発表",
+          "url": "https://www.wsts.org/76/Recent-News-Release",
+          "noteJa": "世界の半導体市場の規模と予測。転載には WSTS の書面の許可が必要。"
+        },
+        {
+          "labelJa": "SIA（米国半導体工業会）の世界売上高の発表",
+          "url": "https://www.semiconductors.org/news-events/latest-news/",
+          "noteJa": "WSTS の値を使った月ごとの世界売上高。利用条件は未確認のため数値は載せていません。"
+        },
+        {
+          "labelJa": "経済産業省 生産動態統計（電子部品・デバイス）",
+          "url": "https://www.meti.go.jp/statistics/tyo/seidou/",
+          "noteJa": "日本国内の集積回路などの生産数量・金額。利用条件の確認がまだのため、数値は載せていません（確認後、管理ツールの「統計」から登録できます）。"
+        }
+      ]
+    }
+  }
+}

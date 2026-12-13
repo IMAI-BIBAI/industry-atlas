@@ -1,0 +1,10 @@
+[
+  { "code": "JP", "nameJa": "日本", "region": "asia" },
+  { "code": "US", "nameJa": "米国", "region": "americas" },
+  { "code": "TW", "nameJa": "台湾", "region": "asia" },
+  { "code": "KR", "nameJa": "韓国", "region": "asia" },
+  { "code": "CN", "nameJa": "中国", "region": "asia" },
+  { "code": "NL", "nameJa": "オランダ", "region": "europe" },
+  { "code": "DE", "nameJa": "ドイツ", "region": "europe" },
+  { "code": "GB", "nameJa": "英国", "region": "europe" }
+]

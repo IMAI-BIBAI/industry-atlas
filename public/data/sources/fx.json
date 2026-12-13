@@ -1,0 +1,23 @@
+{
+  "sourceId": "src-fed-g5a",
+  "provider": "米国連邦準備制度理事会（FRB）G.5A 為替レート（年平均）",
+  "regionJa": "米国",
+  "documentUrl": "https://www.federalreserve.gov/releases/g5a/",
+  "apiUrl": null,
+  "licenseId": "US-Gov-Public-Domain",
+  "licenseUrl": "https://www.federalreserve.gov/disclaimer.htm",
+  "free": true,
+  "apiKeyRequired": false,
+  "accessLimitJa": "特になし",
+  "autoFetch": "auto",
+  "modificationAllowed": true,
+  "redistributionStatus": "allowed",
+  "attributionJa": "取得元として表示する",
+  "itemsJa": "主要23通貨の年平均レート",
+  "updateFrequencyJa": "毎年1月",
+  "checkedAt": "2026-12-08",
+  "adoption": "adopted",
+  "noteJa": "1年間の平均為替レート（1米ドルあたりの各通貨）。企業の財務の通貨換算はこのレートで行い、元の通貨の値もあわせて表示する。",
+  "retrievedAt": "2026-12-09",
+  "modified": false
+}

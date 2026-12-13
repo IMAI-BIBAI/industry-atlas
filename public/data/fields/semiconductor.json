@@ -1,0 +1,407 @@
+{
+  "industryId": "semiconductor",
+  "dataStatus": "sample",
+  "noteJa": "分野の中の小分類と企業の振り分けは、表示確認用の見本（手入力）です。1社が複数の小分類に入ることがあります。",
+  "fields": [
+    {
+      "groupId": "eda-ip",
+      "subgroups": [
+        {
+          "subgroupId": "eda",
+          "nameJa": "EDA（設計ソフト）",
+          "nameEn": "EDA Tools",
+          "descriptionJa": "半導体の回路設計・検証に使うソフトウェア。",
+          "companyIds": [
+            "c-000030",
+            "c-000031",
+            "c-000032"
+          ]
+        },
+        {
+          "subgroupId": "ip",
+          "nameJa": "設計IP",
+          "nameEn": "Semiconductor IP",
+          "descriptionJa": "CPUコアなど、他社が設計に組み込む回路設計を提供する。",
+          "companyIds": [
+            "c-000033",
+            "c-000030"
+          ]
+        }
+      ],
+      "explainJa": "半導体の回路はとても複雑で、人の手だけでは設計できません。回路の設計・検証に使う専用ソフト（EDA）と、CPUコアなど他社が自分の設計に組み込める回路の設計データ（IP）を提供する分野です。",
+      "roleJa": "半導体づくりの最初の段階である「設計」を、道具と部品の面から支えます。",
+      "exampleJa": "スマートフォンのCPUの多くは、Arm が提供する設計（IP）をもとに作られています。",
+      "terms": [
+        {
+          "term": "EDA",
+          "descJa": "Electronic Design Automation の略。回路の設計や動作の検証を自動化するソフトウェア。"
+        },
+        {
+          "term": "IP（設計IP）",
+          "descJa": "再利用できる回路の設計データ。使用料（ライセンス料・ロイヤルティ）を受け取って提供する。"
+        }
+      ]
+    },
+    {
+      "groupId": "design",
+      "subgroups": [
+        {
+          "subgroupId": "gpu-cpu",
+          "nameJa": "GPU・CPU",
+          "nameEn": "GPU & CPU",
+          "descriptionJa": "画像処理・AI向けのGPU、パソコン・サーバー向けのCPU。",
+          "companyIds": [
+            "c-000001",
+            "c-000002"
+          ]
+        },
+        {
+          "subgroupId": "mobile-soc",
+          "nameJa": "スマートフォン向けSoC",
+          "nameEn": "Mobile SoC",
+          "descriptionJa": "スマートフォンの頭脳となる半導体。",
+          "companyIds": [
+            "c-000003",
+            "c-000005"
+          ]
+        },
+        {
+          "subgroupId": "network-asic",
+          "nameJa": "通信・カスタムASIC",
+          "nameEn": "Networking & Custom ASIC",
+          "descriptionJa": "通信機器向け半導体や、顧客ごとの専用半導体。",
+          "companyIds": [
+            "c-000004"
+          ]
+        }
+      ],
+      "explainJa": "自社では工場を持たず、半導体の企画・設計と販売に集中する会社の分野です（ファブレス）。できあがった設計データをもとに、製造はファウンドリーに委託します。",
+      "roleJa": "どんな半導体を作るかを決めて設計し、製品として販売します。製造は外部に任せます。",
+      "exampleJa": "パソコンやAI用サーバーのGPU、スマートフォンの頭脳にあたるSoC、通信機器の半導体など。",
+      "terms": [
+        {
+          "term": "ファブレス",
+          "descJa": "工場（fab）を持たない（less）こと。設計と販売に特化した事業形態。"
+        },
+        {
+          "term": "GPU",
+          "descJa": "画像処理や、AIの大量の計算を並行して行うのが得意な半導体。"
+        },
+        {
+          "term": "SoC",
+          "descJa": "System on a Chip の略。CPU・通信・画像処理などを1つのチップにまとめたもの。"
+        },
+        {
+          "term": "ASIC",
+          "descJa": "特定の用途・顧客のために作る専用の半導体。"
+        }
+      ]
+    },
+    {
+      "groupId": "foundry",
+      "subgroups": [
+        {
+          "subgroupId": "foundry-tw",
+          "nameJa": "台湾",
+          "nameEn": "Taiwan",
+          "descriptionJa": "本社が台湾のファウンドリー。",
+          "companyIds": [
+            "c-000006",
+            "c-000008"
+          ]
+        },
+        {
+          "subgroupId": "foundry-us",
+          "nameJa": "米国",
+          "nameEn": "United States",
+          "descriptionJa": "本社が米国のファウンドリー。",
+          "companyIds": [
+            "c-000007"
+          ]
+        },
+        {
+          "subgroupId": "foundry-cn",
+          "nameJa": "中国",
+          "nameEn": "China",
+          "descriptionJa": "本社が中国のファウンドリー。",
+          "companyIds": [
+            "c-000009"
+          ]
+        }
+      ],
+      "explainJa": "他社が設計した半導体を、注文を受けて製造する分野です。最先端の工場には巨額の投資が必要なため、製造を専門にして多くの顧客から受注します。",
+      "roleJa": "設計データを受け取り、ウエハーの上に回路を作り込む「製造」を担います。",
+      "exampleJa": "ファブレス企業が設計したGPUやスマートフォン向けSoCの多くは、ファウンドリーで作られています。",
+      "terms": [
+        {
+          "term": "ファウンドリー",
+          "descJa": "半導体の製造を受託する会社、またはその事業形態。"
+        },
+        {
+          "term": "ウエハー",
+          "descJa": "回路を作り込む円盤状のシリコンの板。1枚から多数のチップが作られる。"
+        },
+        {
+          "term": "プロセスノード（○nm）",
+          "descJa": "回路の微細さの世代を表す呼び名。数字が小さいほど先端とされる。"
+        }
+      ]
+    },
+    {
+      "groupId": "idm",
+      "subgroups": [
+        {
+          "subgroupId": "idm-logic",
+          "nameJa": "CPU・総合",
+          "nameEn": "Logic & Diversified",
+          "descriptionJa": "CPUやメモリーなど幅広い半導体を自社で設計・製造する。",
+          "companyIds": [
+            "c-000010",
+            "c-000011"
+          ]
+        },
+        {
+          "subgroupId": "idm-power",
+          "nameJa": "パワー・車載・マイコン",
+          "nameEn": "Power, Automotive & MCU",
+          "descriptionJa": "電力制御用のパワー半導体、車載向け半導体、マイコン。",
+          "companyIds": [
+            "c-000012",
+            "c-000013",
+            "c-000014"
+          ]
+        }
+      ],
+      "explainJa": "設計から製造・販売までを自社で一貫して行う会社の分野です（垂直統合型）。製造技術と設計の結びつきが強い、パワー半導体やマイコンなどで多く見られる形です。",
+      "roleJa": "設計・製造・販売を1社で担います。自社工場を持ちつつ、一部を外部に委託する会社もあります。",
+      "exampleJa": "電気自動車のモーター制御に使うパワー半導体、家電や自動車に入るマイコン、パソコンのCPUなど。",
+      "terms": [
+        {
+          "term": "IDM",
+          "descJa": "Integrated Device Manufacturer の略。設計から製造までを自社で行う半導体メーカー。"
+        },
+        {
+          "term": "パワー半導体",
+          "descJa": "電気の変換や制御（電圧を変える、電流を切り替えるなど）を行う半導体。"
+        },
+        {
+          "term": "マイコン",
+          "descJa": "機器を制御するための小さなコンピューターを1つのチップにしたもの。"
+        }
+      ]
+    },
+    {
+      "groupId": "materials",
+      "subgroups": [
+        {
+          "subgroupId": "wafer",
+          "nameJa": "シリコンウエハー",
+          "nameEn": "Silicon Wafers",
+          "descriptionJa": "半導体の土台となる円盤状のシリコン基板。",
+          "companyIds": [
+            "c-000025",
+            "c-000026"
+          ]
+        },
+        {
+          "subgroupId": "resist",
+          "nameJa": "フォトレジスト",
+          "nameEn": "Photoresists",
+          "descriptionJa": "回路を焼き付ける工程で使う感光材料。",
+          "companyIds": [
+            "c-000027",
+            "c-000028",
+            "c-000025"
+          ]
+        },
+        {
+          "subgroupId": "backend-materials",
+          "nameJa": "後工程材料",
+          "nameEn": "Back-end Materials",
+          "descriptionJa": "チップの封止・実装などの後工程で使う材料。",
+          "companyIds": [
+            "c-000029"
+          ]
+        }
+      ],
+      "explainJa": "半導体を作るための材料を供給する分野です。土台となるシリコンウエハー、回路を焼き付ける工程で使う感光材（フォトレジスト）、チップを保護・接続する後工程の材料などがあります。",
+      "roleJa": "ファウンドリー・IDM・メモリー会社の工場に材料を供給し、製造を支えます。",
+      "exampleJa": "1枚のシリコンウエハーの上に回路が作り込まれ、最後に切り分けられて多数のチップになります。",
+      "terms": [
+        {
+          "term": "シリコンウエハー",
+          "descJa": "高純度のシリコンを薄く切った円盤。半導体の土台になる。"
+        },
+        {
+          "term": "フォトレジスト",
+          "descJa": "光が当たると性質が変わる材料。回路の模様をウエハーに写し取るときに使う。"
+        },
+        {
+          "term": "前工程・後工程",
+          "descJa": "ウエハー上に回路を作るまでが前工程、チップに切り分けて組み立て・検査するのが後工程。"
+        }
+      ]
+    },
+    {
+      "groupId": "equipment",
+      "subgroups": [
+        {
+          "subgroupId": "lithography",
+          "nameJa": "露光装置",
+          "nameEn": "Lithography",
+          "descriptionJa": "ウエハーに回路パターンを焼き付ける装置。",
+          "companyIds": [
+            "c-000018"
+          ]
+        },
+        {
+          "subgroupId": "deposition-etch",
+          "nameJa": "成膜・エッチング・塗布現像",
+          "nameEn": "Deposition, Etch & Track",
+          "descriptionJa": "薄い膜を付ける・削る・感光材を塗るなどの前工程装置。",
+          "companyIds": [
+            "c-000019",
+            "c-000020",
+            "c-000021"
+          ]
+        }
+      ],
+      "explainJa": "半導体工場で使う製造装置を作る分野です。ウエハーに回路の模様を焼き付ける露光装置、薄い膜をつける成膜装置、不要な部分を削るエッチング装置などがあります。",
+      "roleJa": "ファウンドリー・IDM・メモリー会社の工場に装置を納め、製造を支えます。",
+      "exampleJa": "最先端の半導体の製造には、EUV（極端紫外線）を使う露光装置が使われています。",
+      "terms": [
+        {
+          "term": "露光（リソグラフィ）",
+          "descJa": "光を使って、回路の模様をウエハーの上に写し取る工程。"
+        },
+        {
+          "term": "成膜",
+          "descJa": "ウエハーの表面に、ごく薄い膜をつける工程。"
+        },
+        {
+          "term": "エッチング",
+          "descJa": "膜の不要な部分を削り取って、回路の形を作る工程。"
+        },
+        {
+          "term": "EUV",
+          "descJa": "極端紫外線。波長が非常に短い光で、より細かい回路を描ける。"
+        }
+      ]
+    },
+    {
+      "groupId": "inspection",
+      "subgroups": [
+        {
+          "subgroupId": "metrology",
+          "nameJa": "ウエハー・マスク検査",
+          "nameEn": "Wafer & Mask Inspection",
+          "descriptionJa": "製造途中のウエハーや回路の原版（マスク）の欠陥を調べる装置。",
+          "companyIds": [
+            "c-000022",
+            "c-000024"
+          ]
+        },
+        {
+          "subgroupId": "tester",
+          "nameJa": "テスター",
+          "nameEn": "Test Systems",
+          "descriptionJa": "完成したチップが正しく動くかを試験する装置。",
+          "companyIds": [
+            "c-000023"
+          ]
+        }
+      ],
+      "explainJa": "製造の途中や完成後に、半導体に欠陥がないか、正しく動くかを調べる装置の分野です。回路が細かくなるほど、ごくわずかな欠陥を見つける技術が重要になります。",
+      "roleJa": "製造の品質を確かめ、良品の割合（歩留まり）を高めることで製造を支えます。",
+      "exampleJa": "出荷前のチップは、テスターと呼ばれる装置で電気的に正しく動くかを試験されます。",
+      "terms": [
+        {
+          "term": "歩留まり",
+          "descJa": "作った製品のうち、良品になった割合。"
+        },
+        {
+          "term": "フォトマスク",
+          "descJa": "回路の模様を描いた原版。露光のときに、この模様をウエハーに写す。"
+        },
+        {
+          "term": "テスター",
+          "descJa": "完成したチップに電気信号を与えて、正しく動くかを試験する装置。"
+        }
+      ]
+    },
+    {
+      "groupId": "memory",
+      "subgroups": [
+        {
+          "subgroupId": "dram",
+          "nameJa": "DRAM",
+          "nameEn": "DRAM",
+          "descriptionJa": "パソコンやサーバーの作業用メモリー。",
+          "companyIds": [
+            "c-000011",
+            "c-000015",
+            "c-000016"
+          ]
+        },
+        {
+          "subgroupId": "nand",
+          "nameJa": "NANDフラッシュ",
+          "nameEn": "NAND Flash",
+          "descriptionJa": "SSDやスマートフォンの記憶用メモリー。",
+          "companyIds": [
+            "c-000011",
+            "c-000015",
+            "c-000016",
+            "c-000017"
+          ]
+        }
+      ],
+      "explainJa": "データを記憶するための半導体の分野です。処理中のデータを一時的に置くDRAMと、電源を切っても消えないNANDフラッシュが代表的です。",
+      "roleJa": "設計から製造までを自社で行う会社が中心で、大量生産が特徴の分野です。",
+      "exampleJa": "パソコンのメインメモリー（DRAM）、SSDやスマートフォンの保存領域（NANDフラッシュ）など。",
+      "terms": [
+        {
+          "term": "DRAM",
+          "descJa": "高速に読み書きできるが、電源を切るとデータが消えるメモリー。"
+        },
+        {
+          "term": "NANDフラッシュ",
+          "descJa": "電源を切ってもデータが残るメモリー。SSDやUSBメモリーに使われる。"
+        },
+        {
+          "term": "HBM",
+          "descJa": "DRAMを縦に積み重ねて高速化したメモリー。AI向けのGPUなどと組み合わせて使われる。"
+        }
+      ]
+    }
+  ],
+  "guideNoteJa": "分野の説明は、一般的な知識をもとに Industry Atlas が書いた解説です（出典データではありません）。",
+  "flow": {
+    "titleJa": "半導体ができるまで",
+    "main": [
+      [
+        "eda-ip"
+      ],
+      [
+        "design"
+      ],
+      [
+        "foundry",
+        "idm",
+        "memory"
+      ]
+    ],
+    "mainLabelsJa": [
+      "設計の道具",
+      "設計",
+      "製造"
+    ],
+    "support": [
+      "materials",
+      "equipment",
+      "inspection"
+    ],
+    "supportLabelJa": "製造を支える",
+    "endJa": "完成した半導体は、スマートフォン・パソコン・自動車・データセンターなどに使われます。"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "industryId": "semiconductor",
+  "nameJa": "半導体",
+  "nameEn": "Semiconductors",
+  "titleJa": "世界の半導体業界地図",
+  "descriptionJa": "設計・製造受託・製造装置・材料・メモリーなど、半導体を作るまでの事業分野ごとに主要企業を配置した地図です。",
+  "relatedIndustryIds": ["ai", "automotive", "cloud", "smartphone"],
+  "marketSize": { "value": null, "currency": null, "year": null, "dataStatus": "not_acquired" },
+  "growthRate": { "value": null, "year": null, "dataStatus": "not_acquired" },
+  "groups": [
+    { "groupId": "eda-ip", "nameJa": "設計支援・IP", "nameEn": "EDA & IP", "color": "#0891b2", "descriptionJa": "半導体の設計に使うソフトウェア（EDA）と、設計の部品となる回路設計（IP）を提供する分野。" },
+    { "groupId": "design", "nameJa": "半導体設計", "nameEn": "Fabless", "color": "#2563eb", "descriptionJa": "自社工場を持たず、半導体の設計と販売を行う分野（ファブレス）。" },
+    { "groupId": "foundry", "nameJa": "ファウンドリー", "nameEn": "Foundry", "color": "#16a34a", "descriptionJa": "他社が設計した半導体の製造を受託する分野。" },
+    { "groupId": "idm", "nameJa": "IDM・パワー／アナログ", "nameEn": "IDM", "color": "#0d9488", "descriptionJa": "設計から製造までを自社で一貫して行う分野。パワー半導体・マイコンなどを含む。" },
+    { "groupId": "materials", "nameJa": "半導体材料", "nameEn": "Materials", "color": "#e11d48", "descriptionJa": "シリコンウエハー、フォトレジスト、後工程材料などを供給する分野。" },
+    { "groupId": "equipment", "nameJa": "半導体製造装置", "nameEn": "Equipment", "color": "#d97706", "descriptionJa": "露光・成膜・エッチングなど、前工程の製造装置を供給する分野。" },
+    { "groupId": "inspection", "nameJa": "検査・計測装置", "nameEn": "Inspection & Test", "color": "#ea580c", "descriptionJa": "ウエハーやマスクの検査、完成品のテストを行う装置の分野。" },
+    { "groupId": "memory", "nameJa": "メモリー", "nameEn": "Memory", "color": "#9333ea", "descriptionJa": "DRAM・NANDフラッシュなどの記憶用半導体の分野。" }
+  ]
+}

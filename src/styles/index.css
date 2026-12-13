@@ -1,0 +1,197 @@
+@import "tailwindcss";
+
+/*
+ * デザイン：C案「グラス・グラデーション」（2026-12-08 管理者決定）
+ * ノーマル（明るい版）とダークを切り替える。<html> に class="dark" が付くとダーク。
+ * 色はここの変数だけで決めている。デザインを変えるときは、まずこの変数を差し替える。
+ */
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --c-bg: #f7f6ff;
+  --c-bg-glow-1: #e4dcff;
+  --c-bg-glow-2: #cdf3fb;
+  --c-surface: rgb(255 255 255 / 0.78); /* パネル・カード（すりガラス） */
+  --c-surface-solid: #ffffff; /* 文字を重ねる候補リストなど、透けると読みにくい所 */
+  --c-surface-2: rgb(99 102 241 / 0.05);
+  --c-chip: rgb(99 102 241 / 0.08);
+  --c-line-soft: rgb(99 102 241 / 0.09);
+  --c-line: rgb(99 102 241 / 0.17);
+  --c-line-strong: rgb(99 102 241 / 0.3);
+  --c-ink: #1e1b4b;
+  --c-ink-2: #3f3c6e;
+  --c-muted: #6b6894;
+  --c-faint: #9592bd;
+  --c-inverse: #ffffff;
+  --c-accent: #6d28d9;
+  --c-warn-bg: #fff7e6;
+  --c-warn-line: #fcd9a0;
+  --c-warn: #92400e;
+  --c-card: rgb(255 255 255 / 0.92);
+  --c-group: rgb(255 255 255 / 0.5);
+  --c-shadow: 0 10px 30px rgb(76 29 149 / 0.08);
+  --c-grid-dot: rgb(99 102 241 / 0.16);
+  /* グラフの系列色（企業ごとに固定の順で割り当てる。色覚の検査済み：白地） */
+  --viz-1: #257de0;
+  --viz-2: #f47230;
+  --viz-3: #00b894;
+  --viz-4: #f2a600;
+  --viz-grid: #ebe9f5;
+  --viz-axis: #c6c3dc;
+  /* 世界地図の段階色（青1色、薄い → 濃い＝少ない → 多い）。データなしは灰色＋斜線 */
+  --viz-seq-1: #b6d5f8;
+  --viz-seq-2: #84b9f3;
+  --viz-seq-3: #338ced;
+  --viz-seq-4: #1b64be;
+  --viz-seq-5: #0e3d7e;
+  --viz-nodata: #e4e2ee;
+  --viz-nodata-line: #c9c6da;
+  color-scheme: light;
+}
+
+.dark {
+  --c-bg: #0d0b24;
+  --c-bg-glow-1: #3b2a8f;
+  --c-bg-glow-2: #0e5e7a;
+  --c-surface: rgb(255 255 255 / 0.06);
+  --c-surface-solid: #1a1740;
+  --c-surface-2: rgb(255 255 255 / 0.04);
+  --c-chip: rgb(255 255 255 / 0.08);
+  --c-line-soft: rgb(255 255 255 / 0.07);
+  --c-line: rgb(255 255 255 / 0.13);
+  --c-line-strong: rgb(255 255 255 / 0.22);
+  --c-ink: #f1f0ff;
+  --c-ink-2: #d9d7f5;
+  --c-muted: #a9a6d6;
+  --c-faint: #7f7cab;
+  --c-inverse: #1e1b4b;
+  --c-accent: #b49cff;
+  --c-warn-bg: rgb(251 191 36 / 0.1);
+  --c-warn-line: rgb(251 191 36 / 0.3);
+  --c-warn: #fcd34d;
+  --c-card: rgb(32 28 78 / 0.72);
+  --c-group: rgb(255 255 255 / 0.045);
+  --c-shadow: 0 10px 30px rgb(0 0 0 / 0.3);
+  --c-grid-dot: rgb(255 255 255 / 0.07);
+  /* グラフの系列色（ダーク用に明るさを合わせたもの。#1a1740 の上で検査済み） */
+  --viz-1: #338ced;
+  --viz-2: #e76624;
+  --viz-3: #00a888;
+  --viz-4: #d28e05;
+  --viz-grid: #2a2754;
+  --viz-axis: #4a4778;
+  /* ダークでは向きを逆にする（少ない＝背景に近い濃い青、多い＝明るい青） */
+  --viz-seq-1: #0f4a96;
+  --viz-seq-2: #1b64be;
+  --viz-seq-3: #338ced;
+  --viz-seq-4: #84b9f3;
+  --viz-seq-5: #cce3fd;
+  --viz-nodata: #2b2850;
+  --viz-nodata-line: #403c6e;
+  color-scheme: dark;
+}
+
+@theme inline {
+  --color-surface: var(--c-surface);
+  --color-surface-solid: var(--c-surface-solid);
+  --color-surface-2: var(--c-surface-2);
+  --color-chip: var(--c-chip);
+  --color-line-soft: var(--c-line-soft);
+  --color-line: var(--c-line);
+  --color-line-strong: var(--c-line-strong);
+  --color-ink: var(--c-ink);
+  --color-ink-2: var(--c-ink-2);
+  --color-muted: var(--c-muted);
+  --color-faint: var(--c-faint);
+  --color-inverse: var(--c-inverse);
+  --color-accent: var(--c-accent);
+  --color-warn-bg: var(--c-warn-bg);
+  --color-warn-line: var(--c-warn-line);
+  --color-warn: var(--c-warn);
+  --color-card: var(--c-card);
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: "Yu Gothic UI", "Hiragino Sans", "Noto Sans JP", "Meiryo", system-ui, sans-serif;
+  color: var(--c-ink);
+  background:
+    radial-gradient(1100px 600px at 8% 0%, var(--c-bg-glow-1) 0%, transparent 60%),
+    radial-gradient(900px 560px at 100% 100%, var(--c-bg-glow-2) 0%, transparent 60%),
+    var(--c-bg);
+  background-attachment: fixed;
+  -webkit-font-smoothing: antialiased;
+  transition: background-color 0.3s;
+}
+
+/* 主ボタン：紫→水色のグラデーション（両モード共通） */
+.btn-grad {
+  background: linear-gradient(90deg, #8b5cf6, #06b6d4);
+  color: #fff;
+  box-shadow: 0 6px 18px rgb(139 92 246 / 0.28);
+}
+.btn-grad:hover {
+  filter: brightness(1.08);
+}
+
+/* 見出しのグラデーション文字 */
+.text-grad {
+  background: linear-gradient(90deg, var(--c-ink), #7c3aed 60%, #0891b2);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.dark .text-grad {
+  background-image: linear-gradient(90deg, #fff, #c4b5fd 60%, #67e8f9);
+}
+
+/* すりガラスのパネル */
+.glass {
+  background: var(--c-surface);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+/* 業界地図：グループ枠はクリック・選択の対象にしない */
+.react-flow__node-industryGroup {
+  pointer-events: none !important;
+}
+.react-flow__node-company {
+  cursor: pointer;
+}
+.react-flow__edge-textbg {
+  rx: 4;
+}
+.react-flow__attribution {
+  font-size: 9px;
+  background: transparent !important;
+}
+.react-flow__attribution a {
+  color: var(--c-faint) !important;
+}
+/* 地図の背景は透明にして、ページのグラデーションを見せる */
+.react-flow {
+  --xy-background-color: transparent;
+  --xy-background-color-default: transparent;
+  --xy-minimap-background-color-props: var(--c-surface-solid);
+  --xy-controls-button-background-color-default: var(--c-surface-solid);
+  --xy-controls-button-background-color-hover-default: var(--c-chip);
+  --xy-controls-button-color-default: var(--c-ink);
+  --xy-controls-button-border-color-default: var(--c-line);
+}
+.react-flow__controls {
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: var(--c-shadow) !important;
+}
+.react-flow__minimap {
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid var(--c-line);
+}
