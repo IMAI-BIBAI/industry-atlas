@@ -2,7 +2,7 @@
 import { TrendColumns, type TrendPoint } from '../charts/TrendColumns';
 import { useJson } from '../../hooks/useJson';
 import type { Company, FxAnnual } from '../../types/data';
-import { asOfText, convert, fmtQ, fmtValue, historyOf, rateText, yearOf } from '../../utils/finance';
+import { asOfText, convert, fmtQ, fmtValue, historyOf, rateText, sourceJa, yearOf } from '../../utils/finance';
 
 const SPAN = 12;
 
@@ -36,7 +36,7 @@ export function RevenueTrend({ c }: { c: Company }) {
   return (
     <section>
       <h3 className="text-xs font-bold text-muted mb-1">
-        売上高の推移<span className="font-normal">（円・Wikidata の登録値）</span>
+        売上高の推移<span className="font-normal">（円・{all.length ? sourceJa(all[0]) : '登録なし'}）</span>
       </h3>
       {conv.length >= 2 ? (
         <>
@@ -50,7 +50,6 @@ export function RevenueTrend({ c }: { c: Company }) {
       ) : (
         <p className="text-xs text-faint py-1.5">
           {all.length === 0 ? '推移の登録はありません。' : conv.length === 1 ? '円に換算できる登録は1年分だけです。' : '円に換算できる年の登録がありません。'}
-          決算書の値（EDINET・SEC）の取得後に増える予定です。
         </p>
       )}
     </section>

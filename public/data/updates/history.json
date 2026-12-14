@@ -1,4 +1,14 @@
 {
-  "items": [],
-  "lastCheckedAt": "2026-12-09"
+  "items": [
+    {
+      "date": "2026-12-14",
+      "dataVersion": "20261214",
+      "triggerJa": "手動",
+      "changesJa": [
+        "企業情報の更新（semiconductor）：10社（ルネサスエレクトロニクス、ローム、キオクシア、東京エレクトロン、アドバンテスト ほか5社）"
+      ],
+      "sourceNotes": []
+    }
+  ],
+  "lastCheckedAt": "2026-12-14"
 }

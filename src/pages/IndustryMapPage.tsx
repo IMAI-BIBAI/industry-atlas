@@ -41,7 +41,7 @@ import { formatAsOf, formatCount, formatMoney } from '../utils/format';
 import { FieldGuide } from '../components/industry/FieldGuide';
 import { DataAsOf } from '../components/common/DataAsOf';
 import { RevenueTrend } from '../components/finance/RevenueTrend';
-import { convert, fmtValue, rateText } from '../utils/finance';
+import { asOfText, convert, fmtValue, latestOf, rateText, sourceJa } from '../utils/finance';
 
 const nodeTypes = { company: CompanyNode, industryGroup: GroupNode };
 
@@ -984,6 +984,14 @@ function CompanyPanel({
   onSelect: (companyId: string) => void;
 }) {
   const w = c.wikidata ?? null;
+  const fin = {
+    revenue: latestOf(c, 'revenue'),
+    operatingIncome: latestOf(c, 'operatingIncome'),
+    netIncome: latestOf(c, 'netIncome'),
+    totalAssets: latestOf(c, 'totalAssets'),
+    employees: latestOf(c, 'employees'),
+  };
+  const finSources = [...new Set(Object.values(fin).flatMap((q) => (q ? [sourceJa(q)] : [])))];
   return (
     <div className="px-4 py-4 space-y-5 text-sm">
       <button type="button" onClick={onBack} className="text-xs text-accent hover:underline">
@@ -1050,16 +1058,16 @@ function CompanyPanel({
       </section>
 
       <section>
-        <h3 className="text-xs font-bold text-muted mb-1">財務・規模（Wikidata の登録値）</h3>
-        <MoneyField label="売上高" q={w?.financials.revenue} />
-        <MoneyField label="営業利益" q={w?.financials.operatingIncome} />
-        <MoneyField label="純利益" q={w?.financials.netIncome} />
-        <MoneyField label="総資産" q={w?.financials.totalAssets} />
+        <h3 className="text-xs font-bold text-muted mb-1">財務・規模（{finSources.length ? finSources.join('・') : '未取得'}）</h3>
+        <MoneyField label="売上高" q={fin.revenue} />
+        <MoneyField label="営業利益" q={fin.operatingIncome} />
+        <MoneyField label="純利益" q={fin.netIncome} />
+        <MoneyField label="総資産" q={fin.totalAssets} />
         <Field label="従業員数">
-          {w?.employees ? (
+          {fin.employees ? (
             <>
-              {formatCount(w.employees)}
-              <span className="text-xs text-faint">（{formatAsOf(w.employees.asOf)}時点）</span>
+              {formatCount(fin.employees)}
+              <span className="text-xs text-faint">（{asOfText(fin.employees)}）</span>
             </>
           ) : (
             <Pending />
@@ -1067,7 +1075,10 @@ function CompanyPanel({
         </Field>
         <Field label="市場シェア"><Pending /></Field>
         <p className="text-[11px] text-faint leading-relaxed pt-1.5">
-          Wikidata に登録された値で、決算書から直接取得した値ではありません。年はWikidataの「時点」です。金額は、その時点の年の平均レート（FRB）で円に換算しています。
+          {c.edinet
+            ? `有価証券報告書（${c.edinet.submitted} 提出、${c.edinet.basis === 'consolidated' ? '連結' : '単体'}・${c.edinet.accountingStandard ?? '会計基準不明'}）の値です。「○年○月期」は決算期です。`
+            : 'Wikidata に登録された値で、決算書から直接取得した値ではありません。年はWikidataの「時点」です。'}
+          金額は、その年の平均レート（FRB）で円に換算しています（円の値はそのまま）。
         </p>
         <div className="flex flex-wrap gap-2 pt-2">
           <Link to={`/compare?ids=${c.companyId}`} className="px-3 py-1 rounded-lg text-xs font-semibold btn-grad">
@@ -1094,6 +1105,15 @@ function CompanyPanel({
 
       <section className="text-xs text-ink-2 bg-surface-2 border border-line rounded-lg p-3 leading-relaxed space-y-1.5">
         <b className="text-ink">出典</b>
+        {c.edinet && (
+          <p>
+            売上高・営業利益・純利益・総資産・従業員数：
+            <a href={c.edinet.url} target="_blank" rel="noopener noreferrer" className="text-accent hover:underline">
+              EDINET {c.edinet.docTypeJa}（書類管理番号 {c.edinet.docID}）
+            </a>
+            （金融庁、公共データ利用規約 PDL1.0、{c.edinet.retrievedAt} 取得）
+          </p>
+        )}
         {w ? (
           <p>
             本社所在地・設立年・公式サイト・LEI・ISIN・概要・業種・製品・財務・従業員数：
@@ -1134,7 +1154,7 @@ function MoneyField({ label, q }: { label: string; q: QuantityValue | null | und
     <Field label={label}>
       <span className="text-right">
         {cv ? fmtValue(cv.value, 'JPY') : formatMoney(q)}
-        <span className="text-xs text-faint">（{formatAsOf(q.asOf)}）</span>
+        <span className="text-xs text-faint">（{q.src === 'wikidata' ? formatAsOf(q.asOf) : asOfText(q)}）</span>
         {cv?.rate && (
           <span className="block text-[11px] text-faint leading-snug">
             元の値 {formatMoney(q)}・{rateText(cv.rate)}

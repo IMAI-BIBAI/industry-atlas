@@ -223,6 +223,29 @@ def sec_block(s: dict | None, retrieved: str) -> dict | None:
     }
 
 
+def edinet_block(e: dict | None, retrieved: str) -> dict | None:
+    """EDINET の有価証券報告書の値（連結、無ければ単体）。各年の期間は XBRL に書かれたもの。"""
+    if not (e and allowed("src-edinet")):
+        return None
+    return {
+        "edinetCode": e["edinetCode"],
+        "docID": e["docID"],
+        "docTypeJa": e["docTypeJa"],
+        "url": f'https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?{e["docID"]},,',
+        "filerNameJa": e.get("filerNameJa"),
+        "submitted": e["submitted"],
+        "periodEnd": e["periodEnd"],
+        "accountingStandard": e.get("accountingStandard"),
+        "basis": e["basis"],
+        "series": {
+            m: [{"periodStart": r["periodStart"], "periodEnd": r["periodEnd"], "value": r["value"], "unit": r["unit"], "element": r["element"]} for r in rows]
+            for m, rows in e["metrics"].items()
+        },
+        "retrievedAt": e.get("_retrievedAt") or retrieved,
+        "sourceRef": "src-edinet",
+    }
+
+
 # ---------- 5. 検証 ----------
 def validate(companies: list[dict]) -> list[str]:
     errs = []
@@ -257,8 +280,8 @@ def add_months(d: date, n: int) -> str:
 
 def main() -> None:
     master = load_master()
-    raw = {s: load_raw(s) or {} for s in ("wikidata", "gleif", "sec", "fx", "worldbank", "oecd")}
-    wd, gl, sec = (raw[s].get("items", {}) for s in ("wikidata", "gleif", "sec"))
+    raw = {s: load_raw(s) or {} for s in ("wikidata", "gleif", "sec", "edinet", "fx", "worldbank", "oecd")}
+    wd, gl, sec, edi = (raw[s].get("items", {}) for s in ("wikidata", "gleif", "sec", "edinet"))
 
     duplicates = find_duplicates(master, wd, gl)
     identity, d1 = review_list(identity_checks(master, wd, gl), lambda x: f"identity:{x['companyId']}:{x['issueJa']}")
@@ -275,6 +298,9 @@ def main() -> None:
         out["wikidata"] = wikidata_block(c, wd.get(c["ids"].get("wikidata") or ""), raw["wikidata"].get("retrievedAt"))
         out["gleif"] = gleif_block(gl.get(c["companyId"]), raw["gleif"].get("retrievedAt"))
         out["sec"] = sec_block(sec.get(c["companyId"]), raw["sec"].get("retrievedAt"))
+        eb = edinet_block(edi.get(c["companyId"]), raw["edinet"].get("retrievedAt"))
+        if eb:  # 値のある企業だけに付ける（無い企業の公開データは変えない）
+            out["edinet"] = eb
         apply_overrides(out)
         for ind in c["industryIds"]:
             by_industry[ind].append(out)
@@ -345,6 +371,7 @@ def main() -> None:
         "GLEIF（LEI）": sum(1 for c in all_out if c["gleif"]),
         "  親会社の届出あり": sum(1 for c in all_out if c["gleif"] and (c["gleif"]["directParent"] or {}).get("status") == "parent"),
         "SEC（米国の開示）": sum(1 for c in all_out if c["sec"]),
+        "EDINET（日本の有価証券報告書）": sum(1 for c in all_out if c.get("edinet")),
         "売上高の推移（2年以上）": sum(1 for c in all_out if c["wikidata"] and len(c["wikidata"]["history"].get("revenue", [])) >= 2),
     }
     report = [
@@ -368,9 +395,8 @@ def main() -> None:
             + ("【停止中】" if status.get(s, {}).get("stopped") else "")
             + (f"／前回の値を残した項目 {len(status[s]['carriedOver'])}件" if status.get(s, {}).get("carriedOver") else "")
             + (f"／値の急な変化 {status[s]['anomalies']}件（確認待ち）" if status.get(s, {}).get("anomalies") else "")
-            for s in ("wikidata", "gleif", "sec", "fx", "worldbank", "oecd")
+            for s in ("wikidata", "gleif", "sec", "edinet", "fx", "worldbank", "oecd")
         ],
-        "- edinet：未取得（API キー未登録のため取得処理は未作成）",
         "",
         f"## 確認待ち（data/review/）",
         "",
@@ -447,6 +473,7 @@ def main() -> None:
         "src-wikidata": bool(wd),
         "src-gleif": bool(gl),
         "src-sec": bool(sec),
+        "src-edinet": bool(edi),
         "src-fed-g5a": bool(fx.get("rates")),
         "src-worldbank": bool(world),
         "src-oecd": any(f["stan"] for f in ind_stats.values()),

@@ -33,6 +33,7 @@ SHAPES: dict[str, dict[str, Any]] = {
     "wikidata": {"keys": {"items": dict, "candidates": list, "relations": list}, "count": "items"},
     "gleif": {"keys": {"items": dict, "errors": dict}, "count": "items", "carry": "items"},
     "sec": {"keys": {"items": dict, "errors": dict}, "count": "items", "carry": "items"},
+    "edinet": {"keys": {"items": dict, "errors": dict, "documents": dict}, "count": "items", "carry": "items"},
     "fx": {"keys": {"rates": dict, "years": list, "unitJa": str}, "count": "rates"},
     "worldbank": {"keys": {"countries": dict, "indicators": dict, "errors": dict}, "count": "countries", "carry": "indicators"},
     "oecd": {"keys": {"items": dict, "errors": dict}, "count": "items", "carry": "items"},

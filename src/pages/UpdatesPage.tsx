@@ -8,6 +8,7 @@ const SOURCE_JA: Record<string, string> = {
   wikidata: 'Wikidata',
   gleif: 'GLEIF',
   sec: 'SEC EDGAR',
+  edinet: 'EDINET（金融庁）',
   fx: '為替レート（FRB）',
   worldbank: 'World Bank',
   oecd: 'OECD STAN',

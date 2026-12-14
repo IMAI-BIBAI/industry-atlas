@@ -42,20 +42,55 @@ export const ccyJa = (c: string | null | undefined) => (c ? (CURRENCY_JA[c] ?? c
 
 export const yearOf = (asOf: string) => Number(asOf.slice(0, 4));
 
-/** 最新の値（地図の企業パネルと同じもの） */
-export function latestOf(c: Company, k: MetricKey): QuantityValue | null {
-  const w = c.wikidata;
-  if (!w) return null;
-  return k === 'employees' ? w.employees : w.financials[k];
+// 値の出典。決算書（EDINET・SEC）の値があれば、Wikidata の登録値より先に使う
+export type ValueSource = NonNullable<QuantityValue['src']>;
+export const SOURCE_JA: Record<ValueSource, string> = {
+  edinet: '有価証券報告書（EDINET）',
+  sec: '年次報告書（SEC）',
+  wikidata: 'Wikidata の登録値',
+};
+const SOURCE_SHORT: Record<ValueSource, string> = { edinet: '有報', sec: 'SEC', wikidata: '' };
+
+/** 決算書の年次の値（古い順）。EDINET → SEC の順。無ければ空。 */
+function filingSeries(c: Company, k: MetricKey): QuantityValue[] {
+  const e = c.edinet?.series?.[k];
+  if (e && e.length) {
+    return [...e]
+      .sort((a, b) => a.periodEnd.localeCompare(b.periodEnd))
+      .map((r) => ({ value: r.value, currency: k === 'employees' ? null : r.unit, asOf: r.periodEnd, src: 'edinet' as const }));
+  }
+  const s = c.sec?.series?.[k];
+  if (s && s.length) {
+    return [...s]
+      .sort((a, b) => a.periodEnd.localeCompare(b.periodEnd))
+      .map((r) => ({ value: r.value, currency: k === 'employees' ? null : r.unit, asOf: r.periodEnd, src: 'sec' as const }));
+  }
+  return [];
 }
 
-/** 年ごとの推移（古い順） */
+const tagWd = (q: QuantityValue | null | undefined): QuantityValue | null => (q ? { ...q, src: 'wikidata' } : null);
+
+/** 最新の値（地図の企業パネルと同じもの）。決算書の値があればそれを、無ければ Wikidata の登録値。 */
+export function latestOf(c: Company, k: MetricKey): QuantityValue | null {
+  const f = filingSeries(c, k);
+  if (f.length) return f[f.length - 1];
+  const w = c.wikidata;
+  if (!w) return null;
+  return tagWd(k === 'employees' ? w.employees : w.financials[k]);
+}
+
+/** 年ごとの推移（古い順）。決算書の値があればそれだけを使う（出典を混ぜない）。 */
 export function historyOf(c: Company, k: MetricKey): QuantityValue[] {
+  const f = filingSeries(c, k);
+  if (f.length) return f;
   const h = c.wikidata?.history?.[k];
-  if (h && h.length) return h;
+  if (h && h.length) return h.map((q) => ({ ...q, src: 'wikidata' as const }));
   const l = latestOf(c, k);
   return l ? [l] : [];
 }
+
+/** 値の出典の名前 */
+export const sourceJa = (q: QuantityValue | null | undefined) => SOURCE_JA[q?.src ?? 'wikidata'];
 
 /** その年の「1米ドル = ○通貨」。無ければ null。 */
 export function usdRate(fx: FxAnnual, ccy: string, year: number): number | null {
@@ -117,7 +152,14 @@ export function fmtValue(v: number, ccy: string, money = true): string {
 }
 
 export const fmtQ = (q: QuantityValue, money = true) => fmtValue(q.value, q.currency ?? '', money);
-export const asOfText = (q: QuantityValue) => `${formatAsOf(q.asOf)}時点`;
+/** 「2026年3月期（有報）」「2024年12月時点」。決算書の値は決算期、Wikidata の値は時点。 */
+export function asOfText(q: QuantityValue): string {
+  if (q.src === 'edinet' || q.src === 'sec') {
+    const [y, m] = q.asOf.split('-');
+    return `${y}年${Number(m)}月期（${SOURCE_SHORT[q.src]}）`;
+  }
+  return `${formatAsOf(q.asOf)}時点`;
+}
 
 /** 比率（営業利益率など）。時点と通貨が同じ値どうしでだけ計算する。 */
 export function ratio(a: QuantityValue | null, b: QuantityValue | null): number | null {

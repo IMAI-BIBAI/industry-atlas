@@ -4,6 +4,7 @@ import type { Company } from '../../types/data';
 import { Flag } from '../common/Flag';
 import { tint, tone, withAlpha } from '../../utils/relations';
 import { formatAsOf, formatCount, formatMoney } from '../../utils/format';
+import { latestOf } from '../../utils/finance';
 
 export type CompanyNodeData = {
   company: Company;
@@ -31,7 +32,10 @@ function CompanyNodeImpl({ data }: NodeProps<CompanyFlowNode>) {
   const { company: c, color, dimmed, highlighted, active } = data;
   const listing = c.listings[0];
   const w = c.wikidata ?? null;
-  const revenue = w?.financials.revenue ?? null;
+  const revenue = latestOf(c, 'revenue');
+  const opIncome = latestOf(c, 'operatingIncome');
+  const employees = latestOf(c, 'employees');
+  const filed = revenue?.src === 'edinet' ? `有報（${c.edinet?.submitted}提出）` : revenue?.src === 'sec' ? 'SEC' : null;
 
   const ring = active
     ? `0 0 0 3px ${color}`
@@ -116,14 +120,14 @@ function CompanyNodeImpl({ data }: NodeProps<CompanyFlowNode>) {
               <div className="truncate">
                 設立 {w?.foundedYear ? `${w.foundedYear}年` : <span className="text-faint">未取得</span>}
                 <span className="text-faint"> ｜ </span>
-                従業員 {w?.employees ? `${formatCount(w.employees)}（${formatAsOf(w.employees.asOf)}）` : <span className="text-faint">未取得</span>}
+                従業員 {employees ? `${formatCount(employees)}（${formatAsOf(employees.asOf)}）` : <span className="text-faint">未取得</span>}
               </div>
               <div className="truncate">
                 売上高 {revenue ? `${formatMoney(revenue)}（${formatAsOf(revenue.asOf)}）` : <span className="text-faint">未取得</span>}
                 <span className="text-faint"> ｜ </span>
-                営業利益 {w?.financials.operatingIncome ? formatMoney(w.financials.operatingIncome) : <span className="text-faint">未取得</span>}
+                営業利益 {opIncome ? formatMoney(opIncome) : <span className="text-faint">未取得</span>}
               </div>
-              <div className="text-faint truncate">{w ? `出典：Wikidata（${w.retrievedAt}取得）` : '出典：なし（手入力の見本）'}</div>
+              <div className="text-faint truncate">{filed ? `出典：財務は${filed}${w ? '・ほかは Wikidata' : ''}` : w ? `出典：Wikidata（${w.retrievedAt}取得）` : '出典：なし（手入力の見本）'}</div>
             </div>
           )}
         </div>

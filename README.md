@@ -3,7 +3,7 @@
 世界の産業構造・主要企業・企業間の関係を地図で調べる静的 Web サイトです。GitHub Pages で公開します。
 
 現在は **第8段階（定期自動更新）** です。企業の一覧は手入力の見本で、基本情報は Wikidata・GLEIF から取得しています。
-第0段階のうち、キー登録が必要な取得元（EDINET・Open DART・SEC の連絡先設定）は後回しにしています（2026-12-08 管理者指示）。
+日本企業の財務は EDINET（有価証券報告書）から取得しています（2026-12-14 から）。Open DART・SEC の連絡先設定はまだです。
 
 ## 手元で見る
 
@@ -28,7 +28,7 @@ npm run preview
 - `.github/workflows/deploy.yml` main に push すると確認してから GitHub Pages に公開
 - `.github/workflows/update-data.yml` 定期自動更新（第8段階）、`rollback.yml` 公開データのロールバック
 - `scripts/pipeline/` データ収集（第3段階）・自動更新（第8段階）
-- `scripts/tests/` 第8段階の試験（`python scripts/tests/test_stage8.py`）
+- `scripts/tests/` 第8段階の試験（`python scripts/tests/test_stage8.py`）、EDINET の取り出しの試験（`test_edinet.py`）
 - `data/` **非公開**（公開リポジトリには入れない。別の非公開リポジトリで管理。`docs/github-setup.md`）
   - `data/master/` 企業の一覧と識別子の対応表（マスター。管理者が決める）
   - `data/review/` 確認待ち一覧（重複・識別・業界分類・新しい企業の候補・値の急な変化）
@@ -50,10 +50,12 @@ python scripts/pipeline/run_all.py --publish  # 問題が無ければ public/dat
 | GLEIF（CC0） | 登記上の法人名・LEI・親会社 | なし |
 | SEC EDGAR | 米国上場企業の年次財務（5年分） | 環境変数 `IA_SEC_USER_AGENT`（組織名と連絡先） |
 | FRB G.5A（米国政府・公有） | 為替レートの年平均（通貨換算用、2014年〜） | なし |
-| EDINET | 日本企業の有価証券報告書 | 環境変数 `EDINET_API_KEY`（取得処理はキー登録後に作成） |
+| EDINET（金融庁、PDL1.0） | 日本企業の有価証券報告書の財務（売上高・純利益・総資産・従業員数は5期分、営業利益は2期分。連結、無ければ単体） | 環境変数 `EDINET_API_KEY` |
 | World Bank WDI（CC BY 4.0） | 国別の GDP・製造業付加価値・ハイテク輸出・ICT 財の輸出入割合・公定為替レート（約200か国） | なし |
 | OECD STAN 2025年版（CC BY 4.0） | 業界に対応する産業（半導体は ISIC C26）の国別の生産額・付加価値・就業者数（約40か国） | なし |
 
+- 財務は、決算書の値（EDINET・SEC）がある企業はそれを使い、無い企業は Wikidata の登録値を使います。画面では「2026年3月期（有報）」のように決算期と出典を出します。
+- EDINET：書類一覧を1日ずつ見て各社の最新の有価証券報告書を探し、XBRL から取り出します（各年の期間は XBRL に書かれた日付のまま）。EDINET コードは東証の証券コードから決めます。上場していない企業（JSR など）は、管理ツールでマスターの EDINET コードを設定すると取得します。キーはヘッダーで送り、URL・ログ・公開物に出しません。
 - 取得元が失敗しても、前回の取得結果で続けます。検証で誤りがあれば公開用 JSON は書き換えません（第8段階で取得元ごとの見張り・公開前の確認・自動の巻き戻しを追加）。
 - 画面の「データ基準：○年○月時点」は、書き出したときの年月になります。
 

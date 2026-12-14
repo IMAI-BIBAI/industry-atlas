@@ -2795,7 +2795,186 @@
       "retrievedAt": "2026-12-09",
       "sourceRef": "src-gleif"
     },
-    "sec": null
+    "sec": null,
+    "edinet": {
+      "edinetCode": "E02081",
+      "docID": "S100XR06",
+      "docTypeJa": "有価証券報告書",
+      "url": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100XR06,,",
+      "filerNameJa": "ルネサスエレクトロニクス株式会社",
+      "submitted": "2026-03-19",
+      "periodEnd": "2025-12-31",
+      "accountingStandard": "IFRS",
+      "basis": "consolidated",
+      "series": {
+        "revenue": [
+          {
+            "periodStart": "2021-01-01",
+            "periodEnd": "2021-12-31",
+            "value": 993908000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:RevenueIFRSSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": "2022-01-01",
+            "periodEnd": "2022-12-31",
+            "value": 1500853000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:RevenueIFRSSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": "2023-01-01",
+            "periodEnd": "2023-12-31",
+            "value": 1469415000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:RevenueIFRSSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": "2024-01-01",
+            "periodEnd": "2024-12-31",
+            "value": 1348479000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:RevenueIFRSSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": "2025-01-01",
+            "periodEnd": "2025-12-31",
+            "value": 1321212000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:RevenueIFRSSummaryOfBusinessResults"
+          }
+        ],
+        "operatingIncome": [
+          {
+            "periodStart": "2024-01-01",
+            "periodEnd": "2024-12-31",
+            "value": 222977000000,
+            "unit": "JPY",
+            "element": "jpigp_cor:OperatingProfitLossIFRS"
+          },
+          {
+            "periodStart": "2025-01-01",
+            "periodEnd": "2025-12-31",
+            "value": 201166000000,
+            "unit": "JPY",
+            "element": "jpigp_cor:OperatingProfitLossIFRS"
+          }
+        ],
+        "netIncome": [
+          {
+            "periodStart": "2021-01-01",
+            "periodEnd": "2021-12-31",
+            "value": 119536000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:ProfitLossAttributableToOwnersOfParentIFRSSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": "2022-01-01",
+            "periodEnd": "2022-12-31",
+            "value": 256615000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:ProfitLossAttributableToOwnersOfParentIFRSSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": "2023-01-01",
+            "periodEnd": "2023-12-31",
+            "value": 337086000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:ProfitLossAttributableToOwnersOfParentIFRSSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": "2024-01-01",
+            "periodEnd": "2024-12-31",
+            "value": 219084000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:ProfitLossAttributableToOwnersOfParentIFRSSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": "2025-01-01",
+            "periodEnd": "2025-12-31",
+            "value": -51763000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:ProfitLossAttributableToOwnersOfParentIFRSSummaryOfBusinessResults"
+          }
+        ],
+        "totalAssets": [
+          {
+            "periodStart": null,
+            "periodEnd": "2021-12-31",
+            "value": 2426301000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:TotalAssetsIFRSSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": null,
+            "periodEnd": "2022-12-31",
+            "value": 2812491000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:TotalAssetsIFRSSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": null,
+            "periodEnd": "2023-12-31",
+            "value": 3167003000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:TotalAssetsIFRSSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": null,
+            "periodEnd": "2024-12-31",
+            "value": 4490436000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:TotalAssetsIFRSSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": null,
+            "periodEnd": "2025-12-31",
+            "value": 4177163000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:TotalAssetsIFRSSummaryOfBusinessResults"
+          }
+        ],
+        "employees": [
+          {
+            "periodStart": null,
+            "periodEnd": "2021-12-31",
+            "value": 20962,
+            "unit": "pure",
+            "element": "jpcrp_cor:NumberOfEmployees"
+          },
+          {
+            "periodStart": null,
+            "periodEnd": "2022-12-31",
+            "value": 21017,
+            "unit": "pure",
+            "element": "jpcrp_cor:NumberOfEmployees"
+          },
+          {
+            "periodStart": null,
+            "periodEnd": "2023-12-31",
+            "value": 21204,
+            "unit": "pure",
+            "element": "jpcrp_cor:NumberOfEmployees"
+          },
+          {
+            "periodStart": null,
+            "periodEnd": "2024-12-31",
+            "value": 22711,
+            "unit": "pure",
+            "element": "jpcrp_cor:NumberOfEmployees"
+          },
+          {
+            "periodStart": null,
+            "periodEnd": "2025-12-31",
+            "value": 21629,
+            "unit": "pure",
+            "element": "jpcrp_cor:NumberOfEmployees"
+          }
+        ]
+      },
+      "retrievedAt": "2026-12-14",
+      "sourceRef": "src-edinet"
+    }
   },
   {
     "companyId": "c-000014",
@@ -2870,7 +3049,186 @@
       "retrievedAt": "2026-12-09",
       "sourceRef": "src-gleif"
     },
-    "sec": null
+    "sec": null,
+    "edinet": {
+      "edinetCode": "E01953",
+      "docID": "S100YF41",
+      "docTypeJa": "有価証券報告書",
+      "url": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YF41,,",
+      "filerNameJa": "ローム株式会社",
+      "submitted": "2026-06-19",
+      "periodEnd": "2026-03-31",
+      "accountingStandard": "Japan GAAP",
+      "basis": "consolidated",
+      "series": {
+        "revenue": [
+          {
+            "periodStart": "2021-04-01",
+            "periodEnd": "2022-03-31",
+            "value": 452124000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:NetSalesSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": "2022-04-01",
+            "periodEnd": "2023-03-31",
+            "value": 507882000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:NetSalesSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": "2023-04-01",
+            "periodEnd": "2024-03-31",
+            "value": 467780000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:NetSalesSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": "2024-04-01",
+            "periodEnd": "2025-03-31",
+            "value": 448466000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:NetSalesSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": "2025-04-01",
+            "periodEnd": "2026-03-31",
+            "value": 481148000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:NetSalesSummaryOfBusinessResults"
+          }
+        ],
+        "operatingIncome": [
+          {
+            "periodStart": "2024-04-01",
+            "periodEnd": "2025-03-31",
+            "value": -40061000000,
+            "unit": "JPY",
+            "element": "jppfs_cor:OperatingIncome"
+          },
+          {
+            "periodStart": "2025-04-01",
+            "periodEnd": "2026-03-31",
+            "value": 10864000000,
+            "unit": "JPY",
+            "element": "jppfs_cor:OperatingIncome"
+          }
+        ],
+        "netIncome": [
+          {
+            "periodStart": "2021-04-01",
+            "periodEnd": "2022-03-31",
+            "value": 66827000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:ProfitLossAttributableToOwnersOfParentSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": "2022-04-01",
+            "periodEnd": "2023-03-31",
+            "value": 80375000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:ProfitLossAttributableToOwnersOfParentSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": "2023-04-01",
+            "periodEnd": "2024-03-31",
+            "value": 53965000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:ProfitLossAttributableToOwnersOfParentSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": "2024-04-01",
+            "periodEnd": "2025-03-31",
+            "value": -50065000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:ProfitLossAttributableToOwnersOfParentSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": "2025-04-01",
+            "periodEnd": "2026-03-31",
+            "value": -158424000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:ProfitLossAttributableToOwnersOfParentSummaryOfBusinessResults"
+          }
+        ],
+        "totalAssets": [
+          {
+            "periodStart": null,
+            "periodEnd": "2022-03-31",
+            "value": 1029132000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:TotalAssetsSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": null,
+            "periodEnd": "2023-03-31",
+            "value": 1123283000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:TotalAssetsSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": null,
+            "periodEnd": "2024-03-31",
+            "value": 1481274000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:TotalAssetsSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": null,
+            "periodEnd": "2025-03-31",
+            "value": 1440765000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:TotalAssetsSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": null,
+            "periodEnd": "2026-03-31",
+            "value": 1283559000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:TotalAssetsSummaryOfBusinessResults"
+          }
+        ],
+        "employees": [
+          {
+            "periodStart": null,
+            "periodEnd": "2022-03-31",
+            "value": 23401,
+            "unit": "pure",
+            "element": "jpcrp_cor:NumberOfEmployees"
+          },
+          {
+            "periodStart": null,
+            "periodEnd": "2023-03-31",
+            "value": 23754,
+            "unit": "pure",
+            "element": "jpcrp_cor:NumberOfEmployees"
+          },
+          {
+            "periodStart": null,
+            "periodEnd": "2024-03-31",
+            "value": 23319,
+            "unit": "pure",
+            "element": "jpcrp_cor:NumberOfEmployees"
+          },
+          {
+            "periodStart": null,
+            "periodEnd": "2025-03-31",
+            "value": 22608,
+            "unit": "pure",
+            "element": "jpcrp_cor:NumberOfEmployees"
+          },
+          {
+            "periodStart": null,
+            "periodEnd": "2026-03-31",
+            "value": 21756,
+            "unit": "pure",
+            "element": "jpcrp_cor:NumberOfEmployees"
+          }
+        ]
+      },
+      "retrievedAt": "2026-12-14",
+      "sourceRef": "src-edinet"
+    }
   },
   {
     "companyId": "c-000015",
@@ -3446,7 +3804,186 @@
       "sourceRef": "src-wikidata"
     },
     "gleif": null,
-    "sec": null
+    "sec": null,
+    "edinet": {
+      "edinetCode": "E35948",
+      "docID": "S100YJ18",
+      "docTypeJa": "有価証券報告書",
+      "url": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YJ18,,",
+      "filerNameJa": "キオクシアホールディングス株式会社",
+      "submitted": "2026-06-24",
+      "periodEnd": "2026-03-31",
+      "accountingStandard": "IFRS",
+      "basis": "consolidated",
+      "series": {
+        "revenue": [
+          {
+            "periodStart": "2021-04-01",
+            "periodEnd": "2022-03-31",
+            "value": 1526495000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:RevenueIFRSSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": "2022-04-01",
+            "periodEnd": "2023-03-31",
+            "value": 1282101000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:RevenueIFRSSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": "2023-04-01",
+            "periodEnd": "2024-03-31",
+            "value": 1076584000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:RevenueIFRSSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": "2024-04-01",
+            "periodEnd": "2025-03-31",
+            "value": 1706460000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:RevenueIFRSSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": "2025-04-01",
+            "periodEnd": "2026-03-31",
+            "value": 2337628000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:RevenueIFRSSummaryOfBusinessResults"
+          }
+        ],
+        "operatingIncome": [
+          {
+            "periodStart": "2024-04-01",
+            "periodEnd": "2025-03-31",
+            "value": 451748000000,
+            "unit": "JPY",
+            "element": "jpigp_cor:OperatingProfitLossIFRS"
+          },
+          {
+            "periodStart": "2025-04-01",
+            "periodEnd": "2026-03-31",
+            "value": 870369000000,
+            "unit": "JPY",
+            "element": "jpigp_cor:OperatingProfitLossIFRS"
+          }
+        ],
+        "netIncome": [
+          {
+            "periodStart": "2021-04-01",
+            "periodEnd": "2022-03-31",
+            "value": 105921000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:ProfitLossAttributableToOwnersOfParentIFRSSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": "2022-04-01",
+            "periodEnd": "2023-03-31",
+            "value": -138141000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:ProfitLossAttributableToOwnersOfParentIFRSSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": "2023-04-01",
+            "periodEnd": "2024-03-31",
+            "value": -243728000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:ProfitLossAttributableToOwnersOfParentIFRSSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": "2024-04-01",
+            "periodEnd": "2025-03-31",
+            "value": 272315000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:ProfitLossAttributableToOwnersOfParentIFRSSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": "2025-04-01",
+            "periodEnd": "2026-03-31",
+            "value": 554490000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:ProfitLossAttributableToOwnersOfParentIFRSSummaryOfBusinessResults"
+          }
+        ],
+        "totalAssets": [
+          {
+            "periodStart": null,
+            "periodEnd": "2022-03-31",
+            "value": 3068263000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:TotalAssetsIFRSSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": null,
+            "periodEnd": "2023-03-31",
+            "value": 2974470000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:TotalAssetsIFRSSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": null,
+            "periodEnd": "2024-03-31",
+            "value": 2864941000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:TotalAssetsIFRSSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": null,
+            "periodEnd": "2025-03-31",
+            "value": 2919679000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:TotalAssetsIFRSSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": null,
+            "periodEnd": "2026-03-31",
+            "value": 3690071000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:TotalAssetsIFRSSummaryOfBusinessResults"
+          }
+        ],
+        "employees": [
+          {
+            "periodStart": null,
+            "periodEnd": "2022-03-31",
+            "value": 14199,
+            "unit": "pure",
+            "element": "jpcrp_cor:NumberOfEmployees"
+          },
+          {
+            "periodStart": null,
+            "periodEnd": "2023-03-31",
+            "value": 15231,
+            "unit": "pure",
+            "element": "jpcrp_cor:NumberOfEmployees"
+          },
+          {
+            "periodStart": null,
+            "periodEnd": "2024-03-31",
+            "value": 15249,
+            "unit": "pure",
+            "element": "jpcrp_cor:NumberOfEmployees"
+          },
+          {
+            "periodStart": null,
+            "periodEnd": "2025-03-31",
+            "value": 15042,
+            "unit": "pure",
+            "element": "jpcrp_cor:NumberOfEmployees"
+          },
+          {
+            "periodStart": null,
+            "periodEnd": "2026-03-31",
+            "value": 15218,
+            "unit": "pure",
+            "element": "jpcrp_cor:NumberOfEmployees"
+          }
+        ]
+      },
+      "retrievedAt": "2026-12-14",
+      "sourceRef": "src-edinet"
+    }
   },
   {
     "companyId": "c-000018",
@@ -3749,7 +4286,186 @@
       "retrievedAt": "2026-12-09",
       "sourceRef": "src-gleif"
     },
-    "sec": null
+    "sec": null,
+    "edinet": {
+      "edinetCode": "E02652",
+      "docID": "S100YEOO",
+      "docTypeJa": "有価証券報告書",
+      "url": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YEOO,,",
+      "filerNameJa": "東京エレクトロン株式会社",
+      "submitted": "2026-06-22",
+      "periodEnd": "2026-03-31",
+      "accountingStandard": "Japan GAAP",
+      "basis": "consolidated",
+      "series": {
+        "revenue": [
+          {
+            "periodStart": "2021-04-01",
+            "periodEnd": "2022-03-31",
+            "value": 2003805000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:NetSalesSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": "2022-04-01",
+            "periodEnd": "2023-03-31",
+            "value": 2209025000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:NetSalesSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": "2023-04-01",
+            "periodEnd": "2024-03-31",
+            "value": 1830527000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:NetSalesSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": "2024-04-01",
+            "periodEnd": "2025-03-31",
+            "value": 2431568000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:NetSalesSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": "2025-04-01",
+            "periodEnd": "2026-03-31",
+            "value": 2443533000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:NetSalesSummaryOfBusinessResults"
+          }
+        ],
+        "operatingIncome": [
+          {
+            "periodStart": "2024-04-01",
+            "periodEnd": "2025-03-31",
+            "value": 697319000000,
+            "unit": "JPY",
+            "element": "jppfs_cor:OperatingIncome"
+          },
+          {
+            "periodStart": "2025-04-01",
+            "periodEnd": "2026-03-31",
+            "value": 624936000000,
+            "unit": "JPY",
+            "element": "jppfs_cor:OperatingIncome"
+          }
+        ],
+        "netIncome": [
+          {
+            "periodStart": "2021-04-01",
+            "periodEnd": "2022-03-31",
+            "value": 437076000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:ProfitLossAttributableToOwnersOfParentSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": "2022-04-01",
+            "periodEnd": "2023-03-31",
+            "value": 471584000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:ProfitLossAttributableToOwnersOfParentSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": "2023-04-01",
+            "periodEnd": "2024-03-31",
+            "value": 363963000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:ProfitLossAttributableToOwnersOfParentSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": "2024-04-01",
+            "periodEnd": "2025-03-31",
+            "value": 544133000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:ProfitLossAttributableToOwnersOfParentSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": "2025-04-01",
+            "periodEnd": "2026-03-31",
+            "value": 574454000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:ProfitLossAttributableToOwnersOfParentSummaryOfBusinessResults"
+          }
+        ],
+        "totalAssets": [
+          {
+            "periodStart": null,
+            "periodEnd": "2022-03-31",
+            "value": 1894457000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:TotalAssetsSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": null,
+            "periodEnd": "2023-03-31",
+            "value": 2311594000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:TotalAssetsSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": null,
+            "periodEnd": "2024-03-31",
+            "value": 2456462000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:TotalAssetsSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": null,
+            "periodEnd": "2025-03-31",
+            "value": 2625981000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:TotalAssetsSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": null,
+            "periodEnd": "2026-03-31",
+            "value": 2860997000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:TotalAssetsSummaryOfBusinessResults"
+          }
+        ],
+        "employees": [
+          {
+            "periodStart": null,
+            "periodEnd": "2022-03-31",
+            "value": 15634,
+            "unit": "pure",
+            "element": "jpcrp_cor:NumberOfEmployees"
+          },
+          {
+            "periodStart": null,
+            "periodEnd": "2023-03-31",
+            "value": 17204,
+            "unit": "pure",
+            "element": "jpcrp_cor:NumberOfEmployees"
+          },
+          {
+            "periodStart": null,
+            "periodEnd": "2024-03-31",
+            "value": 17702,
+            "unit": "pure",
+            "element": "jpcrp_cor:NumberOfEmployees"
+          },
+          {
+            "periodStart": null,
+            "periodEnd": "2025-03-31",
+            "value": 19573,
+            "unit": "pure",
+            "element": "jpcrp_cor:NumberOfEmployees"
+          },
+          {
+            "periodStart": null,
+            "periodEnd": "2026-03-31",
+            "value": 20236,
+            "unit": "pure",
+            "element": "jpcrp_cor:NumberOfEmployees"
+          }
+        ]
+      },
+      "retrievedAt": "2026-12-14",
+      "sourceRef": "src-edinet"
+    }
   },
   {
     "companyId": "c-000020",
@@ -4706,7 +5422,186 @@
       "retrievedAt": "2026-12-09",
       "sourceRef": "src-gleif"
     },
-    "sec": null
+    "sec": null,
+    "edinet": {
+      "edinetCode": "E01950",
+      "docID": "S100YKTA",
+      "docTypeJa": "有価証券報告書",
+      "url": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YKTA,,",
+      "filerNameJa": "株式会社アドバンテスト",
+      "submitted": "2026-06-26",
+      "periodEnd": "2026-03-31",
+      "accountingStandard": "IFRS",
+      "basis": "consolidated",
+      "series": {
+        "revenue": [
+          {
+            "periodStart": "2021-04-01",
+            "periodEnd": "2022-03-31",
+            "value": 416901000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:RevenueIFRSSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": "2022-04-01",
+            "periodEnd": "2023-03-31",
+            "value": 560191000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:RevenueIFRSSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": "2023-04-01",
+            "periodEnd": "2024-03-31",
+            "value": 486507000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:RevenueIFRSSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": "2024-04-01",
+            "periodEnd": "2025-03-31",
+            "value": 779707000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:RevenueIFRSSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": "2025-04-01",
+            "periodEnd": "2026-03-31",
+            "value": 1128610000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:RevenueIFRSSummaryOfBusinessResults"
+          }
+        ],
+        "operatingIncome": [
+          {
+            "periodStart": "2024-04-01",
+            "periodEnd": "2025-03-31",
+            "value": 228161000000,
+            "unit": "JPY",
+            "element": "jpigp_cor:OperatingProfitLossIFRS"
+          },
+          {
+            "periodStart": "2025-04-01",
+            "periodEnd": "2026-03-31",
+            "value": 499120000000,
+            "unit": "JPY",
+            "element": "jpigp_cor:OperatingProfitLossIFRS"
+          }
+        ],
+        "netIncome": [
+          {
+            "periodStart": "2021-04-01",
+            "periodEnd": "2022-03-31",
+            "value": 87301000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:ProfitLossAttributableToOwnersOfParentIFRSSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": "2022-04-01",
+            "periodEnd": "2023-03-31",
+            "value": 130400000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:ProfitLossAttributableToOwnersOfParentIFRSSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": "2023-04-01",
+            "periodEnd": "2024-03-31",
+            "value": 62290000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:ProfitLossAttributableToOwnersOfParentIFRSSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": "2024-04-01",
+            "periodEnd": "2025-03-31",
+            "value": 161177000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:ProfitLossAttributableToOwnersOfParentIFRSSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": "2025-04-01",
+            "periodEnd": "2026-03-31",
+            "value": 375353000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:ProfitLossAttributableToOwnersOfParentIFRSSummaryOfBusinessResults"
+          }
+        ],
+        "totalAssets": [
+          {
+            "periodStart": null,
+            "periodEnd": "2022-03-31",
+            "value": 494696000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:TotalAssetsIFRSSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": null,
+            "periodEnd": "2023-03-31",
+            "value": 600224000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:TotalAssetsIFRSSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": null,
+            "periodEnd": "2024-03-31",
+            "value": 671229000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:TotalAssetsIFRSSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": null,
+            "periodEnd": "2025-03-31",
+            "value": 854210000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:TotalAssetsIFRSSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": null,
+            "periodEnd": "2026-03-31",
+            "value": 1171816000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:TotalAssetsIFRSSummaryOfBusinessResults"
+          }
+        ],
+        "employees": [
+          {
+            "periodStart": null,
+            "periodEnd": "2022-03-31",
+            "value": 5941,
+            "unit": "pure",
+            "element": "jpcrp_cor:NumberOfEmployees"
+          },
+          {
+            "periodStart": null,
+            "periodEnd": "2023-03-31",
+            "value": 6544,
+            "unit": "pure",
+            "element": "jpcrp_cor:NumberOfEmployees"
+          },
+          {
+            "periodStart": null,
+            "periodEnd": "2024-03-31",
+            "value": 6766,
+            "unit": "pure",
+            "element": "jpcrp_cor:NumberOfEmployees"
+          },
+          {
+            "periodStart": null,
+            "periodEnd": "2025-03-31",
+            "value": 7001,
+            "unit": "pure",
+            "element": "jpcrp_cor:NumberOfEmployees"
+          },
+          {
+            "periodStart": null,
+            "periodEnd": "2026-03-31",
+            "value": 7241,
+            "unit": "pure",
+            "element": "jpcrp_cor:NumberOfEmployees"
+          }
+        ]
+      },
+      "retrievedAt": "2026-12-14",
+      "sourceRef": "src-edinet"
+    }
   },
   {
     "companyId": "c-000024",
@@ -4758,7 +5653,186 @@
       "sourceRef": "src-wikidata"
     },
     "gleif": null,
-    "sec": null
+    "sec": null,
+    "edinet": {
+      "edinetCode": "E01991",
+      "docID": "S100Z32V",
+      "docTypeJa": "有価証券報告書",
+      "url": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100Z32V,,",
+      "filerNameJa": "レーザーテック株式会社",
+      "submitted": "2026-09-24",
+      "periodEnd": "2026-06-30",
+      "accountingStandard": "Japan GAAP",
+      "basis": "consolidated",
+      "series": {
+        "revenue": [
+          {
+            "periodStart": "2021-07-01",
+            "periodEnd": "2022-06-30",
+            "value": 90378000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:NetSalesSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": "2022-07-01",
+            "periodEnd": "2023-06-30",
+            "value": 152832000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:NetSalesSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": "2023-07-01",
+            "periodEnd": "2024-06-30",
+            "value": 213506000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:NetSalesSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": "2024-07-01",
+            "periodEnd": "2025-06-30",
+            "value": 251477000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:NetSalesSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": "2025-07-01",
+            "periodEnd": "2026-06-30",
+            "value": 230485000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:NetSalesSummaryOfBusinessResults"
+          }
+        ],
+        "operatingIncome": [
+          {
+            "periodStart": "2024-07-01",
+            "periodEnd": "2025-06-30",
+            "value": 122843000000,
+            "unit": "JPY",
+            "element": "jppfs_cor:OperatingIncome"
+          },
+          {
+            "periodStart": "2025-07-01",
+            "periodEnd": "2026-06-30",
+            "value": 105259000000,
+            "unit": "JPY",
+            "element": "jppfs_cor:OperatingIncome"
+          }
+        ],
+        "netIncome": [
+          {
+            "periodStart": "2021-07-01",
+            "periodEnd": "2022-06-30",
+            "value": 24850000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:ProfitLossAttributableToOwnersOfParentSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": "2022-07-01",
+            "periodEnd": "2023-06-30",
+            "value": 46164000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:ProfitLossAttributableToOwnersOfParentSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": "2023-07-01",
+            "periodEnd": "2024-06-30",
+            "value": 59076000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:ProfitLossAttributableToOwnersOfParentSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": "2024-07-01",
+            "periodEnd": "2025-06-30",
+            "value": 84652000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:ProfitLossAttributableToOwnersOfParentSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": "2025-07-01",
+            "periodEnd": "2026-06-30",
+            "value": 77485000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:ProfitLossAttributableToOwnersOfParentSummaryOfBusinessResults"
+          }
+        ],
+        "totalAssets": [
+          {
+            "periodStart": null,
+            "periodEnd": "2022-06-30",
+            "value": 178629000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:TotalAssetsSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": null,
+            "periodEnd": "2023-06-30",
+            "value": 271574000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:TotalAssetsSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": null,
+            "periodEnd": "2024-06-30",
+            "value": 271288000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:TotalAssetsSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": null,
+            "periodEnd": "2025-06-30",
+            "value": 329601000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:TotalAssetsSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": null,
+            "periodEnd": "2026-06-30",
+            "value": 336650000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:TotalAssetsSummaryOfBusinessResults"
+          }
+        ],
+        "employees": [
+          {
+            "periodStart": null,
+            "periodEnd": "2022-06-30",
+            "value": 662,
+            "unit": "pure",
+            "element": "jpcrp_cor:NumberOfEmployees"
+          },
+          {
+            "periodStart": null,
+            "periodEnd": "2023-06-30",
+            "value": 859,
+            "unit": "pure",
+            "element": "jpcrp_cor:NumberOfEmployees"
+          },
+          {
+            "periodStart": null,
+            "periodEnd": "2024-06-30",
+            "value": 1017,
+            "unit": "pure",
+            "element": "jpcrp_cor:NumberOfEmployees"
+          },
+          {
+            "periodStart": null,
+            "periodEnd": "2025-06-30",
+            "value": 1163,
+            "unit": "pure",
+            "element": "jpcrp_cor:NumberOfEmployees"
+          },
+          {
+            "periodStart": null,
+            "periodEnd": "2026-06-30",
+            "value": 1335,
+            "unit": "pure",
+            "element": "jpcrp_cor:NumberOfEmployees"
+          }
+        ]
+      },
+      "retrievedAt": "2026-12-14",
+      "sourceRef": "src-edinet"
+    }
   },
   {
     "companyId": "c-000025",
@@ -4841,7 +5915,186 @@
       "retrievedAt": "2026-12-09",
       "sourceRef": "src-gleif"
     },
-    "sec": null
+    "sec": null,
+    "edinet": {
+      "edinetCode": "E00776",
+      "docID": "S100YE9I",
+      "docTypeJa": "有価証券報告書",
+      "url": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YE9I,,",
+      "filerNameJa": "信越化学工業株式会社",
+      "submitted": "2026-06-19",
+      "periodEnd": "2026-03-31",
+      "accountingStandard": "Japan GAAP",
+      "basis": "consolidated",
+      "series": {
+        "revenue": [
+          {
+            "periodStart": "2021-04-01",
+            "periodEnd": "2022-03-31",
+            "value": 2074428000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:NetSalesSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": "2022-04-01",
+            "periodEnd": "2023-03-31",
+            "value": 2808824000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:NetSalesSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": "2023-04-01",
+            "periodEnd": "2024-03-31",
+            "value": 2414937000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:NetSalesSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": "2024-04-01",
+            "periodEnd": "2025-03-31",
+            "value": 2561249000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:NetSalesSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": "2025-04-01",
+            "periodEnd": "2026-03-31",
+            "value": 2573969000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:NetSalesSummaryOfBusinessResults"
+          }
+        ],
+        "operatingIncome": [
+          {
+            "periodStart": "2024-04-01",
+            "periodEnd": "2025-03-31",
+            "value": 742105000000,
+            "unit": "JPY",
+            "element": "jppfs_cor:OperatingIncome"
+          },
+          {
+            "periodStart": "2025-04-01",
+            "periodEnd": "2026-03-31",
+            "value": 635204000000,
+            "unit": "JPY",
+            "element": "jppfs_cor:OperatingIncome"
+          }
+        ],
+        "netIncome": [
+          {
+            "periodStart": "2021-04-01",
+            "periodEnd": "2022-03-31",
+            "value": 500117000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:ProfitLossAttributableToOwnersOfParentSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": "2022-04-01",
+            "periodEnd": "2023-03-31",
+            "value": 708238000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:ProfitLossAttributableToOwnersOfParentSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": "2023-04-01",
+            "periodEnd": "2024-03-31",
+            "value": 520140000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:ProfitLossAttributableToOwnersOfParentSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": "2024-04-01",
+            "periodEnd": "2025-03-31",
+            "value": 534021000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:ProfitLossAttributableToOwnersOfParentSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": "2025-04-01",
+            "periodEnd": "2026-03-31",
+            "value": 474459000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:ProfitLossAttributableToOwnersOfParentSummaryOfBusinessResults"
+          }
+        ],
+        "totalAssets": [
+          {
+            "periodStart": null,
+            "periodEnd": "2022-03-31",
+            "value": 4053412000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:TotalAssetsSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": null,
+            "periodEnd": "2023-03-31",
+            "value": 4730394000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:TotalAssetsSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": null,
+            "periodEnd": "2024-03-31",
+            "value": 5147974000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:TotalAssetsSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": null,
+            "periodEnd": "2025-03-31",
+            "value": 5636601000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:TotalAssetsSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": null,
+            "periodEnd": "2026-03-31",
+            "value": 5661907000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:TotalAssetsSummaryOfBusinessResults"
+          }
+        ],
+        "employees": [
+          {
+            "periodStart": null,
+            "periodEnd": "2022-03-31",
+            "value": 24954,
+            "unit": "pure",
+            "element": "jpcrp_cor:NumberOfEmployees"
+          },
+          {
+            "periodStart": null,
+            "periodEnd": "2023-03-31",
+            "value": 25717,
+            "unit": "pure",
+            "element": "jpcrp_cor:NumberOfEmployees"
+          },
+          {
+            "periodStart": null,
+            "periodEnd": "2024-03-31",
+            "value": 26004,
+            "unit": "pure",
+            "element": "jpcrp_cor:NumberOfEmployees"
+          },
+          {
+            "periodStart": null,
+            "periodEnd": "2025-03-31",
+            "value": 27274,
+            "unit": "pure",
+            "element": "jpcrp_cor:NumberOfEmployees"
+          },
+          {
+            "periodStart": null,
+            "periodEnd": "2026-03-31",
+            "value": 27342,
+            "unit": "pure",
+            "element": "jpcrp_cor:NumberOfEmployees"
+          }
+        ]
+      },
+      "retrievedAt": "2026-12-14",
+      "sourceRef": "src-edinet"
+    }
   },
   {
     "companyId": "c-000026",
@@ -4915,7 +6168,186 @@
       "retrievedAt": "2026-12-09",
       "sourceRef": "src-gleif"
     },
-    "sec": null
+    "sec": null,
+    "edinet": {
+      "edinetCode": "E02103",
+      "docID": "S100XRR5",
+      "docTypeJa": "有価証券報告書",
+      "url": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100XRR5,,",
+      "filerNameJa": "株式会社ＳＵＭＣＯ",
+      "submitted": "2026-03-26",
+      "periodEnd": "2025-12-31",
+      "accountingStandard": "Japan GAAP",
+      "basis": "consolidated",
+      "series": {
+        "revenue": [
+          {
+            "periodStart": "2021-01-01",
+            "periodEnd": "2021-12-31",
+            "value": 335674000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:NetSalesSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": "2022-01-01",
+            "periodEnd": "2022-12-31",
+            "value": 441083000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:NetSalesSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": "2023-01-01",
+            "periodEnd": "2023-12-31",
+            "value": 425941000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:NetSalesSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": "2024-01-01",
+            "periodEnd": "2024-12-31",
+            "value": 396619000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:NetSalesSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": "2025-01-01",
+            "periodEnd": "2025-12-31",
+            "value": 409670000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:NetSalesSummaryOfBusinessResults"
+          }
+        ],
+        "operatingIncome": [
+          {
+            "periodStart": "2024-01-01",
+            "periodEnd": "2024-12-31",
+            "value": 36924000000,
+            "unit": "JPY",
+            "element": "jppfs_cor:OperatingIncome"
+          },
+          {
+            "periodStart": "2025-01-01",
+            "periodEnd": "2025-12-31",
+            "value": 1342000000,
+            "unit": "JPY",
+            "element": "jppfs_cor:OperatingIncome"
+          }
+        ],
+        "netIncome": [
+          {
+            "periodStart": "2021-01-01",
+            "periodEnd": "2021-12-31",
+            "value": 41120000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:ProfitLossAttributableToOwnersOfParentSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": "2022-01-01",
+            "periodEnd": "2022-12-31",
+            "value": 70205000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:ProfitLossAttributableToOwnersOfParentSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": "2023-01-01",
+            "periodEnd": "2023-12-31",
+            "value": 63884000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:ProfitLossAttributableToOwnersOfParentSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": "2024-01-01",
+            "periodEnd": "2024-12-31",
+            "value": 19877000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:ProfitLossAttributableToOwnersOfParentSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": "2025-01-01",
+            "periodEnd": "2025-12-31",
+            "value": -11751000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:ProfitLossAttributableToOwnersOfParentSummaryOfBusinessResults"
+          }
+        ],
+        "totalAssets": [
+          {
+            "periodStart": null,
+            "periodEnd": "2021-12-31",
+            "value": 764821000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:TotalAssetsSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": null,
+            "periodEnd": "2022-12-31",
+            "value": 892555000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:TotalAssetsSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": null,
+            "periodEnd": "2023-12-31",
+            "value": 1073087000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:TotalAssetsSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": null,
+            "periodEnd": "2024-12-31",
+            "value": 1172683000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:TotalAssetsSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": null,
+            "periodEnd": "2025-12-31",
+            "value": 1127966000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:TotalAssetsSummaryOfBusinessResults"
+          }
+        ],
+        "employees": [
+          {
+            "periodStart": null,
+            "periodEnd": "2021-12-31",
+            "value": 8469,
+            "unit": "pure",
+            "element": "jpcrp_cor:NumberOfEmployees"
+          },
+          {
+            "periodStart": null,
+            "periodEnd": "2022-12-31",
+            "value": 9189,
+            "unit": "pure",
+            "element": "jpcrp_cor:NumberOfEmployees"
+          },
+          {
+            "periodStart": null,
+            "periodEnd": "2023-12-31",
+            "value": 9847,
+            "unit": "pure",
+            "element": "jpcrp_cor:NumberOfEmployees"
+          },
+          {
+            "periodStart": null,
+            "periodEnd": "2024-12-31",
+            "value": 9850,
+            "unit": "pure",
+            "element": "jpcrp_cor:NumberOfEmployees"
+          },
+          {
+            "periodStart": null,
+            "periodEnd": "2025-12-31",
+            "value": 9714,
+            "unit": "pure",
+            "element": "jpcrp_cor:NumberOfEmployees"
+          }
+        ]
+      },
+      "retrievedAt": "2026-12-14",
+      "sourceRef": "src-edinet"
+    }
   },
   {
     "companyId": "c-000027",
@@ -4984,7 +6416,186 @@
       "sourceRef": "src-wikidata"
     },
     "gleif": null,
-    "sec": null
+    "sec": null,
+    "edinet": {
+      "edinetCode": "E00854",
+      "docID": "S100XT0N",
+      "docTypeJa": "有価証券報告書",
+      "url": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100XT0N,,",
+      "filerNameJa": "東京応化工業株式会社",
+      "submitted": "2026-03-24",
+      "periodEnd": "2025-12-31",
+      "accountingStandard": "Japan GAAP",
+      "basis": "consolidated",
+      "series": {
+        "revenue": [
+          {
+            "periodStart": "2021-01-01",
+            "periodEnd": "2021-12-31",
+            "value": 140055000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:NetSalesSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": "2022-01-01",
+            "periodEnd": "2022-12-31",
+            "value": 175434000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:NetSalesSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": "2023-01-01",
+            "periodEnd": "2023-12-31",
+            "value": 162270000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:NetSalesSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": "2024-01-01",
+            "periodEnd": "2024-12-31",
+            "value": 200966000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:NetSalesSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": "2025-01-01",
+            "periodEnd": "2025-12-31",
+            "value": 237029000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:NetSalesSummaryOfBusinessResults"
+          }
+        ],
+        "operatingIncome": [
+          {
+            "periodStart": "2024-01-01",
+            "periodEnd": "2024-12-31",
+            "value": 33090000000,
+            "unit": "JPY",
+            "element": "jppfs_cor:OperatingIncome"
+          },
+          {
+            "periodStart": "2025-01-01",
+            "periodEnd": "2025-12-31",
+            "value": 47386000000,
+            "unit": "JPY",
+            "element": "jppfs_cor:OperatingIncome"
+          }
+        ],
+        "netIncome": [
+          {
+            "periodStart": "2021-01-01",
+            "periodEnd": "2021-12-31",
+            "value": 17748000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:ProfitLossAttributableToOwnersOfParentSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": "2022-01-01",
+            "periodEnd": "2022-12-31",
+            "value": 19693000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:ProfitLossAttributableToOwnersOfParentSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": "2023-01-01",
+            "periodEnd": "2023-12-31",
+            "value": 12712000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:ProfitLossAttributableToOwnersOfParentSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": "2024-01-01",
+            "periodEnd": "2024-12-31",
+            "value": 22683000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:ProfitLossAttributableToOwnersOfParentSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": "2025-01-01",
+            "periodEnd": "2025-12-31",
+            "value": 33345000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:ProfitLossAttributableToOwnersOfParentSummaryOfBusinessResults"
+          }
+        ],
+        "totalAssets": [
+          {
+            "periodStart": null,
+            "periodEnd": "2021-12-31",
+            "value": 217264000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:TotalAssetsSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": null,
+            "periodEnd": "2022-12-31",
+            "value": 238075000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:TotalAssetsSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": null,
+            "periodEnd": "2023-12-31",
+            "value": 251864000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:TotalAssetsSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": null,
+            "periodEnd": "2024-12-31",
+            "value": 281930000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:TotalAssetsSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": null,
+            "periodEnd": "2025-12-31",
+            "value": 335292000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:TotalAssetsSummaryOfBusinessResults"
+          }
+        ],
+        "employees": [
+          {
+            "periodStart": null,
+            "periodEnd": "2021-12-31",
+            "value": 1816,
+            "unit": "pure",
+            "element": "jpcrp_cor:NumberOfEmployees"
+          },
+          {
+            "periodStart": null,
+            "periodEnd": "2022-12-31",
+            "value": 1950,
+            "unit": "pure",
+            "element": "jpcrp_cor:NumberOfEmployees"
+          },
+          {
+            "periodStart": null,
+            "periodEnd": "2023-12-31",
+            "value": 1877,
+            "unit": "pure",
+            "element": "jpcrp_cor:NumberOfEmployees"
+          },
+          {
+            "periodStart": null,
+            "periodEnd": "2024-12-31",
+            "value": 1996,
+            "unit": "pure",
+            "element": "jpcrp_cor:NumberOfEmployees"
+          },
+          {
+            "periodStart": null,
+            "periodEnd": "2025-12-31",
+            "value": 2132,
+            "unit": "pure",
+            "element": "jpcrp_cor:NumberOfEmployees"
+          }
+        ]
+      },
+      "retrievedAt": "2026-12-14",
+      "sourceRef": "src-edinet"
+    }
   },
   {
     "companyId": "c-000029",
@@ -5076,7 +6687,186 @@
       "retrievedAt": "2026-12-09",
       "sourceRef": "src-gleif"
     },
-    "sec": null
+    "sec": null,
+    "edinet": {
+      "edinetCode": "E00751",
+      "docID": "S100XTT8",
+      "docTypeJa": "有価証券報告書",
+      "url": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100XTT8,,",
+      "filerNameJa": "株式会社レゾナック・ホールディングス",
+      "submitted": "2026-03-25",
+      "periodEnd": "2025-12-31",
+      "accountingStandard": "IFRS",
+      "basis": "consolidated",
+      "series": {
+        "revenue": [
+          {
+            "periodStart": "2021-01-01",
+            "periodEnd": "2021-12-31",
+            "value": 1419635000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:NetSalesSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": "2022-01-01",
+            "periodEnd": "2022-12-31",
+            "value": 1392621000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:NetSalesSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": "2023-01-01",
+            "periodEnd": "2023-12-31",
+            "value": 1295395000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:RevenueIFRSSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": "2024-01-01",
+            "periodEnd": "2024-12-31",
+            "value": 1391480000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:RevenueIFRSSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": "2025-01-01",
+            "periodEnd": "2025-12-31",
+            "value": 1347125000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:RevenueIFRSSummaryOfBusinessResults"
+          }
+        ],
+        "operatingIncome": [
+          {
+            "periodStart": "2024-01-01",
+            "periodEnd": "2024-12-31",
+            "value": 89036000000,
+            "unit": "JPY",
+            "element": "jpigp_cor:OperatingProfitLossIFRS"
+          },
+          {
+            "periodStart": "2025-01-01",
+            "periodEnd": "2025-12-31",
+            "value": 46676000000,
+            "unit": "JPY",
+            "element": "jpigp_cor:OperatingProfitLossIFRS"
+          }
+        ],
+        "netIncome": [
+          {
+            "periodStart": "2021-01-01",
+            "periodEnd": "2021-12-31",
+            "value": -12094000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:ProfitLossAttributableToOwnersOfParentSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": "2022-01-01",
+            "periodEnd": "2022-12-31",
+            "value": 32422000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:ProfitLossAttributableToOwnersOfParentSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": "2023-01-01",
+            "periodEnd": "2023-12-31",
+            "value": -6505000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:ProfitLossAttributableToOwnersOfParentIFRSSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": "2024-01-01",
+            "periodEnd": "2024-12-31",
+            "value": 73503000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:ProfitLossAttributableToOwnersOfParentIFRSSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": "2025-01-01",
+            "periodEnd": "2025-12-31",
+            "value": 29031000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:ProfitLossAttributableToOwnersOfParentIFRSSummaryOfBusinessResults"
+          }
+        ],
+        "totalAssets": [
+          {
+            "periodStart": null,
+            "periodEnd": "2021-12-31",
+            "value": 2142390000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:TotalAssetsSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": null,
+            "periodEnd": "2022-12-31",
+            "value": 2111192000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:TotalAssetsIFRSSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": null,
+            "periodEnd": "2023-12-31",
+            "value": 2054594000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:TotalAssetsIFRSSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": null,
+            "periodEnd": "2024-12-31",
+            "value": 2172626000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:TotalAssetsIFRSSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": null,
+            "periodEnd": "2025-12-31",
+            "value": 2106723000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:TotalAssetsIFRSSummaryOfBusinessResults"
+          }
+        ],
+        "employees": [
+          {
+            "periodStart": null,
+            "periodEnd": "2021-12-31",
+            "value": 26054,
+            "unit": "pure",
+            "element": "jpcrp_cor:NumberOfEmployees"
+          },
+          {
+            "periodStart": null,
+            "periodEnd": "2022-12-31",
+            "value": 25803,
+            "unit": "pure",
+            "element": "jpcrp_cor:NumberOfEmployees"
+          },
+          {
+            "periodStart": null,
+            "periodEnd": "2023-12-31",
+            "value": 23840,
+            "unit": "pure",
+            "element": "jpcrp_cor:NumberOfEmployees"
+          },
+          {
+            "periodStart": null,
+            "periodEnd": "2024-12-31",
+            "value": 23936,
+            "unit": "pure",
+            "element": "jpcrp_cor:NumberOfEmployees"
+          },
+          {
+            "periodStart": null,
+            "periodEnd": "2025-12-31",
+            "value": 21525,
+            "unit": "pure",
+            "element": "jpcrp_cor:NumberOfEmployees"
+          }
+        ]
+      },
+      "retrievedAt": "2026-12-14",
+      "sourceRef": "src-edinet"
+    }
   },
   {
     "companyId": "c-000030",

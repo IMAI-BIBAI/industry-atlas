@@ -23,15 +23,24 @@ PROBES = {
     "worldbank": "https://api.worldbank.org/v2/country/JP/indicator/NY.GDP.MKTP.CD?format=json&per_page=1",
     "oecd": "https://sdmx.oecd.org/public/rest/dataflow/OECD.STI.PIE/DSD_STAN@DF_STAN_2025/1.0",
     "sec": "https://www.sec.gov/files/company_tickers.json",
+    # EDINET はキーをヘッダーで送り、書類一覧（件数だけ）を問い合わせる
+    "edinet": "https://api.edinet-fsa.go.jp/api/v2/documents.json",
 }
 
 
 def probe(src: str, url: str) -> str:
     if src == "sec" and not env("IA_SEC_USER_AGENT"):
         return "not_configured"
+    if src == "edinet" and not env("EDINET_API_KEY"):
+        return "not_configured"
     http = Http(min_interval=0, timeout=30, **({"user_agent": env("IA_SEC_USER_AGENT")} if src == "sec" else {}))
     try:
-        r = http.get(url, headers={"Range": "bytes=0-2047"} if src == "sec" else {})
+        if src == "edinet":
+            r = http.get(url, params={"date": today(), "type": 1}, headers={"Ocp-Apim-Subscription-Key": env("EDINET_API_KEY")})
+            if r.status_code < 400 and str((r.json().get("metadata") or {}).get("status")) != "200":
+                return "error:status"
+        else:
+            r = http.get(url, headers={"Range": "bytes=0-2047"} if src == "sec" else {})
         return "ok" if r.status_code < 400 else f"http_{r.status_code}"
     except RateLimited:
         return "rate_limited"

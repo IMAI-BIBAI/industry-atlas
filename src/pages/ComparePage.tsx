@@ -283,7 +283,7 @@ function TrendSection({ chosen, ccy, metric, onMetric, fx }: { chosen: Chosen; c
         <CompareLines series={series} years={years} caption={`${m.labelJa}の推移（${unit}）`} />
       )}
       <ul className="mt-3 text-[11px] text-faint leading-relaxed space-y-0.5">
-        <li>・各年の値は Wikidata に登録がある年だけです。登録の無い年は線を切っています（推測で補っていません）。</li>
+        <li>・各年の値は、有価証券報告書（EDINET）の値がある企業はその値（決算期ごと）、ほかの企業は Wikidata に登録がある年だけです。値の無い年は線を切っています（推測で補っていません）。</li>
         {m.money && target !== 'ORIG' && <li>・各年の値を、その年の平均レートで換算しています（為替の動きも推移に含まれます）。</li>}
         {dropped > 0 && <li>・換算レートの無い年の値 {dropped}件は表示していません。</li>}
         {noData.length > 0 && !mixed && (

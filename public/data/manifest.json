@@ -1,7 +1,7 @@
 {
   "schemaVersion": "0.1",
-  "dataVersion": "20261209",
-  "generatedAt": "2026-12-09",
+  "dataVersion": "20261214",
+  "generatedAt": "2026-12-14",
   "dataAsOf": "2026-12",
   "updateIntervalJa": "約3か月ごと",
   "nextUpdatePlanned": "2027-03",
@@ -10,6 +10,7 @@
   "sources": [
     "src-wikidata",
     "src-gleif",
+    "src-edinet",
     "src-fed-g5a",
     "src-worldbank",
     "src-oecd"
@@ -17,7 +18,7 @@
   "industries": [
     {
       "industryId": "semiconductor",
-      "updatedAt": "2026-12-09",
+      "updatedAt": "2026-12-14",
       "dataStatus": "sample"
     }
   ],

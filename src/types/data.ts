@@ -106,6 +106,8 @@ export interface Company {
   gleif?: GleifInfo | null;
   // SEC（米国の開示）の年次財務。米国上場で、取得できた企業のみ。
   sec?: SecInfo | null;
+  // EDINET（日本の有価証券報告書）の年次財務。取得できた企業のみ。
+  edinet?: EdinetInfo | null;
   // 管理者が手動で修正した項目（例：wikidata.headquartersCity）。取得し直しても残る。
   manualOverrides?: string[];
 }
@@ -151,6 +153,29 @@ export interface SecInfo {
   sourceRef: string;
 }
 
+export interface EdinetPeriodValue {
+  periodStart: string | null; // 期間の値（売上高など）の開始日。時点の値（総資産など）は null
+  periodEnd: string;
+  value: number;
+  unit: string; // JPY など。従業員数は pure
+  element: string; // XBRL の要素名（会計基準が分かる）
+}
+
+export interface EdinetInfo {
+  edinetCode: string;
+  docID: string; // 書類管理番号
+  docTypeJa: string; // 有価証券報告書／訂正有価証券報告書
+  url: string;
+  filerNameJa: string | null;
+  submitted: string; // 提出日
+  periodEnd: string; // 書類の対象の期末
+  accountingStandard: string | null; // Japan GAAP・IFRS・US GAAP
+  basis: 'consolidated' | 'nonConsolidated';
+  series: Record<MetricKey, EdinetPeriodValue[]>;
+  retrievedAt: string;
+  sourceRef: string;
+}
+
 export type MetricKey = 'revenue' | 'operatingIncome' | 'netIncome' | 'totalAssets' | 'employees';
 
 // 為替レート（年平均、1米ドルあたりの各通貨）。出典は FRB G.5A。
@@ -167,7 +192,9 @@ export interface FxAnnual {
 export interface QuantityValue {
   value: number;
   currency?: string | null;
-  asOf: string; // Wikidata の「時点」。年だけの値は YYYY-01-01 で入る
+  asOf: string; // Wikidata の「時点」（年だけの値は YYYY-01-01）、または決算書の期末日
+  // どこの値か（画面で出典を出すため。finance.ts が付ける）
+  src?: 'edinet' | 'sec' | 'wikidata';
 }
 
 export interface WikidataInfo {

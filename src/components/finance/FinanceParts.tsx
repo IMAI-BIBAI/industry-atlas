@@ -35,9 +35,13 @@ export function FinanceNotes({ fx, extra }: { fx: FxAnnual | null; extra?: React
       <h2 className="text-sm font-bold text-ink">出典と注意</h2>
       <p>
         <b>財務・従業員数：</b>
+        日本企業は、
+        <a href="https://disclosure2.edinet-fsa.go.jp/" target="_blank" rel="noopener noreferrer" className="text-accent hover:underline">EDINET</a>
+        （金融庁、公共データ利用規約 PDL1.0）の有価証券報告書の値（連結、無い会社は単体）を使い、「○年○月期（有報）」と表示します。
+        決算期は企業ごとに違います。営業利益は直近2期分、ほかは直近5期分です。
+        決算書の値が無い企業は、
         <a href="https://www.wikidata.org/" target="_blank" rel="noopener noreferrer" className="text-accent hover:underline">Wikidata</a>
-        （CC0）に登録された値です。決算書から直接取得した値ではありません。年は Wikidata の「時点」で、会計年度の締め方は企業ごとに違います。
-        決算書の値（EDINET・SEC）は、取得元の登録後に加える予定です。
+        （CC0）に登録された値です（決算書から直接取得した値ではありません。年は Wikidata の「時点」）。
       </p>
       <p>
         <b>為替レート：</b>
