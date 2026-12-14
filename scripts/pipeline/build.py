@@ -34,7 +34,13 @@ import updates as upd
 PUBLISH = "--publish" in sys.argv
 SOURCES = {s["sourceId"]: s for s in read_json(ROOT / "config" / "sources.json")["sources"]}
 # 業界ごとに「取得元の業種にこの語が含まれていれば合っている」とみなす語（合わない企業は確認待ちにする）
-INDUSTRY_KEYWORDS = {"semiconductor": ["semiconductor", "integrated circuit", "electronics", "chip"]}
+INDUSTRY_KEYWORDS = {
+    "semiconductor": ["semiconductor", "integrated circuit", "electronics", "chip"],
+    "automotive": ["automotive", "automobile", "vehicle", "car", "tire", "tyre", "motor", "battery"],
+    "cloud": ["cloud", "data center", "computer", "software", "information technology", "internet", "server", "network", "semiconductor", "electric", "telecommunication", "real estate"],
+    "game": ["video game", "game", "entertainment", "software", "toy", "electronics", "semiconductor", "internet"],
+    "smartphone": ["mobile", "smartphone", "telephone", "telecommunication", "electronics", "electronic", "semiconductor", "computer", "display", "glass", "internet", "software"],
+}
 # 公開データに含める財務の年数（SEC）
 FIN_KEYS = ("revenue", "operatingIncome", "netIncome", "totalAssets")
 

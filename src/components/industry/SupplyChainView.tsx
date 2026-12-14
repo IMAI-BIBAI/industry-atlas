@@ -151,15 +151,17 @@ export function SupplyChainView({
         </div>
 
         {/* 支援工程（主工程とは別の分岐） */}
+        {flow.support.length > 0 && (
         <div className="rounded-2xl border border-dashed border-line-strong p-3">
           <p className="text-[11px] font-bold text-muted mb-2 flex items-center gap-2">
             <span className="text-base leading-none">↑</span>
-            {flow.supportLabelJa}（工程{flow.main.length}「{flow.mainLabelsJa[flow.main.length - 1]}」に材料・装置を供給する、主工程とは別の分岐）
+            {flow.supportLabelJa}（工程{flow.main.length}「{flow.mainLabelsJa[flow.main.length - 1]}」を支える、主工程とは別の分岐{flow.supportNoteJa ? `。${flow.supportNoteJa}` : ''}）
           </p>
           <div className="grid gap-2" style={{ gridTemplateColumns: `repeat(${flow.support.length}, minmax(0,1fr))` }}>
             {flow.support.map(card)}
           </div>
         </div>
+        )}
 
         <section className="rounded-2xl border border-line p-4 bg-surface">
           <h3 className="font-bold text-sm mb-2">確認済みの企業間取引</h3>

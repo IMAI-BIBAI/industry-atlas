@@ -1,0 +1,68 @@
+{
+  "industryId": "cloud",
+  "nameJa": "データセンター・クラウド",
+  "nameEn": "Data Center & Cloud",
+  "titleJa": "世界のデータセンター・クラウド業界地図",
+  "descriptionJa": "クラウド事業者・データセンター事業者・サーバーとネットワーク機器・AI半導体・記憶装置・電源と冷却設備の事業分野ごとに、主要企業を配置した地図です。",
+  "relatedIndustryIds": [
+    "semiconductor",
+    "ai",
+    "it",
+    "telecom"
+  ],
+  "marketSize": {
+    "value": null,
+    "currency": null,
+    "year": null,
+    "dataStatus": "not_acquired"
+  },
+  "growthRate": {
+    "value": null,
+    "year": null,
+    "dataStatus": "not_acquired"
+  },
+  "groups": [
+    {
+      "groupId": "hyperscaler",
+      "nameJa": "クラウド事業者",
+      "nameEn": "Cloud Providers",
+      "color": "#2563eb",
+      "descriptionJa": "サーバーや記憶装置をインターネット越しに貸し出す分野。"
+    },
+    {
+      "groupId": "dc-operator",
+      "nameJa": "データセンター事業者",
+      "nameEn": "Data Center Operators",
+      "color": "#16a34a",
+      "descriptionJa": "サーバーを置く建物・電力・回線を貸し出す分野。"
+    },
+    {
+      "groupId": "server",
+      "nameJa": "サーバー・ネットワーク機器",
+      "nameEn": "Servers & Networking",
+      "color": "#0d9488",
+      "descriptionJa": "サーバーや通信機器を作る分野。"
+    },
+    {
+      "groupId": "chips",
+      "nameJa": "AI・サーバー向け半導体",
+      "nameEn": "AI & Server Chips",
+      "color": "#9333ea",
+      "descriptionJa": "サーバーの計算を担う GPU・CPU・通信用の半導体の分野。"
+    },
+    {
+      "groupId": "storage",
+      "nameJa": "メモリー・記憶装置",
+      "nameEn": "Memory & Storage",
+      "color": "#e11d48",
+      "descriptionJa": "データを記憶する半導体メモリーや HDD の分野。"
+    },
+    {
+      "groupId": "facility",
+      "nameJa": "電源・冷却設備",
+      "nameEn": "Power & Cooling",
+      "color": "#d97706",
+      "descriptionJa": "データセンターの電力・冷却を支える設備の分野。"
+    }
+  ]
+}

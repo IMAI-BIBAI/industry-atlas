@@ -1,14 +1,13 @@
 // 関係性の編集（元帳 data/master/relationships/<業界>.json）。
 // 公開されるのは「確認済み」で http(s) の出典があるものだけ（build.py が書き出す）。未確認のものはこの画面の中に留まる。
 import { useEffect, useMemo, useState } from 'react';
-import { Badge, Btn, Card, Field, inputCls, useToast } from './ui';
+import { Badge, Btn, Card, Field, IndustryPicker, inputCls, useAdminIndustry, useToast } from './ui';
 import { saveFile, todayIso, useFile, type MasterCompany, type MasterFile } from './api';
 import type { DataStatus, ExternalParty, OwnershipBasis, Relationship, RelationType } from '../types/data';
 import { RELATION_ORDER, RELATION_STYLES } from '../utils/relations';
 import { LineSample } from '../components/graph/Legend';
 import { extractRelations, type Extracted } from './extract';
 
-const INDUSTRY = 'semiconductor';
 const STATUS: { v: DataStatus; label: string }[] = [
   { v: 'pending', label: '確認待ち' },
   { v: 'verified', label: '確認済み' },
@@ -54,6 +53,7 @@ const announcedOnly = (r: Relationship) => !!r.announcedAt && !r.validFrom;
 type Filter = 'all' | 'verified' | 'pending' | 'sample' | 'past';
 
 export function RelationsPage() {
+  const INDUSTRY = useAdminIndustry();
   const file = useFile<Relationship[]>(`relationships/${INDUSTRY}`);
   const master = useFile<MasterFile>('master');
   const toast = useToast();
@@ -131,7 +131,7 @@ export function RelationsPage() {
 
   return (
     <div className="grid gap-5">
-      <Card title={`関係性の元帳（${rows.length}件・公開 ${rows.filter(willPublish).length}件）`} actions={<Btn kind="primary" onClick={() => setEdit(blank())}>＋ 関係を追加</Btn>}>
+      <Card title={`関係性の元帳（${rows.length}件・公開 ${rows.filter(willPublish).length}件）`} actions={<><IndustryPicker /><Btn kind="primary" onClick={() => setEdit(blank())}>＋ 関係を追加</Btn></>}>
         <p className="text-xs text-muted mb-3 leading-relaxed">
           地図に載るのは「確認済み」で出典（http の URL）があるものだけです。確認待ち・見本・非公開はこの画面の中だけに残ります。
           Wikidata・GLEIF から見つかった候補は「確認待ち」の画面の「関係性の候補」に出ます。

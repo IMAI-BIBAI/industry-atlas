@@ -1,13 +1,13 @@
 // 業界管理・地図配置の編集：分野の名前・色・説明・位置、分野内の企業の並び順・固定・分野の移動
 import { useEffect, useState } from 'react';
-import { Badge, Btn, Card, Field, inputCls, useToast } from './ui';
+import { Badge, Btn, Card, Field, IndustryPicker, inputCls, useAdminIndustry, useToast } from './ui';
 import { saveFile, useFile, type MasterFile } from './api';
 import type { IndustryDetail, IndustryLayout, LayoutNode } from '../types/data';
 import { Flag } from '../components/common/Flag';
 
-const INDUSTRY = 'semiconductor';
 
 export function LayoutPage() {
+  const INDUSTRY = useAdminIndustry();
   const ind = useFile<IndustryDetail>(`industry/${INDUSTRY}`);
   const lay = useFile<IndustryLayout>(`layout/${INDUSTRY}`);
   const master = useFile<MasterFile>('master');
@@ -82,6 +82,7 @@ export function LayoutPage() {
         title={`${industry.nameJa}業界`}
         actions={
           <>
+            <IndustryPicker />
             <a href={`#/industry/${INDUSTRY}`} target="_blank" rel="noopener noreferrer" className="px-3.5 py-1.5 rounded-lg text-sm font-semibold border border-line-strong bg-surface-solid hover:bg-chip">
               地図で確認 ↗
             </a>

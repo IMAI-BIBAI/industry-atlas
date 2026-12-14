@@ -1,0 +1,178 @@
+{
+  "industryId": "game",
+  "layoutVersion": "0.1",
+  "groups": [
+    {
+      "groupId": "platform",
+      "col": 0,
+      "row": 0,
+      "cols": 2
+    },
+    {
+      "groupId": "dev-jp",
+      "col": 1,
+      "row": 0,
+      "cols": 2
+    },
+    {
+      "groupId": "dev-ov",
+      "col": 2,
+      "row": 0,
+      "cols": 2
+    },
+    {
+      "groupId": "dev-asia",
+      "col": 3,
+      "row": 0,
+      "cols": 2
+    },
+    {
+      "groupId": "engine",
+      "col": 0,
+      "row": 1,
+      "cols": 2
+    }
+  ],
+  "nodes": [
+    {
+      "nodeId": "n-game-nintendo",
+      "groupId": "platform",
+      "companyId": "c-000083",
+      "order": 1,
+      "locked": false
+    },
+    {
+      "nodeId": "n-game-sony",
+      "groupId": "platform",
+      "companyId": "c-000084",
+      "order": 2,
+      "locked": false
+    },
+    {
+      "nodeId": "n-game-microsoft",
+      "groupId": "platform",
+      "companyId": "c-000066",
+      "order": 3,
+      "locked": false
+    },
+    {
+      "nodeId": "n-game-roblox",
+      "groupId": "platform",
+      "companyId": "c-000095",
+      "order": 4,
+      "locked": false
+    },
+    {
+      "nodeId": "n-game-bandai",
+      "groupId": "dev-jp",
+      "companyId": "c-000085",
+      "order": 1,
+      "locked": false
+    },
+    {
+      "nodeId": "n-game-squareenix",
+      "groupId": "dev-jp",
+      "companyId": "c-000086",
+      "order": 2,
+      "locked": false
+    },
+    {
+      "nodeId": "n-game-capcom",
+      "groupId": "dev-jp",
+      "companyId": "c-000087",
+      "order": 3,
+      "locked": false
+    },
+    {
+      "nodeId": "n-game-konami",
+      "groupId": "dev-jp",
+      "companyId": "c-000088",
+      "order": 4,
+      "locked": false
+    },
+    {
+      "nodeId": "n-game-segasammy",
+      "groupId": "dev-jp",
+      "companyId": "c-000089",
+      "order": 5,
+      "locked": false
+    },
+    {
+      "nodeId": "n-game-koeitecmo",
+      "groupId": "dev-jp",
+      "companyId": "c-000090",
+      "order": 6,
+      "locked": false
+    },
+    {
+      "nodeId": "n-game-nexon",
+      "groupId": "dev-jp",
+      "companyId": "c-000091",
+      "order": 7,
+      "locked": false
+    },
+    {
+      "nodeId": "n-game-ea",
+      "groupId": "dev-ov",
+      "companyId": "c-000092",
+      "order": 1,
+      "locked": false
+    },
+    {
+      "nodeId": "n-game-taketwo",
+      "groupId": "dev-ov",
+      "companyId": "c-000093",
+      "order": 2,
+      "locked": false
+    },
+    {
+      "nodeId": "n-game-ubisoft",
+      "groupId": "dev-ov",
+      "companyId": "c-000094",
+      "order": 3,
+      "locked": false
+    },
+    {
+      "nodeId": "n-game-tencent",
+      "groupId": "dev-asia",
+      "companyId": "c-000096",
+      "order": 1,
+      "locked": false
+    },
+    {
+      "nodeId": "n-game-netease",
+      "groupId": "dev-asia",
+      "companyId": "c-000097",
+      "order": 2,
+      "locked": false
+    },
+    {
+      "nodeId": "n-game-krafton",
+      "groupId": "dev-asia",
+      "companyId": "c-000098",
+      "order": 3,
+      "locked": false
+    },
+    {
+      "nodeId": "n-game-unity",
+      "groupId": "engine",
+      "companyId": "c-000099",
+      "order": 1,
+      "locked": false
+    },
+    {
+      "nodeId": "n-game-amd",
+      "groupId": "engine",
+      "companyId": "c-000002",
+      "order": 2,
+      "locked": false
+    },
+    {
+      "nodeId": "n-game-nvidia",
+      "groupId": "engine",
+      "companyId": "c-000001",
+      "order": 3,
+      "locked": false
+    }
+  ]
+}

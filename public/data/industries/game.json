@@ -1,0 +1,61 @@
+{
+  "industryId": "game",
+  "nameJa": "ゲーム",
+  "nameEn": "Games",
+  "titleJa": "世界のゲーム業界地図",
+  "descriptionJa": "ゲーム機・プラットフォーム、日本と海外のゲーム開発・販売、ゲームエンジン・技術の事業分野ごとに、主要企業を配置した地図です。",
+  "relatedIndustryIds": [
+    "entertainment",
+    "smartphone",
+    "semiconductor",
+    "internet"
+  ],
+  "marketSize": {
+    "value": null,
+    "currency": null,
+    "year": null,
+    "dataStatus": "not_acquired"
+  },
+  "growthRate": {
+    "value": null,
+    "year": null,
+    "dataStatus": "not_acquired"
+  },
+  "groups": [
+    {
+      "groupId": "platform",
+      "nameJa": "ゲーム機・プラットフォーム",
+      "nameEn": "Consoles & Platforms",
+      "color": "#2563eb",
+      "descriptionJa": "ゲーム機と、ゲームを販売・配信する場を運営する分野。"
+    },
+    {
+      "groupId": "dev-jp",
+      "nameJa": "ゲーム開発・販売（日本）",
+      "nameEn": "Publishers (Japan)",
+      "color": "#16a34a",
+      "descriptionJa": "本社が日本のゲーム開発・販売会社の分野。"
+    },
+    {
+      "groupId": "dev-ov",
+      "nameJa": "ゲーム開発・販売（欧米）",
+      "nameEn": "Publishers (US & Europe)",
+      "color": "#0d9488",
+      "descriptionJa": "本社が米国・欧州のゲーム開発・販売会社の分野。"
+    },
+    {
+      "groupId": "dev-asia",
+      "nameJa": "ゲーム開発・販売（中国・韓国）",
+      "nameEn": "Publishers (China & Korea)",
+      "color": "#e11d48",
+      "descriptionJa": "本社が中国・韓国のゲーム開発・販売会社の分野。"
+    },
+    {
+      "groupId": "engine",
+      "nameJa": "ゲームエンジン・技術",
+      "nameEn": "Engines & Technology",
+      "color": "#9333ea",
+      "descriptionJa": "ゲームを作る道具（ゲームエンジン）や、ゲーム機の頭脳となる半導体の分野。"
+    }
+  ]
+}

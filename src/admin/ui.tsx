@@ -1,5 +1,39 @@
 // 管理者用ツールの共通部品
 import { createContext, useContext, useState, type ReactNode } from 'react';
+import { useSearchParams } from 'react-router-dom';
+import { useJson } from '../hooks/useJson';
+import type { IndustryCategory } from '../types/data';
+
+/** 管理ツールで編集する業界（URL の ?industry=。無ければ半導体） */
+export function useAdminIndustry(): string {
+  const [sp] = useSearchParams();
+  return sp.get('industry') || 'semiconductor';
+}
+
+/** 編集する業界を選ぶ（公開中の業界だけ） */
+export function IndustryPicker() {
+  const [sp, setSp] = useSearchParams();
+  const cats = useJson<IndustryCategory[]>('industries/index.json');
+  const cur = sp.get('industry') || 'semiconductor';
+  return (
+    <select
+      aria-label="編集する業界"
+      value={cur}
+      onChange={(e) => {
+        const next = new URLSearchParams(sp);
+        next.set('industry', e.target.value);
+        setSp(next);
+      }}
+      className="rounded-lg border border-line-strong bg-surface-solid px-3 py-1.5 text-sm"
+    >
+      {(cats.data ?? []).filter((c) => c.status === 'available').map((c) => (
+        <option key={c.industryId} value={c.industryId}>
+          {c.nameJa}
+        </option>
+      ))}
+    </select>
+  );
+}
 
 export function Card({ title, actions, children, className = '' }: { title?: ReactNode; actions?: ReactNode; children: ReactNode; className?: string }) {
   return (

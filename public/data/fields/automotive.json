@@ -1,0 +1,284 @@
+{
+  "industryId": "automotive",
+  "dataStatus": "sample",
+  "noteJa": "分野の中の小分類と企業の振り分けは、表示確認用の見本（手入力）です。1社が複数の小分類に入ることがあります。",
+  "fields": [
+    {
+      "groupId": "oem",
+      "subgroups": [
+        {
+          "subgroupId": "oem-jp",
+          "nameJa": "日本",
+          "nameEn": "Japan",
+          "descriptionJa": "本社が日本の完成車メーカー。",
+          "companyIds": [
+            "c-000034",
+            "c-000035",
+            "c-000036",
+            "c-000037",
+            "c-000038",
+            "c-000039"
+          ]
+        },
+        {
+          "subgroupId": "oem-eu",
+          "nameJa": "欧州",
+          "nameEn": "Europe",
+          "descriptionJa": "本社が欧州の完成車メーカー。",
+          "companyIds": [
+            "c-000040",
+            "c-000041",
+            "c-000042",
+            "c-000043"
+          ]
+        },
+        {
+          "subgroupId": "oem-us",
+          "nameJa": "米国",
+          "nameEn": "United States",
+          "descriptionJa": "本社が米国の完成車メーカー。",
+          "companyIds": [
+            "c-000044",
+            "c-000045"
+          ]
+        },
+        {
+          "subgroupId": "oem-kr",
+          "nameJa": "韓国",
+          "nameEn": "Korea",
+          "descriptionJa": "本社が韓国の完成車メーカー。",
+          "companyIds": [
+            "c-000046",
+            "c-000047"
+          ]
+        }
+      ],
+      "explainJa": "数万点の部品を組み合わせて自動車を作り、自社のブランドで販売する分野です。開発・組み立て・販売網・アフターサービスまでを担い、業界の中心にいます。",
+      "roleJa": "部品メーカーから部品を集め、車として組み立てて世界に販売します。",
+      "exampleJa": "トヨタ自動車は、ハイブリッド車を含めて世界で最も多くの車を販売する完成車メーカーの一つです。",
+      "terms": [
+        {
+          "term": "完成車メーカー（OEM）",
+          "descJa": "自社ブランドの自動車を製造・販売する会社。自動車業界では OEM と呼ぶことが多い。"
+        },
+        {
+          "term": "ハイブリッド車（HV）",
+          "descJa": "エンジンとモーターの両方で走る車。"
+        }
+      ]
+    },
+    {
+      "groupId": "ev",
+      "subgroups": [
+        {
+          "subgroupId": "ev-us",
+          "nameJa": "米国",
+          "nameEn": "United States",
+          "descriptionJa": "本社が米国のEVメーカー。",
+          "companyIds": [
+            "c-000048",
+            "c-000050"
+          ]
+        },
+        {
+          "subgroupId": "ev-cn",
+          "nameJa": "中国",
+          "nameEn": "China",
+          "descriptionJa": "本社が中国のEVメーカー。",
+          "companyIds": [
+            "c-000049",
+            "c-000051"
+          ]
+        }
+      ],
+      "explainJa": "電池とモーターで走る電気自動車（EV）を中心に作る分野です。ソフトウェアで機能を更新する車づくりや、電池の自社生産など、従来の完成車メーカーと違うやり方で成長してきました。",
+      "roleJa": "電動化を先頭で進め、従来の完成車メーカーと競います。",
+      "exampleJa": "BYD は電池の製造から始まり、EV とプラグインハイブリッド車で販売台数を大きく伸ばしました。",
+      "terms": [
+        {
+          "term": "EV（電気自動車）",
+          "descJa": "電池にためた電気でモーターを回して走る車。"
+        },
+        {
+          "term": "PHEV",
+          "descJa": "外部から充電できるハイブリッド車（プラグインハイブリッド車）。"
+        }
+      ]
+    },
+    {
+      "groupId": "parts",
+      "subgroups": [
+        {
+          "subgroupId": "parts-jp",
+          "nameJa": "日本",
+          "nameEn": "Japan",
+          "descriptionJa": "本社が日本の部品メーカー。",
+          "companyIds": [
+            "c-000052",
+            "c-000053"
+          ]
+        },
+        {
+          "subgroupId": "parts-ov",
+          "nameJa": "欧州・北米",
+          "nameEn": "Europe & North America",
+          "descriptionJa": "本社が欧州・北米の部品メーカー。",
+          "companyIds": [
+            "c-000054",
+            "c-000055"
+          ]
+        }
+      ],
+      "explainJa": "自動車に使う部品を作り、完成車メーカーに納める分野です。大手の部品メーカーは、複数の完成車メーカーと取引し、電装品や変速機など得意な分野で世界に部品を供給します。",
+      "roleJa": "完成車メーカーの開発に合わせて部品を設計・生産し、車の性能を支えます。",
+      "exampleJa": "デンソーは、エアコンやエンジン制御の部品などを世界の完成車メーカーに納めています。",
+      "terms": [
+        {
+          "term": "Tier1（ティア1）",
+          "descJa": "完成車メーカーに直接部品を納める一次部品メーカー。"
+        },
+        {
+          "term": "電装品",
+          "descJa": "電気で動く部品（モーター・センサー・制御装置など）。"
+        }
+      ]
+    },
+    {
+      "groupId": "tire",
+      "subgroups": [
+        {
+          "subgroupId": "tire-all",
+          "nameJa": "主要メーカー",
+          "nameEn": "Major Makers",
+          "descriptionJa": "世界の主要なタイヤメーカー。",
+          "companyIds": [
+            "c-000056",
+            "c-000057",
+            "c-000058",
+            "c-000059",
+            "c-000054"
+          ]
+        }
+      ],
+      "explainJa": "ゴムや補強材を組み合わせてタイヤを作る分野です。新車に付けるタイヤのほか、交換用のタイヤの販売も大きな事業です。",
+      "roleJa": "完成車メーカーに新車用のタイヤを納め、交換用のタイヤを販売店に供給します。",
+      "exampleJa": "ブリヂストンとミシュランは、世界のタイヤ市場で首位を争う2社です。",
+      "terms": [
+        {
+          "term": "新車装着用タイヤ",
+          "descJa": "工場で新車に取り付けるタイヤ。"
+        },
+        {
+          "term": "市販用（交換用）タイヤ",
+          "descJa": "すり減ったタイヤの交換などで販売店が売るタイヤ。"
+        }
+      ]
+    },
+    {
+      "groupId": "battery",
+      "subgroups": [
+        {
+          "subgroupId": "bat-cn",
+          "nameJa": "中国",
+          "nameEn": "China",
+          "descriptionJa": "本社が中国の電池メーカー。",
+          "companyIds": [
+            "c-000060",
+            "c-000049"
+          ]
+        },
+        {
+          "subgroupId": "bat-kr",
+          "nameJa": "韓国",
+          "nameEn": "Korea",
+          "descriptionJa": "本社が韓国の電池メーカー。",
+          "companyIds": [
+            "c-000061",
+            "c-000063"
+          ]
+        },
+        {
+          "subgroupId": "bat-jp",
+          "nameJa": "日本",
+          "nameEn": "Japan",
+          "descriptionJa": "本社が日本の電池メーカー。",
+          "companyIds": [
+            "c-000062"
+          ]
+        }
+      ],
+      "explainJa": "EV やハイブリッド車に積む電池（主にリチウムイオン電池）を作る分野です。電池は EV の値段の大きな部分を占め、航続距離や充電時間を左右します。",
+      "roleJa": "電池のセルやパックを作り、完成車メーカーに供給します。",
+      "exampleJa": "CATL は、世界の車載電池で最も大きな供給量をもつメーカーです。",
+      "terms": [
+        {
+          "term": "リチウムイオン電池",
+          "descJa": "リチウムイオンが正極と負極の間を行き来して充放電する電池。"
+        },
+        {
+          "term": "LFP電池",
+          "descJa": "正極にリン酸鉄リチウムを使う電池。安く、安全性が高い。"
+        }
+      ]
+    },
+    {
+      "groupId": "auto-semi",
+      "subgroups": [
+        {
+          "subgroupId": "asemi-all",
+          "nameJa": "主要メーカー",
+          "nameEn": "Major Makers",
+          "descriptionJa": "車載向けの比率が高い半導体メーカー。",
+          "companyIds": [
+            "c-000012",
+            "c-000064",
+            "c-000013"
+          ]
+        }
+      ],
+      "explainJa": "エンジンやブレーキを制御するマイコン、モーターに電力を送るパワー半導体など、車に使う半導体を作る分野です。電動化と自動運転で、1台あたりの半導体の量が増えています。",
+      "roleJa": "部品メーカーや完成車メーカーに、制御と電力変換の半導体を供給します。",
+      "exampleJa": "ルネサスエレクトロニクスは、車載マイコンの大手です。",
+      "terms": [
+        {
+          "term": "マイコン",
+          "descJa": "小さなコンピューターを1つのチップにまとめた半導体。機器の制御に使う。"
+        },
+        {
+          "term": "パワー半導体",
+          "descJa": "大きな電力を変換・制御する半導体。EV のモーター制御などに使う。"
+        }
+      ]
+    }
+  ],
+  "guideNoteJa": "分野の説明は、一般的な知識をもとに Industry Atlas が書いた解説です（出典データではありません）。",
+  "flow": {
+    "titleJa": "自動車ができるまで",
+    "main": [
+      [
+        "parts",
+        "tire"
+      ],
+      [
+        "oem",
+        "ev"
+      ]
+    ],
+    "mainLabelsJa": [
+      "部品",
+      "完成車"
+    ],
+    "support": [
+      "battery",
+      "auto-semi"
+    ],
+    "supportLabelJa": "電動化・電子化を支える",
+    "supportNoteJa": "電池・半導体を部品メーカーと完成車メーカーへ供給",
+    "usedByJa": [
+      "個人",
+      "物流",
+      "カーシェア"
+    ],
+    "endJa": "完成した自動車は、販売店やレンタル・カーシェア、物流会社などを通じて使われます。"
+  }
+}

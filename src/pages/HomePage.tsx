@@ -1,6 +1,7 @@
 import { useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { useJson } from '../hooks/useJson';
+import { useFinanceData } from '../hooks/useFinanceData';
 import type { Company, IndustryCategory, Manifest } from '../types/data';
 import { Flag } from '../components/common/Flag';
 import { SampleBanner } from '../components/common/Header';
@@ -18,7 +19,21 @@ const REGIONS = [
 
 export function HomePage() {
   const { data: industries } = useJson<IndustryCategory[]>('industries/index.json');
-  const { data: companies } = useJson<Company[]>('companies/semiconductor.json');
+  // 公開中のすべての業界の企業（同じ企業が複数の業界に載るときは、最初の業界だけ）
+  const { byIndustry } = useFinanceData();
+  const companies = useMemo(() => {
+    const seen = new Set<string>();
+    const out: { c: Company; industryId: string }[] = [];
+    for (const { industry, companies: cs } of byIndustry ?? []) {
+      for (const c of cs) {
+        if (seen.has(c.companyId)) continue;
+        seen.add(c.companyId);
+        out.push({ c, industryId: industry.industryId });
+      }
+    }
+    return out;
+  }, [byIndustry]);
+  const semiCount = byIndustry?.find((x) => x.industry.industryId === 'semiconductor')?.companies.length;
   const { data: manifest } = useJson<Manifest>('manifest.json');
   const [q, setQ] = useState('');
 
@@ -29,8 +44,8 @@ export function HomePage() {
       industries: (industries ?? []).filter(
         (i) => i.nameJa.toLowerCase().includes(k) || i.nameEn.toLowerCase().includes(k) || i.examples.some((e) => e.toLowerCase().includes(k)),
       ),
-      companies: (companies ?? []).filter(
-        (c) =>
+      companies: companies.filter(
+        ({ c }) =>
           c.nameJa.toLowerCase().includes(k) ||
           c.nameEn.toLowerCase().includes(k) ||
           c.aliases.some((a) => a.toLowerCase().includes(k)) ||
@@ -79,10 +94,10 @@ export function HomePage() {
                     {i.status !== 'available' && <span className="text-xs text-faint">準備中</span>}
                   </Link>
                 ))}
-                {results.companies.map((c) => (
+                {results.companies.map(({ c, industryId }) => (
                   <Link
                     key={c.companyId}
-                    to={`/industry/semiconductor?q=${encodeURIComponent(c.nameJa)}`}
+                    to={`/industry/${industryId}?q=${encodeURIComponent(c.nameJa)}`}
                     className="flex items-center gap-3 px-5 py-2.5 hover:bg-chip border-b border-line-soft"
                   >
                     <span className="text-xs text-emerald-600 font-semibold">企業</span>
@@ -110,7 +125,7 @@ export function HomePage() {
               <p className="text-xs font-semibold text-accent mb-1">業界地図を公開中</p>
               <h3 className="text-xl font-bold mb-2">世界の半導体業界地図</h3>
               <p className="text-sm text-ink-2 leading-relaxed mb-4">
-                設計・ファウンドリー・製造装置・材料・メモリーなど8分野、{companies?.length ?? '…'}社を配置しています。
+                設計・ファウンドリー・製造装置・材料・メモリーなど8分野、{semiCount ?? '…'}社を配置しています。
               </p>
               <span className="inline-block px-4 py-2 rounded-lg btn-grad text-sm font-semibold">
                 地図を開く →

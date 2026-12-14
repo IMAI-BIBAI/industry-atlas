@@ -1,0 +1,253 @@
+{
+  "industryId": "cloud",
+  "dataStatus": "sample",
+  "noteJa": "分野の中の小分類と企業の振り分けは、表示確認用の見本（手入力）です。1社が複数の小分類に入ることがあります。",
+  "fields": [
+    {
+      "groupId": "hyperscaler",
+      "subgroups": [
+        {
+          "subgroupId": "cloud-us",
+          "nameJa": "米国",
+          "nameEn": "United States",
+          "descriptionJa": "本社が米国のクラウド事業者。",
+          "companyIds": [
+            "c-000065",
+            "c-000066",
+            "c-000067",
+            "c-000068"
+          ]
+        },
+        {
+          "subgroupId": "cloud-cn",
+          "nameJa": "中国",
+          "nameEn": "China",
+          "descriptionJa": "本社が中国のクラウド事業者。",
+          "companyIds": [
+            "c-000069"
+          ]
+        }
+      ],
+      "explainJa": "自社の巨大なデータセンターに置いたサーバーや記憶装置を、インターネット越しに必要な分だけ貸し出す分野です。利用者は機器を買わずに、使った分だけ料金を払います。",
+      "roleJa": "データセンターと機器に大きく投資し、世界中の企業や開発者にクラウドサービスを提供します。",
+      "exampleJa": "アマゾンの AWS、マイクロソフトの Azure、グーグルの Google Cloud が世界の大手です。",
+      "terms": [
+        {
+          "term": "クラウド",
+          "descJa": "サーバーやソフトウェアを、インターネット越しにサービスとして使う形。"
+        },
+        {
+          "term": "ハイパースケーラー",
+          "descJa": "世界規模の巨大なデータセンター網をもつクラウド事業者。"
+        }
+      ]
+    },
+    {
+      "groupId": "dc-operator",
+      "subgroups": [
+        {
+          "subgroupId": "dco-us",
+          "nameJa": "米国",
+          "nameEn": "United States",
+          "descriptionJa": "本社が米国のデータセンター事業者。",
+          "companyIds": [
+            "c-000070",
+            "c-000071"
+          ]
+        },
+        {
+          "subgroupId": "dco-jp",
+          "nameJa": "日本",
+          "nameEn": "Japan",
+          "descriptionJa": "本社が日本のデータセンター事業者。",
+          "companyIds": [
+            "c-000072",
+            "c-000073"
+          ]
+        }
+      ],
+      "explainJa": "サーバーを置くための建物と、電力・冷却・通信回線をそろえて貸し出す分野です。クラウド事業者や企業が、自前で建てる代わりに場所を借ります。",
+      "roleJa": "安定した電力と回線をもつ建物を用意し、利用者の機器を預かって動かし続けます。",
+      "exampleJa": "エクイニクスは、世界の多くの都市でデータセンターを運営し、企業どうしの回線をつなぐ場も提供しています。",
+      "terms": [
+        {
+          "term": "コロケーション",
+          "descJa": "データセンターの場所・電力・回線を借りて、自社の機器を置くこと。"
+        },
+        {
+          "term": "PUE",
+          "descJa": "データセンター全体の電力を IT 機器の電力で割った値。1 に近いほど効率がよい。"
+        }
+      ]
+    },
+    {
+      "groupId": "server",
+      "subgroups": [
+        {
+          "subgroupId": "srv",
+          "nameJa": "サーバー",
+          "nameEn": "Servers",
+          "descriptionJa": "サーバーを作る会社。",
+          "companyIds": [
+            "c-000074",
+            "c-000075",
+            "c-000076",
+            "c-000079"
+          ]
+        },
+        {
+          "subgroupId": "net",
+          "nameJa": "ネットワーク機器",
+          "nameEn": "Networking",
+          "descriptionJa": "データセンターの通信機器を作る会社。",
+          "companyIds": [
+            "c-000077",
+            "c-000078"
+          ]
+        }
+      ],
+      "explainJa": "計算をするサーバーや、サーバーどうしをつなぐ通信機器を作る分野です。生成AIの広がりで、GPU を何台も積んだ AI サーバーの需要が急に増えました。",
+      "roleJa": "半導体や記憶装置を組み合わせて機器にし、クラウド事業者や企業に納めます。",
+      "exampleJa": "スーパー・マイクロ・コンピューターは、AI向けのサーバーで売上を大きく伸ばしました。",
+      "terms": [
+        {
+          "term": "サーバー",
+          "descJa": "ネットワーク越しに計算やデータを提供するコンピューター。"
+        },
+        {
+          "term": "スイッチ",
+          "descJa": "多くの機器をつないで、データを行き先へ振り分ける通信機器。"
+        }
+      ]
+    },
+    {
+      "groupId": "chips",
+      "subgroups": [
+        {
+          "subgroupId": "chips-all",
+          "nameJa": "主要メーカー",
+          "nameEn": "Major Makers",
+          "descriptionJa": "データセンター向けの売上が大きい半導体メーカー。",
+          "companyIds": [
+            "c-000001",
+            "c-000002",
+            "c-000010",
+            "c-000004"
+          ]
+        }
+      ],
+      "explainJa": "サーバーの頭脳となる CPU や、AI の計算を速く行う GPU、データセンターの通信用の半導体を作る分野です。",
+      "roleJa": "サーバーメーカーやクラウド事業者に、計算と通信の半導体を供給します。",
+      "exampleJa": "エヌビディアの GPU は、生成AIの学習に広く使われています。",
+      "terms": [
+        {
+          "term": "GPU",
+          "descJa": "多くの計算を同時に行うのが得意な半導体。AI の計算に使う。"
+        },
+        {
+          "term": "アクセラレーター",
+          "descJa": "特定の計算（AIなど）を速くするための専用の半導体や装置。"
+        }
+      ]
+    },
+    {
+      "groupId": "storage",
+      "subgroups": [
+        {
+          "subgroupId": "mem",
+          "nameJa": "メモリー",
+          "nameEn": "Memory",
+          "descriptionJa": "DRAM・HBM・NANDフラッシュのメーカー。",
+          "companyIds": [
+            "c-000015",
+            "c-000016",
+            "c-000011"
+          ]
+        },
+        {
+          "subgroupId": "hdd",
+          "nameJa": "HDD・ストレージ",
+          "nameEn": "HDD & Storage",
+          "descriptionJa": "ハードディスクなどの記憶装置のメーカー。",
+          "companyIds": [
+            "c-000080"
+          ]
+        }
+      ],
+      "explainJa": "データを一時的に置くメモリー（DRAM・HBM）と、長く保存する記憶装置（SSD・HDD）を作る分野です。AI サーバーでは、GPU のそばに置く高速なメモリー（HBM）が欠かせません。",
+      "roleJa": "サーバーメーカーやクラウド事業者に、メモリーと記憶装置を供給します。",
+      "exampleJa": "SKハイニックスは、AI向けの HBM で先行しています。",
+      "terms": [
+        {
+          "term": "HBM",
+          "descJa": "メモリーのチップを積み重ねて高速にしたメモリー。AI 向けの GPU と組み合わせる。"
+        },
+        {
+          "term": "HDD",
+          "descJa": "磁気の円盤にデータを記録する記憶装置。大容量で安い。"
+        }
+      ]
+    },
+    {
+      "groupId": "facility",
+      "subgroups": [
+        {
+          "subgroupId": "fac-all",
+          "nameJa": "主要メーカー",
+          "nameEn": "Major Makers",
+          "descriptionJa": "データセンター向けの電源・冷却設備のメーカー。",
+          "companyIds": [
+            "c-000081",
+            "c-000082"
+          ]
+        }
+      ],
+      "explainJa": "データセンターに電気を安定して送る電源設備や、熱くなった機器を冷やす冷却設備を作る分野です。AI サーバーは電力と熱が大きいため、この分野の重要さが増しています。",
+      "roleJa": "停電に備える電源装置や冷却装置を、データセンター事業者に納めます。",
+      "exampleJa": "バーティブやシュナイダーエレクトリックは、データセンター向けの電源と冷却の大手です。",
+      "terms": [
+        {
+          "term": "UPS",
+          "descJa": "停電のときにも電気を送り続ける装置（無停電電源装置）。"
+        },
+        {
+          "term": "液冷",
+          "descJa": "水などの液体で機器を冷やす方法。空気より多くの熱を運べる。"
+        }
+      ]
+    }
+  ],
+  "guideNoteJa": "分野の説明は、一般的な知識をもとに Industry Atlas が書いた解説です（出典データではありません）。",
+  "flow": {
+    "titleJa": "クラウドが届くまで",
+    "main": [
+      [
+        "chips",
+        "storage"
+      ],
+      [
+        "server"
+      ],
+      [
+        "hyperscaler",
+        "dc-operator"
+      ]
+    ],
+    "mainLabelsJa": [
+      "部品",
+      "機器",
+      "サービス"
+    ],
+    "support": [
+      "facility"
+    ],
+    "supportLabelJa": "データセンターを支える",
+    "supportNoteJa": "電源・冷却の設備をデータセンターへ供給",
+    "usedByJa": [
+      "企業のシステム",
+      "動画・アプリ",
+      "生成AI"
+    ],
+    "endJa": "クラウドは、企業のシステム・動画配信・スマートフォンのアプリ・生成AIなどに使われます。"
+  }
+}

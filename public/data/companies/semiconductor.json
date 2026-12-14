@@ -36,9 +36,9 @@
         "半導体産業"
       ],
       "productsJa": [
+        "ソフトウェア",
         "GPU",
-        "チップセット",
-        "ソフトウェア"
+        "チップセット"
       ],
       "employees": {
         "value": 42000,
@@ -419,7 +419,7 @@
           }
         ]
       },
-      "retrievedAt": "2026-12-09",
+      "retrievedAt": "2026-12-14",
       "sourceRef": "src-wikidata"
     },
     "gleif": {
@@ -440,7 +440,7 @@
         "status": "exception",
         "reason": "NON_CONSOLIDATING"
       },
-      "retrievedAt": "2026-12-09",
+      "retrievedAt": "2026-12-14",
       "sourceRef": "src-gleif"
     },
     "sec": null
@@ -483,8 +483,8 @@
         "電気産業"
       ],
       "productsJa": [
-        "AMDマイクロプロセッサ",
         "フレーム取り込み装置",
+        "AMDマイクロプロセッサ",
         "GPU",
         "チップセット",
         "マイクロプロセッサ"
@@ -828,7 +828,7 @@
           }
         ]
       },
-      "retrievedAt": "2026-12-09",
+      "retrievedAt": "2026-12-14",
       "sourceRef": "src-wikidata"
     },
     "gleif": {
@@ -849,7 +849,7 @@
         "status": "exception",
         "reason": "NO_KNOWN_PERSON"
       },
-      "retrievedAt": "2026-12-09",
+      "retrievedAt": "2026-12-14",
       "sourceRef": "src-gleif"
     },
     "sec": null
@@ -891,11 +891,11 @@
         "半導体産業"
       ],
       "productsJa": [
+        "Snapdragon",
         "BREW",
         "ネットワーク機器",
-        "Snapdragon",
-        "ソフトウェア",
-        "コンピューター・ハードウェア"
+        "コンピューター・ハードウェア",
+        "ソフトウェア"
       ],
       "employees": {
         "value": 45000,
@@ -1226,7 +1226,7 @@
           }
         ]
       },
-      "retrievedAt": "2026-12-09",
+      "retrievedAt": "2026-12-14",
       "sourceRef": "src-wikidata"
     },
     "gleif": {
@@ -1247,7 +1247,7 @@
         "status": "exception",
         "reason": "NATURAL_PERSONS"
       },
-      "retrievedAt": "2026-12-09",
+      "retrievedAt": "2026-12-14",
       "sourceRef": "src-gleif"
     },
     "sec": null
@@ -1303,7 +1303,7 @@
         "totalAssets": [],
         "employees": []
       },
-      "retrievedAt": "2026-12-09",
+      "retrievedAt": "2026-12-14",
       "sourceRef": "src-wikidata"
     },
     "gleif": {
@@ -1324,7 +1324,7 @@
         "status": "exception",
         "reason": "NO_LEI"
       },
-      "retrievedAt": "2026-12-09",
+      "retrievedAt": "2026-12-14",
       "sourceRef": "src-gleif"
     },
     "sec": null
@@ -1429,7 +1429,7 @@
           }
         ]
       },
-      "retrievedAt": "2026-12-09",
+      "retrievedAt": "2026-12-14",
       "sourceRef": "src-wikidata"
     },
     "gleif": {
@@ -1450,7 +1450,7 @@
         "status": "exception",
         "reason": "NON_CONSOLIDATING"
       },
-      "retrievedAt": "2026-12-09",
+      "retrievedAt": "2026-12-14",
       "sourceRef": "src-gleif"
     },
     "sec": null
@@ -1486,9 +1486,9 @@
       "descriptionJa": "台湾の半導体製造企業",
       "descriptionEn": "semiconductor foundry company headquartered in Taiwan",
       "foundedYear": 1987,
-      "website": "https://www.tsmc.com/chinese",
+      "website": "https://www.tsmc.com/",
       "lei": "549300KB6NK5SBD14S87",
-      "isin": "US8740391003",
+      "isin": "TW0002330008",
       "headquartersCity": "新竹科学園区",
       "headquartersCountry": "TW",
       "industriesJa": [
@@ -1592,7 +1592,7 @@
           }
         ]
       },
-      "retrievedAt": "2026-12-09",
+      "retrievedAt": "2026-12-14",
       "sourceRef": "src-wikidata"
     },
     "gleif": {
@@ -1613,7 +1613,7 @@
         "status": "exception",
         "reason": "NO_KNOWN_PERSON"
       },
-      "retrievedAt": "2026-12-09",
+      "retrievedAt": "2026-12-14",
       "sourceRef": "src-gleif"
     },
     "sec": null
@@ -1751,7 +1751,7 @@
           }
         ]
       },
-      "retrievedAt": "2026-12-09",
+      "retrievedAt": "2026-12-14",
       "sourceRef": "src-wikidata"
     },
     "gleif": {
@@ -1772,7 +1772,7 @@
         "status": "exception",
         "reason": "NON_CONSOLIDATING"
       },
-      "retrievedAt": "2026-12-09",
+      "retrievedAt": "2026-12-14",
       "sourceRef": "src-gleif"
     },
     "sec": null
@@ -1831,7 +1831,7 @@
         "totalAssets": [],
         "employees": []
       },
-      "retrievedAt": "2026-12-09",
+      "retrievedAt": "2026-12-14",
       "sourceRef": "src-wikidata"
     },
     "gleif": {
@@ -1852,7 +1852,7 @@
         "status": "exception",
         "reason": "NO_KNOWN_PERSON"
       },
-      "retrievedAt": "2026-12-09",
+      "retrievedAt": "2026-12-14",
       "sourceRef": "src-gleif"
     },
     "sec": null
@@ -1909,7 +1909,7 @@
         "totalAssets": [],
         "employees": []
       },
-      "retrievedAt": "2026-12-09",
+      "retrievedAt": "2026-12-14",
       "sourceRef": "src-wikidata"
     },
     "gleif": {
@@ -1930,7 +1930,7 @@
         "status": "exception",
         "reason": "NON_PUBLIC"
       },
-      "retrievedAt": "2026-12-09",
+      "retrievedAt": "2026-12-14",
       "sourceRef": "src-gleif"
     },
     "sec": null
@@ -1967,8 +1967,8 @@
       "headquartersCity": "サンタ・クララ",
       "headquartersCountry": "US",
       "industriesJa": [
-        "半導体産業",
-        "電気産業"
+        "電気産業",
+        "半導体産業"
       ],
       "productsJa": [],
       "employees": {
@@ -2339,7 +2339,7 @@
           }
         ]
       },
-      "retrievedAt": "2026-12-09",
+      "retrievedAt": "2026-12-14",
       "sourceRef": "src-wikidata"
     },
     "gleif": {
@@ -2360,7 +2360,7 @@
         "status": "exception",
         "reason": "NON_CONSOLIDATING"
       },
-      "retrievedAt": "2026-12-09",
+      "retrievedAt": "2026-12-14",
       "sourceRef": "src-gleif"
     },
     "sec": null
@@ -2589,7 +2589,7 @@
           }
         ]
       },
-      "retrievedAt": "2026-12-09",
+      "retrievedAt": "2026-12-14",
       "sourceRef": "src-wikidata"
     },
     "gleif": {
@@ -2610,7 +2610,7 @@
         "status": "exception",
         "reason": "NO_KNOWN_PERSON"
       },
-      "retrievedAt": "2026-12-09",
+      "retrievedAt": "2026-12-14",
       "sourceRef": "src-gleif"
     },
     "sec": null
@@ -2647,8 +2647,8 @@
       "headquartersCity": "ノビーベルク",
       "headquartersCountry": "DE",
       "industriesJa": [
-        "半導体産業",
-        "電気産業"
+        "電気産業",
+        "半導体産業"
       ],
       "productsJa": [],
       "employees": {
@@ -2696,7 +2696,7 @@
           }
         ]
       },
-      "retrievedAt": "2026-12-09",
+      "retrievedAt": "2026-12-14",
       "sourceRef": "src-wikidata"
     },
     "gleif": {
@@ -2717,7 +2717,7 @@
         "status": "exception",
         "reason": "NO_KNOWN_PERSON"
       },
-      "retrievedAt": "2026-12-09",
+      "retrievedAt": "2026-12-14",
       "sourceRef": "src-gleif"
     },
     "sec": null
@@ -2771,7 +2771,7 @@
         "totalAssets": [],
         "employees": []
       },
-      "retrievedAt": "2026-12-09",
+      "retrievedAt": "2026-12-14",
       "sourceRef": "src-wikidata"
     },
     "gleif": {
@@ -2792,7 +2792,7 @@
         "status": "exception",
         "reason": "NO_KNOWN_PERSON"
       },
-      "retrievedAt": "2026-12-09",
+      "retrievedAt": "2026-12-14",
       "sourceRef": "src-gleif"
     },
     "sec": null,
@@ -3025,7 +3025,7 @@
         "totalAssets": [],
         "employees": []
       },
-      "retrievedAt": "2026-12-09",
+      "retrievedAt": "2026-12-14",
       "sourceRef": "src-wikidata"
     },
     "gleif": {
@@ -3037,7 +3037,7 @@
       "hqCity": "京都府 京都市",
       "entityStatus": "ACTIVE",
       "registrationStatus": "ISSUED",
-      "lastUpdate": "2025-12-12",
+      "lastUpdate": "2026-12-12",
       "directParent": {
         "status": "exception",
         "reason": "NO_KNOWN_PERSON"
@@ -3046,7 +3046,7 @@
         "status": "exception",
         "reason": "NO_KNOWN_PERSON"
       },
-      "retrievedAt": "2026-12-09",
+      "retrievedAt": "2026-12-14",
       "sourceRef": "src-gleif"
     },
     "sec": null,
@@ -3416,7 +3416,7 @@
         "totalAssets": [],
         "employees": []
       },
-      "retrievedAt": "2026-12-09",
+      "retrievedAt": "2026-12-14",
       "sourceRef": "src-wikidata"
     },
     "gleif": {
@@ -3437,7 +3437,7 @@
         "status": "exception",
         "reason": "NO_KNOWN_PERSON"
       },
-      "retrievedAt": "2026-12-09",
+      "retrievedAt": "2026-12-14",
       "sourceRef": "src-gleif"
     },
     "sec": null
@@ -3724,7 +3724,7 @@
           }
         ]
       },
-      "retrievedAt": "2026-12-09",
+      "retrievedAt": "2026-12-14",
       "sourceRef": "src-wikidata"
     },
     "gleif": {
@@ -3745,7 +3745,7 @@
         "status": "exception",
         "reason": "NON_CONSOLIDATING"
       },
-      "retrievedAt": "2026-12-09",
+      "retrievedAt": "2026-12-14",
       "sourceRef": "src-gleif"
     },
     "sec": null
@@ -3800,7 +3800,7 @@
         "totalAssets": [],
         "employees": []
       },
-      "retrievedAt": "2026-12-09",
+      "retrievedAt": "2026-12-14",
       "sourceRef": "src-wikidata"
     },
     "gleif": null,
@@ -4018,7 +4018,7 @@
       "lei": "724500Y6DUVHQD6OXN27",
       "isin": "NL0010273215",
       "headquartersCity": "フェルトホーヴェン",
-      "headquartersCountry": null,
+      "headquartersCountry": "NL",
       "industriesJa": [
         "半導体産業"
       ],
@@ -4182,7 +4182,7 @@
           }
         ]
       },
-      "retrievedAt": "2026-12-09",
+      "retrievedAt": "2026-12-14",
       "sourceRef": "src-wikidata"
     },
     "gleif": {
@@ -4203,7 +4203,7 @@
         "status": "exception",
         "reason": "NO_KNOWN_PERSON"
       },
-      "retrievedAt": "2026-12-09",
+      "retrievedAt": "2026-12-14",
       "sourceRef": "src-gleif"
     },
     "sec": null
@@ -4262,7 +4262,7 @@
         "totalAssets": [],
         "employees": []
       },
-      "retrievedAt": "2026-12-09",
+      "retrievedAt": "2026-12-14",
       "sourceRef": "src-wikidata"
     },
     "gleif": {
@@ -4283,7 +4283,7 @@
         "status": "exception",
         "reason": "NON_CONSOLIDATING"
       },
-      "retrievedAt": "2026-12-09",
+      "retrievedAt": "2026-12-14",
       "sourceRef": "src-gleif"
     },
     "sec": null,
@@ -4785,7 +4785,7 @@
         "totalAssets": [],
         "employees": []
       },
-      "retrievedAt": "2026-12-09",
+      "retrievedAt": "2026-12-14",
       "sourceRef": "src-wikidata"
     },
     "gleif": {
@@ -4806,7 +4806,7 @@
         "status": "exception",
         "reason": "NO_KNOWN_PERSON"
       },
-      "retrievedAt": "2026-12-09",
+      "retrievedAt": "2026-12-14",
       "sourceRef": "src-gleif"
     },
     "sec": null
@@ -5067,7 +5067,7 @@
         "totalAssets": [],
         "employees": []
       },
-      "retrievedAt": "2026-12-09",
+      "retrievedAt": "2026-12-14",
       "sourceRef": "src-wikidata"
     },
     "gleif": {
@@ -5088,7 +5088,7 @@
         "status": "exception",
         "reason": "NO_KNOWN_PERSON"
       },
-      "retrievedAt": "2026-12-09",
+      "retrievedAt": "2026-12-14",
       "sourceRef": "src-gleif"
     },
     "sec": null
@@ -5326,7 +5326,7 @@
         "totalAssets": [],
         "employees": []
       },
-      "retrievedAt": "2026-12-09",
+      "retrievedAt": "2026-12-14",
       "sourceRef": "src-wikidata"
     },
     "gleif": {
@@ -5347,7 +5347,7 @@
         "status": "exception",
         "reason": "NO_KNOWN_PERSON"
       },
-      "retrievedAt": "2026-12-09",
+      "retrievedAt": "2026-12-14",
       "sourceRef": "src-gleif"
     },
     "sec": null
@@ -5398,7 +5398,7 @@
         "totalAssets": [],
         "employees": []
       },
-      "retrievedAt": "2026-12-09",
+      "retrievedAt": "2026-12-14",
       "sourceRef": "src-wikidata"
     },
     "gleif": {
@@ -5419,7 +5419,7 @@
         "status": "exception",
         "reason": "NO_KNOWN_PERSON"
       },
-      "retrievedAt": "2026-12-09",
+      "retrievedAt": "2026-12-14",
       "sourceRef": "src-gleif"
     },
     "sec": null,
@@ -5649,7 +5649,7 @@
         "totalAssets": [],
         "employees": []
       },
-      "retrievedAt": "2026-12-09",
+      "retrievedAt": "2026-12-14",
       "sourceRef": "src-wikidata"
     },
     "gleif": null,
@@ -5891,7 +5891,7 @@
           }
         ]
       },
-      "retrievedAt": "2026-12-09",
+      "retrievedAt": "2026-12-14",
       "sourceRef": "src-wikidata"
     },
     "gleif": {
@@ -5912,7 +5912,7 @@
         "status": "exception",
         "reason": "NO_KNOWN_PERSON"
       },
-      "retrievedAt": "2026-12-09",
+      "retrievedAt": "2026-12-14",
       "sourceRef": "src-gleif"
     },
     "sec": null,
@@ -6144,7 +6144,7 @@
         "totalAssets": [],
         "employees": []
       },
-      "retrievedAt": "2026-12-09",
+      "retrievedAt": "2026-12-14",
       "sourceRef": "src-wikidata"
     },
     "gleif": {
@@ -6165,7 +6165,7 @@
         "status": "exception",
         "reason": "NO_KNOWN_PERSON"
       },
-      "retrievedAt": "2026-12-09",
+      "retrievedAt": "2026-12-14",
       "sourceRef": "src-gleif"
     },
     "sec": null,
@@ -6412,7 +6412,7 @@
         "totalAssets": [],
         "employees": []
       },
-      "retrievedAt": "2026-12-09",
+      "retrievedAt": "2026-12-14",
       "sourceRef": "src-wikidata"
     },
     "gleif": null,
@@ -6663,7 +6663,7 @@
           }
         ]
       },
-      "retrievedAt": "2026-12-09",
+      "retrievedAt": "2026-12-14",
       "sourceRef": "src-wikidata"
     },
     "gleif": {
@@ -6684,7 +6684,7 @@
         "status": "exception",
         "reason": "NO_KNOWN_PERSON"
       },
-      "retrievedAt": "2026-12-09",
+      "retrievedAt": "2026-12-14",
       "sourceRef": "src-gleif"
     },
     "sec": null,
@@ -6917,7 +6917,7 @@
         "totalAssets": [],
         "employees": []
       },
-      "retrievedAt": "2026-12-09",
+      "retrievedAt": "2026-12-14",
       "sourceRef": "src-wikidata"
     },
     "gleif": {
@@ -6938,7 +6938,7 @@
         "status": "exception",
         "reason": "NON_CONSOLIDATING"
       },
-      "retrievedAt": "2026-12-09",
+      "retrievedAt": "2026-12-14",
       "sourceRef": "src-gleif"
     },
     "sec": null
@@ -6991,7 +6991,7 @@
         "totalAssets": [],
         "employees": []
       },
-      "retrievedAt": "2026-12-09",
+      "retrievedAt": "2026-12-14",
       "sourceRef": "src-wikidata"
     },
     "gleif": {
@@ -7012,7 +7012,7 @@
         "status": "exception",
         "reason": "NON_CONSOLIDATING"
       },
-      "retrievedAt": "2026-12-09",
+      "retrievedAt": "2026-12-14",
       "sourceRef": "src-gleif"
     },
     "sec": null
@@ -7093,7 +7093,7 @@
           }
         ]
       },
-      "retrievedAt": "2026-12-09",
+      "retrievedAt": "2026-12-14",
       "sourceRef": "src-wikidata"
     },
     "gleif": null,

@@ -1,0 +1,68 @@
+{
+  "industryId": "smartphone",
+  "nameJa": "スマートフォン",
+  "nameEn": "Smartphones",
+  "titleJa": "世界のスマートフォン業界地図",
+  "descriptionJa": "端末メーカー・OS・チップ・電子部品・ディスプレイ・組み立て（EMS）の事業分野ごとに、主要企業を配置した地図です。",
+  "relatedIndustryIds": [
+    "semiconductor",
+    "telecom",
+    "electronics",
+    "game"
+  ],
+  "marketSize": {
+    "value": null,
+    "currency": null,
+    "year": null,
+    "dataStatus": "not_acquired"
+  },
+  "growthRate": {
+    "value": null,
+    "year": null,
+    "dataStatus": "not_acquired"
+  },
+  "groups": [
+    {
+      "groupId": "maker",
+      "nameJa": "端末メーカー",
+      "nameEn": "Phone Makers",
+      "color": "#2563eb",
+      "descriptionJa": "スマートフォンを企画し、自社ブランドで販売する分野。"
+    },
+    {
+      "groupId": "os",
+      "nameJa": "OS・サービス",
+      "nameEn": "OS & Services",
+      "color": "#0891b2",
+      "descriptionJa": "スマートフォンの基本ソフト（OS）とアプリの配信の場を提供する分野。"
+    },
+    {
+      "groupId": "chip",
+      "nameJa": "チップ（SoC）",
+      "nameEn": "Chips (SoC)",
+      "color": "#9333ea",
+      "descriptionJa": "スマートフォンの頭脳となる SoC と、その設計・製造の分野。"
+    },
+    {
+      "groupId": "components",
+      "nameJa": "電子部品",
+      "nameEn": "Components",
+      "color": "#0d9488",
+      "descriptionJa": "コンデンサー・センサー・電池・カバーガラスなどの部品の分野。"
+    },
+    {
+      "groupId": "display",
+      "nameJa": "ディスプレイ",
+      "nameEn": "Displays",
+      "color": "#e11d48",
+      "descriptionJa": "スマートフォンの画面（有機EL・液晶）を作る分野。"
+    },
+    {
+      "groupId": "ems",
+      "nameJa": "組み立て（EMS）",
+      "nameEn": "Assembly (EMS)",
+      "color": "#d97706",
+      "descriptionJa": "端末メーカーから受託してスマートフォンを組み立てる分野。"
+    }
+  ]
+}

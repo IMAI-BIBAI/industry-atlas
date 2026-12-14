@@ -1,0 +1,258 @@
+{
+  "industryId": "smartphone",
+  "dataStatus": "sample",
+  "noteJa": "分野の中の小分類と企業の振り分けは、表示確認用の見本（手入力）です。1社が複数の小分類に入ることがあります。",
+  "fields": [
+    {
+      "groupId": "maker",
+      "subgroups": [
+        {
+          "subgroupId": "mk-us",
+          "nameJa": "米国",
+          "nameEn": "United States",
+          "descriptionJa": "本社が米国の端末メーカー。",
+          "companyIds": [
+            "c-000100"
+          ]
+        },
+        {
+          "subgroupId": "mk-kr",
+          "nameJa": "韓国",
+          "nameEn": "Korea",
+          "descriptionJa": "本社が韓国の端末メーカー。",
+          "companyIds": [
+            "c-000011"
+          ]
+        },
+        {
+          "subgroupId": "mk-cn",
+          "nameJa": "中国",
+          "nameEn": "China",
+          "descriptionJa": "本社が中国の端末メーカー。",
+          "companyIds": [
+            "c-000101",
+            "c-000102",
+            "c-000103"
+          ]
+        },
+        {
+          "subgroupId": "mk-jp",
+          "nameJa": "日本",
+          "nameEn": "Japan",
+          "descriptionJa": "本社が日本の端末メーカー。",
+          "companyIds": [
+            "c-000084"
+          ]
+        }
+      ],
+      "explainJa": "スマートフォンを企画・設計し、自社のブランドで販売する分野です。組み立ては EMS に任せることが多く、デザイン・ソフト・販売網で競います。",
+      "roleJa": "部品と組み立てを手配し、世界の通信会社や販売店を通じて端末を売ります。",
+      "exampleJa": "アップルの iPhone とサムスン電子の Galaxy が、世界の販売台数で上位を争っています。",
+      "terms": [
+        {
+          "term": "フラッグシップ",
+          "descJa": "その会社の最上位の機種。"
+        },
+        {
+          "term": "SIMフリー",
+          "descJa": "特定の通信会社に縛られずに使える端末。"
+        }
+      ]
+    },
+    {
+      "groupId": "os",
+      "subgroups": [
+        {
+          "subgroupId": "os-all",
+          "nameJa": "主要な会社",
+          "nameEn": "Major Companies",
+          "descriptionJa": "スマートフォンの OS を提供する会社。",
+          "companyIds": [
+            "c-000067",
+            "c-000100"
+          ]
+        }
+      ],
+      "explainJa": "スマートフォンを動かす基本ソフト（OS）と、アプリを配信するストアを提供する分野です。世界のスマートフォンの大半は Android か iOS で動いています。",
+      "roleJa": "OS を端末メーカーに提供し、アプリの配信の場を運営します。",
+      "exampleJa": "グーグル（アルファベット）の Android は、多くのメーカーの端末に使われています。",
+      "terms": [
+        {
+          "term": "OS",
+          "descJa": "機械を動かす基本のソフトウェア（Android・iOS など）。"
+        },
+        {
+          "term": "アプリストア",
+          "descJa": "アプリを配信・販売する場（Google Play・App Store）。"
+        }
+      ]
+    },
+    {
+      "groupId": "chip",
+      "subgroups": [
+        {
+          "subgroupId": "soc",
+          "nameJa": "SoC設計",
+          "nameEn": "SoC Design",
+          "descriptionJa": "スマートフォン向け SoC を設計する会社。",
+          "companyIds": [
+            "c-000003",
+            "c-000005"
+          ]
+        },
+        {
+          "subgroupId": "socip",
+          "nameJa": "設計IP・製造",
+          "nameEn": "IP & Foundry",
+          "descriptionJa": "SoC の設計の土台と製造を担う会社。",
+          "companyIds": [
+            "c-000033",
+            "c-000006"
+          ]
+        }
+      ],
+      "explainJa": "CPU・GPU・通信機能などを1つにまとめた SoC（システム・オン・チップ）を設計・製造する分野です。スマートフォンの性能や電池の持ちを大きく左右します。",
+      "roleJa": "端末メーカーに SoC を供給します。設計は Arm の技術を土台にし、製造は主に TSMC が担います。",
+      "exampleJa": "クアルコムの Snapdragon とメディアテックの Dimensity が、Android 端末の主な SoC です。",
+      "terms": [
+        {
+          "term": "SoC",
+          "descJa": "CPU・GPU・通信などの機能を1つのチップにまとめた半導体。"
+        },
+        {
+          "term": "モデム",
+          "descJa": "電波で通信するための回路。5G などの通信に使う。"
+        }
+      ]
+    },
+    {
+      "groupId": "components",
+      "subgroups": [
+        {
+          "subgroupId": "cmp-jp",
+          "nameJa": "日本",
+          "nameEn": "Japan",
+          "descriptionJa": "本社が日本の部品メーカー。",
+          "companyIds": [
+            "c-000104",
+            "c-000105",
+            "c-000084"
+          ]
+        },
+        {
+          "subgroupId": "cmp-ov",
+          "nameJa": "韓国・米国",
+          "nameEn": "Korea & US",
+          "descriptionJa": "本社が韓国・米国の部品メーカー。",
+          "companyIds": [
+            "c-000106",
+            "c-000107"
+          ]
+        }
+      ],
+      "explainJa": "1台のスマートフォンに数百〜千個以上使われるコンデンサーや、カメラのイメージセンサー、電池、画面を守るガラスなどを作る分野です。小さく高性能な部品で日本の会社が強い分野です。",
+      "roleJa": "端末メーカーや EMS に部品を供給します。",
+      "exampleJa": "村田製作所は、スマートフォンに多く使われる積層セラミックコンデンサーの大手です。",
+      "terms": [
+        {
+          "term": "積層セラミックコンデンサー（MLCC）",
+          "descJa": "電気をためたり、ノイズを取り除いたりする小さな部品。"
+        },
+        {
+          "term": "イメージセンサー",
+          "descJa": "光を電気の信号に変える、カメラの目にあたる半導体。"
+        }
+      ]
+    },
+    {
+      "groupId": "display",
+      "subgroups": [
+        {
+          "subgroupId": "disp-all",
+          "nameJa": "主要メーカー",
+          "nameEn": "Major Makers",
+          "descriptionJa": "スマートフォン向けの画面を作る会社。",
+          "companyIds": [
+            "c-000011",
+            "c-000108",
+            "c-000109"
+          ]
+        }
+      ],
+      "explainJa": "スマートフォンの画面となる有機EL や液晶のパネルを作る分野です。高価な部品の一つで、折りたためる画面などの新しい技術もここから生まれます。",
+      "roleJa": "端末メーカーにディスプレイのパネルを供給します。",
+      "exampleJa": "有機EL のパネルは、サムスングループ・LGディスプレイ・BOE などが主に作っています。",
+      "terms": [
+        {
+          "term": "有機EL（OLED）",
+          "descJa": "画素そのものが光る画面。薄く、黒がはっきり見える。"
+        }
+      ]
+    },
+    {
+      "groupId": "ems",
+      "subgroups": [
+        {
+          "subgroupId": "ems-tw",
+          "nameJa": "台湾",
+          "nameEn": "Taiwan",
+          "descriptionJa": "本社が台湾の EMS。",
+          "companyIds": [
+            "c-000110",
+            "c-000111"
+          ]
+        },
+        {
+          "subgroupId": "ems-cn",
+          "nameJa": "中国",
+          "nameEn": "China",
+          "descriptionJa": "本社が中国の EMS。",
+          "companyIds": [
+            "c-000112"
+          ]
+        }
+      ],
+      "explainJa": "端末メーカーから注文を受けて、部品を集めてスマートフォンを組み立てる分野（EMS）です。巨大な工場で大量に、短い期間で作るのが強みです。",
+      "roleJa": "部品を調達して端末を組み立て、端末メーカーに納めます。",
+      "exampleJa": "鴻海精密工業（フォックスコン）は、iPhone の組み立てを多く受託しています。",
+      "terms": [
+        {
+          "term": "EMS",
+          "descJa": "電子機器の製造を受託するサービス（Electronics Manufacturing Service）。"
+        }
+      ]
+    }
+  ],
+  "guideNoteJa": "分野の説明は、一般的な知識をもとに Industry Atlas が書いた解説です（出典データではありません）。",
+  "flow": {
+    "titleJa": "スマートフォンができるまで",
+    "main": [
+      [
+        "chip",
+        "components",
+        "display"
+      ],
+      [
+        "ems"
+      ],
+      [
+        "maker"
+      ]
+    ],
+    "mainLabelsJa": [
+      "部品",
+      "組み立て",
+      "端末"
+    ],
+    "support": [
+      "os"
+    ],
+    "supportLabelJa": "ソフトとサービス",
+    "supportNoteJa": "端末で動く OS とアプリの配信の場を提供",
+    "usedByJa": [
+      "個人",
+      "企業"
+    ],
+    "endJa": "完成したスマートフォンは、通信会社や販売店を通じて利用者に届きます。"
+  }
+}

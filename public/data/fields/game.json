@@ -1,0 +1,207 @@
+{
+  "industryId": "game",
+  "dataStatus": "sample",
+  "noteJa": "分野の中の小分類と企業の振り分けは、表示確認用の見本（手入力）です。1社が複数の小分類に入ることがあります。",
+  "fields": [
+    {
+      "groupId": "platform",
+      "subgroups": [
+        {
+          "subgroupId": "console",
+          "nameJa": "ゲーム機",
+          "nameEn": "Consoles",
+          "descriptionJa": "家庭用ゲーム機を作る会社。",
+          "companyIds": [
+            "c-000083",
+            "c-000084",
+            "c-000066"
+          ]
+        },
+        {
+          "subgroupId": "ugc",
+          "nameJa": "遊びの場",
+          "nameEn": "Game Platforms",
+          "descriptionJa": "利用者が作ったゲームも遊べる場を運営する会社。",
+          "companyIds": [
+            "c-000095"
+          ]
+        }
+      ],
+      "explainJa": "ゲーム機を作り、その上で動くゲームの販売や配信の場を運営する分野です。自社でゲームを作るほか、他社のゲームの売上の一部を手数料として受け取ります。",
+      "roleJa": "遊ぶための機械と販売の場を用意し、開発会社と遊ぶ人をつなぎます。",
+      "exampleJa": "任天堂の Nintendo Switch、ソニーの PlayStation、マイクロソフトの Xbox が主なゲーム機です。",
+      "terms": [
+        {
+          "term": "プラットフォーム",
+          "descJa": "ゲームを動かし、販売・配信する土台（ゲーム機やストア）。"
+        },
+        {
+          "term": "ファーストパーティー",
+          "descJa": "ゲーム機を作る会社が、自社で開発・販売するゲーム。"
+        }
+      ]
+    },
+    {
+      "groupId": "dev-jp",
+      "subgroups": [
+        {
+          "subgroupId": "devjp-all",
+          "nameJa": "主要な会社",
+          "nameEn": "Major Publishers",
+          "descriptionJa": "本社が日本のゲーム会社。",
+          "companyIds": [
+            "c-000085",
+            "c-000086",
+            "c-000087",
+            "c-000088",
+            "c-000089",
+            "c-000090",
+            "c-000091"
+          ]
+        }
+      ],
+      "explainJa": "ゲームを企画・開発し、販売する日本の会社の分野です。長く続くシリーズ作品や、アニメ・漫画などのキャラクター（IP）を生かしたゲームに強みがあります。",
+      "roleJa": "ゲームを作って、ゲーム機・パソコン・スマートフォン向けに世界で販売します。",
+      "exampleJa": "カプコンの「モンスターハンター」など、海外でも多く売れるシリーズがあります。",
+      "terms": [
+        {
+          "term": "パブリッシャー",
+          "descJa": "ゲームの販売・宣伝を担う会社。開発も行うことが多い。"
+        },
+        {
+          "term": "IP",
+          "descJa": "キャラクターや作品の世界などの知的財産。ゲーム・アニメ・グッズに使う。"
+        }
+      ]
+    },
+    {
+      "groupId": "dev-ov",
+      "subgroups": [
+        {
+          "subgroupId": "devov-all",
+          "nameJa": "主要な会社",
+          "nameEn": "Major Publishers",
+          "descriptionJa": "本社が米国・欧州のゲーム会社。",
+          "companyIds": [
+            "c-000092",
+            "c-000093",
+            "c-000094"
+          ]
+        }
+      ],
+      "explainJa": "スポーツ・アクションなどの大作ゲームを作って世界で販売する欧米の会社の分野です。発売後も追加の内容を配信して、長く遊ばれるようにしています。",
+      "roleJa": "大きな開発チームで大作を作り、世界のゲーム機とパソコン向けに販売します。",
+      "exampleJa": "テイクツーは「グランド・セフト・オート」シリーズの販売元です。",
+      "terms": [
+        {
+          "term": "AAAタイトル",
+          "descJa": "大きな予算と開発チームで作る大作ゲーム。"
+        },
+        {
+          "term": "ライブサービス",
+          "descJa": "発売後も更新や追加の内容を配信し続けるゲームの運営の形。"
+        }
+      ]
+    },
+    {
+      "groupId": "dev-asia",
+      "subgroups": [
+        {
+          "subgroupId": "devcn",
+          "nameJa": "中国",
+          "nameEn": "China",
+          "descriptionJa": "本社が中国のゲーム会社。",
+          "companyIds": [
+            "c-000096",
+            "c-000097"
+          ]
+        },
+        {
+          "subgroupId": "devkr",
+          "nameJa": "韓国",
+          "nameEn": "Korea",
+          "descriptionJa": "本社が韓国のゲーム会社。",
+          "companyIds": [
+            "c-000098"
+          ]
+        }
+      ],
+      "explainJa": "スマートフォンとパソコン向けのオンラインゲームに強い、中国・韓国の会社の分野です。無料で遊べてアイテムなどで売上を得る形が中心です。",
+      "roleJa": "オンラインゲームを開発・運営し、世界の利用者に配信します。",
+      "exampleJa": "テンセントは、売上で世界最大級のゲーム会社です。",
+      "terms": [
+        {
+          "term": "基本無料（F2P）",
+          "descJa": "無料で遊べて、アイテムなどの購入で売上を得る形。"
+        },
+        {
+          "term": "モバイルゲーム",
+          "descJa": "スマートフォンで遊ぶゲーム。"
+        }
+      ]
+    },
+    {
+      "groupId": "engine",
+      "subgroups": [
+        {
+          "subgroupId": "eng",
+          "nameJa": "ゲームエンジン",
+          "nameEn": "Game Engines",
+          "descriptionJa": "ゲームエンジンを提供する会社。",
+          "companyIds": [
+            "c-000099"
+          ]
+        },
+        {
+          "subgroupId": "gchip",
+          "nameJa": "ゲーム機・パソコン向け半導体",
+          "nameEn": "Gaming Chips",
+          "descriptionJa": "ゲーム機やゲーム用パソコンの半導体を作る会社。",
+          "companyIds": [
+            "c-000002",
+            "c-000001"
+          ]
+        }
+      ],
+      "explainJa": "ゲームを効率よく作るためのソフトウェア（ゲームエンジン）や、ゲーム機・ゲーム用パソコンで映像を描く半導体を提供する分野です。",
+      "roleJa": "開発会社に道具を、ゲーム機メーカーに半導体を提供して、ゲームづくりを支えます。",
+      "exampleJa": "PlayStation 5 と Xbox Series X|S には、AMD が設計した半導体が使われています。",
+      "terms": [
+        {
+          "term": "ゲームエンジン",
+          "descJa": "画面の表示・物理の動き・音などをまとめて扱う、ゲーム開発用のソフトウェア。"
+        }
+      ]
+    }
+  ],
+  "guideNoteJa": "分野の説明は、一般的な知識をもとに Industry Atlas が書いた解説です（出典データではありません）。",
+  "flow": {
+    "titleJa": "ゲームが届くまで",
+    "main": [
+      [
+        "engine"
+      ],
+      [
+        "dev-jp",
+        "dev-ov",
+        "dev-asia"
+      ],
+      [
+        "platform"
+      ]
+    ],
+    "mainLabelsJa": [
+      "開発の道具",
+      "開発・販売",
+      "遊ぶ場所"
+    ],
+    "support": [],
+    "supportLabelJa": "",
+    "usedByJa": [
+      "ゲーム機",
+      "パソコン",
+      "スマホ"
+    ],
+    "endJa": "ゲームは、ゲーム機・パソコン・スマートフォンで、ダウンロードや配信を通じて遊ばれます。"
+  }
+}

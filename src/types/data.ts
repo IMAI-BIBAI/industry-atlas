@@ -251,6 +251,8 @@ export interface IndustryFlow {
   mainLabelsJa: string[];
   support: string[];
   supportLabelJa: string;
+  supportNoteJa?: string; // 支える分野の補足（例：材料・装置を製造工場へ供給）
+  usedByJa?: string[]; // 「使われる先」の例
   endJa: string;
 }
 

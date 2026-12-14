@@ -1,0 +1,219 @@
+{
+  "industryId": "cloud",
+  "layoutVersion": "0.1",
+  "groups": [
+    {
+      "groupId": "hyperscaler",
+      "col": 0,
+      "row": 0,
+      "cols": 2
+    },
+    {
+      "groupId": "dc-operator",
+      "col": 1,
+      "row": 0,
+      "cols": 2
+    },
+    {
+      "groupId": "server",
+      "col": 2,
+      "row": 0,
+      "cols": 2
+    },
+    {
+      "groupId": "chips",
+      "col": 3,
+      "row": 0,
+      "cols": 2
+    },
+    {
+      "groupId": "storage",
+      "col": 0,
+      "row": 1,
+      "cols": 2
+    },
+    {
+      "groupId": "facility",
+      "col": 1,
+      "row": 1,
+      "cols": 2
+    }
+  ],
+  "nodes": [
+    {
+      "nodeId": "n-clou-amazon",
+      "groupId": "hyperscaler",
+      "companyId": "c-000065",
+      "order": 1,
+      "locked": false
+    },
+    {
+      "nodeId": "n-clou-microsoft",
+      "groupId": "hyperscaler",
+      "companyId": "c-000066",
+      "order": 2,
+      "locked": false
+    },
+    {
+      "nodeId": "n-clou-alphabet",
+      "groupId": "hyperscaler",
+      "companyId": "c-000067",
+      "order": 3,
+      "locked": false
+    },
+    {
+      "nodeId": "n-clou-oracle",
+      "groupId": "hyperscaler",
+      "companyId": "c-000068",
+      "order": 4,
+      "locked": false
+    },
+    {
+      "nodeId": "n-clou-alibaba",
+      "groupId": "hyperscaler",
+      "companyId": "c-000069",
+      "order": 5,
+      "locked": false
+    },
+    {
+      "nodeId": "n-clou-equinix",
+      "groupId": "dc-operator",
+      "companyId": "c-000070",
+      "order": 1,
+      "locked": false
+    },
+    {
+      "nodeId": "n-clou-dlr",
+      "groupId": "dc-operator",
+      "companyId": "c-000071",
+      "order": 2,
+      "locked": false
+    },
+    {
+      "nodeId": "n-clou-ntt",
+      "groupId": "dc-operator",
+      "companyId": "c-000072",
+      "order": 3,
+      "locked": false
+    },
+    {
+      "nodeId": "n-clou-sakura",
+      "groupId": "dc-operator",
+      "companyId": "c-000073",
+      "order": 4,
+      "locked": false
+    },
+    {
+      "nodeId": "n-clou-dell",
+      "groupId": "server",
+      "companyId": "c-000074",
+      "order": 1,
+      "locked": false
+    },
+    {
+      "nodeId": "n-clou-hpe",
+      "groupId": "server",
+      "companyId": "c-000075",
+      "order": 2,
+      "locked": false
+    },
+    {
+      "nodeId": "n-clou-smci",
+      "groupId": "server",
+      "companyId": "c-000076",
+      "order": 3,
+      "locked": false
+    },
+    {
+      "nodeId": "n-clou-fujitsu",
+      "groupId": "server",
+      "companyId": "c-000079",
+      "order": 4,
+      "locked": false
+    },
+    {
+      "nodeId": "n-clou-cisco",
+      "groupId": "server",
+      "companyId": "c-000077",
+      "order": 5,
+      "locked": false
+    },
+    {
+      "nodeId": "n-clou-arista",
+      "groupId": "server",
+      "companyId": "c-000078",
+      "order": 6,
+      "locked": false
+    },
+    {
+      "nodeId": "n-clou-nvidia",
+      "groupId": "chips",
+      "companyId": "c-000001",
+      "order": 1,
+      "locked": false
+    },
+    {
+      "nodeId": "n-clou-amd",
+      "groupId": "chips",
+      "companyId": "c-000002",
+      "order": 2,
+      "locked": false
+    },
+    {
+      "nodeId": "n-clou-intel",
+      "groupId": "chips",
+      "companyId": "c-000010",
+      "order": 3,
+      "locked": false
+    },
+    {
+      "nodeId": "n-clou-broadcom",
+      "groupId": "chips",
+      "companyId": "c-000004",
+      "order": 4,
+      "locked": false
+    },
+    {
+      "nodeId": "n-clou-skhynix",
+      "groupId": "storage",
+      "companyId": "c-000015",
+      "order": 1,
+      "locked": false
+    },
+    {
+      "nodeId": "n-clou-micron",
+      "groupId": "storage",
+      "companyId": "c-000016",
+      "order": 2,
+      "locked": false
+    },
+    {
+      "nodeId": "n-clou-samsung",
+      "groupId": "storage",
+      "companyId": "c-000011",
+      "order": 3,
+      "locked": false
+    },
+    {
+      "nodeId": "n-clou-wdc",
+      "groupId": "storage",
+      "companyId": "c-000080",
+      "order": 4,
+      "locked": false
+    },
+    {
+      "nodeId": "n-clou-schneider",
+      "groupId": "facility",
+      "companyId": "c-000081",
+      "order": 1,
+      "locked": false
+    },
+    {
+      "nodeId": "n-clou-vertiv",
+      "groupId": "facility",
+      "companyId": "c-000082",
+      "order": 2,
+      "locked": false
+    }
+  ]
+}

@@ -1,0 +1,6698 @@
+[
+  {
+    "companyId": "c-000001",
+    "nameJa": "エヌビディア",
+    "nameEn": "NVIDIA",
+    "aliases": [
+      "NVIDIA Corporation"
+    ],
+    "headquartersCountry": "US",
+    "listingStatus": "listed",
+    "listings": [
+      {
+        "ticker": "NVDA",
+        "market": "NASDAQ"
+      }
+    ],
+    "keywordsJa": [
+      "GPU",
+      "AI半導体"
+    ],
+    "wikidata": {
+      "qid": "Q182477",
+      "url": "https://www.wikidata.org/wiki/Q182477",
+      "matchMethod": "ticker",
+      "labelJa": "Nvidia",
+      "labelEn": "Nvidia",
+      "descriptionJa": "アメリカの多国籍テクノロジー企業",
+      "descriptionEn": "American multinational technology company",
+      "foundedYear": 1993,
+      "website": "https://www.nvidia.com/",
+      "lei": "549300S4KLFTLO7GSQ80",
+      "isin": "US67066G1040",
+      "headquartersCity": "サンタ・クララ",
+      "headquartersCountry": "US",
+      "industriesJa": [
+        "半導体産業"
+      ],
+      "productsJa": [
+        "ソフトウェア",
+        "GPU",
+        "チップセット"
+      ],
+      "employees": {
+        "value": 42000,
+        "asOf": "2026-01-25"
+      },
+      "financials": {
+        "revenue": {
+          "value": 215938000000.0,
+          "currency": "USD",
+          "asOf": "2025-01-01"
+        },
+        "operatingIncome": {
+          "value": 130387000000.0,
+          "currency": "USD",
+          "asOf": "2025-01-01"
+        },
+        "netIncome": {
+          "value": 120067000000.0,
+          "currency": "USD",
+          "asOf": "2025-01-01"
+        },
+        "totalAssets": {
+          "value": 206803000000.0,
+          "currency": "USD",
+          "asOf": "2026-01-25"
+        }
+      },
+      "history": {
+        "revenue": [
+          {
+            "value": 4097860000.0,
+            "currency": "USD",
+            "asOf": "2007-01-01"
+          },
+          {
+            "value": 3424859000.0,
+            "currency": "USD",
+            "asOf": "2008-01-01"
+          },
+          {
+            "value": 3326445000.0,
+            "currency": "USD",
+            "asOf": "2009-01-01"
+          },
+          {
+            "value": 3543309000.0,
+            "currency": "USD",
+            "asOf": "2010-01-01"
+          },
+          {
+            "value": 3997930000.0,
+            "currency": "USD",
+            "asOf": "2011-01-01"
+          },
+          {
+            "value": 4280159000.0,
+            "currency": "USD",
+            "asOf": "2012-01-01"
+          },
+          {
+            "value": 4130000000.0,
+            "currency": "USD",
+            "asOf": "2013-01-01"
+          },
+          {
+            "value": 4682000000.0,
+            "currency": "USD",
+            "asOf": "2014-01-01"
+          },
+          {
+            "value": 5010000000.0,
+            "currency": "USD",
+            "asOf": "2015-01-01"
+          },
+          {
+            "value": 6910000000.0,
+            "currency": "USD",
+            "asOf": "2016-01-01"
+          },
+          {
+            "value": 9714000000.0,
+            "currency": "USD",
+            "asOf": "2017-01-01"
+          },
+          {
+            "value": 11716000000.0,
+            "currency": "USD",
+            "asOf": "2018-01-01"
+          },
+          {
+            "value": 10918000000.0,
+            "currency": "USD",
+            "asOf": "2019-01-01"
+          },
+          {
+            "value": 16675000000.0,
+            "currency": "USD",
+            "asOf": "2020-01-01"
+          },
+          {
+            "value": 26914000000.0,
+            "currency": "USD",
+            "asOf": "2021-01-01"
+          },
+          {
+            "value": 26974000000.0,
+            "currency": "USD",
+            "asOf": "2022-01-01"
+          },
+          {
+            "value": 60922000000.0,
+            "currency": "USD",
+            "asOf": "2023-01-01"
+          },
+          {
+            "value": 130497000000.0,
+            "currency": "USD",
+            "asOf": "2024-01-01"
+          },
+          {
+            "value": 215938000000.0,
+            "currency": "USD",
+            "asOf": "2025-01-01"
+          }
+        ],
+        "operatingIncome": [
+          {
+            "value": 836346000.0,
+            "currency": "USD",
+            "asOf": "2007-01-01"
+          },
+          {
+            "value": -70700000.0,
+            "currency": "USD",
+            "asOf": "2008-01-01"
+          },
+          {
+            "value": -98945000.0,
+            "currency": "USD",
+            "asOf": "2009-01-01"
+          },
+          {
+            "value": 255747000.0,
+            "currency": "USD",
+            "asOf": "2010-01-01"
+          },
+          {
+            "value": 648299000.0,
+            "currency": "USD",
+            "asOf": "2011-01-01"
+          },
+          {
+            "value": 648239000.0,
+            "currency": "USD",
+            "asOf": "2012-01-01"
+          },
+          {
+            "value": 496000000.0,
+            "currency": "USD",
+            "asOf": "2013-01-01"
+          },
+          {
+            "value": 759000000.0,
+            "currency": "USD",
+            "asOf": "2014-01-01"
+          },
+          {
+            "value": 747000000.0,
+            "currency": "USD",
+            "asOf": "2015-01-01"
+          },
+          {
+            "value": 1934000000.0,
+            "currency": "USD",
+            "asOf": "2016-01-01"
+          },
+          {
+            "value": 3210000000.0,
+            "currency": "USD",
+            "asOf": "2017-01-01"
+          },
+          {
+            "value": 3804000000.0,
+            "currency": "USD",
+            "asOf": "2018-01-01"
+          },
+          {
+            "value": 2846000000.0,
+            "currency": "USD",
+            "asOf": "2019-01-01"
+          },
+          {
+            "value": 4532000000.0,
+            "currency": "USD",
+            "asOf": "2020-01-01"
+          },
+          {
+            "value": 10041000000.0,
+            "currency": "USD",
+            "asOf": "2021-01-01"
+          },
+          {
+            "value": 4224000000.0,
+            "currency": "USD",
+            "asOf": "2022-01-01"
+          },
+          {
+            "value": 32972000000.0,
+            "currency": "USD",
+            "asOf": "2023-01-01"
+          },
+          {
+            "value": 81453000000.0,
+            "currency": "USD",
+            "asOf": "2024-01-01"
+          },
+          {
+            "value": 130387000000.0,
+            "currency": "USD",
+            "asOf": "2025-01-01"
+          }
+        ],
+        "netIncome": [
+          {
+            "value": 797645000.0,
+            "currency": "USD",
+            "asOf": "2007-01-01"
+          },
+          {
+            "value": -30041000.0,
+            "currency": "USD",
+            "asOf": "2008-01-01"
+          },
+          {
+            "value": -67987000.0,
+            "currency": "USD",
+            "asOf": "2009-01-01"
+          },
+          {
+            "value": 253146000.0,
+            "currency": "USD",
+            "asOf": "2010-01-01"
+          },
+          {
+            "value": 581090000.0,
+            "currency": "USD",
+            "asOf": "2011-01-01"
+          },
+          {
+            "value": 562536000.0,
+            "currency": "USD",
+            "asOf": "2012-01-01"
+          },
+          {
+            "value": 440000000.0,
+            "currency": "USD",
+            "asOf": "2013-01-01"
+          },
+          {
+            "value": 631000000.0,
+            "currency": "USD",
+            "asOf": "2014-01-01"
+          },
+          {
+            "value": 614000000.0,
+            "currency": "USD",
+            "asOf": "2015-01-01"
+          },
+          {
+            "value": 1666000000.0,
+            "currency": "USD",
+            "asOf": "2016-01-01"
+          },
+          {
+            "value": 3047000000.0,
+            "currency": "USD",
+            "asOf": "2017-01-01"
+          },
+          {
+            "value": 4141000000.0,
+            "currency": "USD",
+            "asOf": "2018-01-01"
+          },
+          {
+            "value": 2796000000.0,
+            "currency": "USD",
+            "asOf": "2019-01-01"
+          },
+          {
+            "value": 4332000000.0,
+            "currency": "USD",
+            "asOf": "2020-01-01"
+          },
+          {
+            "value": 9752000000.0,
+            "currency": "USD",
+            "asOf": "2021-01-01"
+          },
+          {
+            "value": 4368000000.0,
+            "currency": "USD",
+            "asOf": "2022-01-01"
+          },
+          {
+            "value": 29760000000.0,
+            "currency": "USD",
+            "asOf": "2023-01-01"
+          },
+          {
+            "value": 72880000000.0,
+            "currency": "USD",
+            "asOf": "2024-01-01"
+          },
+          {
+            "value": 120067000000.0,
+            "currency": "USD",
+            "asOf": "2025-01-01"
+          }
+        ],
+        "totalAssets": [
+          {
+            "value": 7251000000.0,
+            "currency": "USD",
+            "asOf": "2014-01-26"
+          },
+          {
+            "value": 7370000000.0,
+            "currency": "USD",
+            "asOf": "2016-01-31"
+          },
+          {
+            "value": 9841000000.0,
+            "currency": "USD",
+            "asOf": "2017-01-29"
+          },
+          {
+            "value": 11241000000.0,
+            "currency": "USD",
+            "asOf": "2018-01-28"
+          },
+          {
+            "value": 13292000000.0,
+            "currency": "USD",
+            "asOf": "2019-01-27"
+          },
+          {
+            "value": 17315000000.0,
+            "currency": "USD",
+            "asOf": "2020-01-26"
+          },
+          {
+            "value": 111601000000.0,
+            "currency": "USD",
+            "asOf": "2025-01-26"
+          },
+          {
+            "value": 206803000000.0,
+            "currency": "USD",
+            "asOf": "2026-01-25"
+          }
+        ],
+        "employees": [
+          {
+            "value": 11528,
+            "asOf": "2018-01-28"
+          },
+          {
+            "value": 13775,
+            "asOf": "2020-01-26"
+          },
+          {
+            "value": 36000,
+            "asOf": "2025-01-26"
+          },
+          {
+            "value": 42000,
+            "asOf": "2026-01-25"
+          }
+        ]
+      },
+      "retrievedAt": "2026-12-14",
+      "sourceRef": "src-wikidata"
+    },
+    "gleif": {
+      "lei": "549300S4KLFTLO7GSQ80",
+      "url": "https://search.gleif.org/#/record/549300S4KLFTLO7GSQ80",
+      "legalName": "NVIDIA CORPORATION",
+      "legalCountry": "US",
+      "hqCountry": "US",
+      "hqCity": "SANTA CLARA",
+      "entityStatus": "ACTIVE",
+      "registrationStatus": "ISSUED",
+      "lastUpdate": "2026-01-07",
+      "directParent": {
+        "status": "exception",
+        "reason": "NON_CONSOLIDATING"
+      },
+      "ultimateParent": {
+        "status": "exception",
+        "reason": "NON_CONSOLIDATING"
+      },
+      "retrievedAt": "2026-12-14",
+      "sourceRef": "src-gleif"
+    },
+    "sec": null
+  },
+  {
+    "companyId": "c-000002",
+    "nameJa": "AMD",
+    "nameEn": "Advanced Micro Devices",
+    "aliases": [
+      "AMD"
+    ],
+    "headquartersCountry": "US",
+    "listingStatus": "listed",
+    "listings": [
+      {
+        "ticker": "AMD",
+        "market": "NASDAQ"
+      }
+    ],
+    "keywordsJa": [
+      "CPU",
+      "GPU"
+    ],
+    "wikidata": {
+      "qid": "Q128896",
+      "url": "https://www.wikidata.org/wiki/Q128896",
+      "matchMethod": "ticker",
+      "labelJa": "アドバンスト・マイクロ・デバイセズ",
+      "labelEn": "AMD",
+      "descriptionJa": "アメリカの半導体メーカー",
+      "descriptionEn": "American multinational semiconductor company",
+      "foundedYear": 1969,
+      "website": "https://www.amd.com/",
+      "lei": "R2I72C950HOYXII45366",
+      "isin": "US0079031078",
+      "headquartersCity": "サンタ・クララ",
+      "headquartersCountry": "US",
+      "industriesJa": [
+        "半導体産業",
+        "電気産業"
+      ],
+      "productsJa": [
+        "フレーム取り込み装置",
+        "AMDマイクロプロセッサ",
+        "GPU",
+        "チップセット",
+        "マイクロプロセッサ"
+      ],
+      "employees": {
+        "value": 28000,
+        "asOf": "2025-01-01"
+      },
+      "financials": {
+        "revenue": {
+          "value": 34639000000.0,
+          "currency": "USD",
+          "asOf": "2025-01-01"
+        },
+        "operatingIncome": {
+          "value": 3694000000.0,
+          "currency": "USD",
+          "asOf": "2025-01-01"
+        },
+        "netIncome": {
+          "value": 4335000000.0,
+          "currency": "USD",
+          "asOf": "2025-01-01"
+        },
+        "totalAssets": {
+          "value": 12419000000.0,
+          "currency": "USD",
+          "asOf": "2021-01-01"
+        }
+      },
+      "history": {
+        "revenue": [
+          {
+            "value": 5808000000.0,
+            "currency": "USD",
+            "asOf": "2008-01-01"
+          },
+          {
+            "value": 5403000000.0,
+            "currency": "USD",
+            "asOf": "2009-01-01"
+          },
+          {
+            "value": 6494000000.0,
+            "currency": "USD",
+            "asOf": "2010-01-01"
+          },
+          {
+            "value": 6568000000.0,
+            "currency": "USD",
+            "asOf": "2011-01-01"
+          },
+          {
+            "value": 5422000000.0,
+            "currency": "USD",
+            "asOf": "2012-01-01"
+          },
+          {
+            "value": 5299000000.0,
+            "currency": "USD",
+            "asOf": "2013-01-01"
+          },
+          {
+            "value": 5506000000.0,
+            "currency": "USD",
+            "asOf": "2014-01-01"
+          },
+          {
+            "value": 3991000000.0,
+            "currency": "USD",
+            "asOf": "2015-01-01"
+          },
+          {
+            "value": 4319000000.0,
+            "currency": "USD",
+            "asOf": "2016-01-01"
+          },
+          {
+            "value": 5330000000.0,
+            "currency": "USD",
+            "asOf": "2017-01-01"
+          },
+          {
+            "value": 6475000000.0,
+            "currency": "USD",
+            "asOf": "2018-01-01"
+          },
+          {
+            "value": 6480000000.0,
+            "currency": "USD",
+            "asOf": "2019-01-01"
+          },
+          {
+            "value": 9763000000.0,
+            "currency": "USD",
+            "asOf": "2020-01-01"
+          },
+          {
+            "value": 16434000000.0,
+            "currency": "USD",
+            "asOf": "2021-01-01"
+          },
+          {
+            "value": 23601000000.0,
+            "currency": "USD",
+            "asOf": "2022-01-01"
+          },
+          {
+            "value": 22680000000.0,
+            "currency": "USD",
+            "asOf": "2023-01-01"
+          },
+          {
+            "value": 25785000000.0,
+            "currency": "USD",
+            "asOf": "2024-01-01"
+          },
+          {
+            "value": 34639000000.0,
+            "currency": "USD",
+            "asOf": "2025-01-01"
+          }
+        ],
+        "operatingIncome": [
+          {
+            "value": -1955000000.0,
+            "currency": "USD",
+            "asOf": "2008-01-01"
+          },
+          {
+            "value": 664000000.0,
+            "currency": "USD",
+            "asOf": "2009-01-01"
+          },
+          {
+            "value": 848000000.0,
+            "currency": "USD",
+            "asOf": "2010-01-01"
+          },
+          {
+            "value": 368000000.0,
+            "currency": "USD",
+            "asOf": "2011-01-01"
+          },
+          {
+            "value": -1056000000.0,
+            "currency": "USD",
+            "asOf": "2012-01-01"
+          },
+          {
+            "value": 103000000.0,
+            "currency": "USD",
+            "asOf": "2013-01-01"
+          },
+          {
+            "value": -155000000.0,
+            "currency": "USD",
+            "asOf": "2014-01-01"
+          },
+          {
+            "value": -481000000.0,
+            "currency": "USD",
+            "asOf": "2015-01-01"
+          },
+          {
+            "value": -372000000.0,
+            "currency": "USD",
+            "asOf": "2016-01-01"
+          },
+          {
+            "value": 204000000.0,
+            "currency": "USD",
+            "asOf": "2017-01-01"
+          },
+          {
+            "value": 451000000.0,
+            "currency": "USD",
+            "asOf": "2018-01-01"
+          },
+          {
+            "value": 631000000.0,
+            "currency": "USD",
+            "asOf": "2019-01-01"
+          },
+          {
+            "value": 1369000000.0,
+            "currency": "USD",
+            "asOf": "2020-01-01"
+          },
+          {
+            "value": 3648000000.0,
+            "currency": "USD",
+            "asOf": "2021-01-01"
+          },
+          {
+            "value": 1264000000.0,
+            "currency": "USD",
+            "asOf": "2022-01-01"
+          },
+          {
+            "value": 401000000.0,
+            "currency": "USD",
+            "asOf": "2023-01-01"
+          },
+          {
+            "value": 1900000000.0,
+            "currency": "USD",
+            "asOf": "2024-01-01"
+          },
+          {
+            "value": 3694000000.0,
+            "currency": "USD",
+            "asOf": "2025-01-01"
+          }
+        ],
+        "netIncome": [
+          {
+            "value": -3129000000.0,
+            "currency": "USD",
+            "asOf": "2008-01-01"
+          },
+          {
+            "value": 304000000.0,
+            "currency": "USD",
+            "asOf": "2009-01-01"
+          },
+          {
+            "value": 471000000.0,
+            "currency": "USD",
+            "asOf": "2010-01-01"
+          },
+          {
+            "value": 491000000.0,
+            "currency": "USD",
+            "asOf": "2011-01-01"
+          },
+          {
+            "value": -1183000000.0,
+            "currency": "USD",
+            "asOf": "2012-01-01"
+          },
+          {
+            "value": -83000000.0,
+            "currency": "USD",
+            "asOf": "2013-01-01"
+          },
+          {
+            "value": -403000000.0,
+            "currency": "USD",
+            "asOf": "2014-01-01"
+          },
+          {
+            "value": -660000000.0,
+            "currency": "USD",
+            "asOf": "2015-01-01"
+          },
+          {
+            "value": -497000000.0,
+            "currency": "USD",
+            "asOf": "2016-01-01"
+          },
+          {
+            "value": 43000000.0,
+            "currency": "USD",
+            "asOf": "2017-01-01"
+          },
+          {
+            "value": 337000000.0,
+            "currency": "USD",
+            "asOf": "2018-01-01"
+          },
+          {
+            "value": 341000000.0,
+            "currency": "USD",
+            "asOf": "2019-01-01"
+          },
+          {
+            "value": 2490000000.0,
+            "currency": "USD",
+            "asOf": "2020-01-01"
+          },
+          {
+            "value": 3162000000.0,
+            "currency": "USD",
+            "asOf": "2021-01-01"
+          },
+          {
+            "value": 1320000000.0,
+            "currency": "USD",
+            "asOf": "2022-01-01"
+          },
+          {
+            "value": 854000000.0,
+            "currency": "USD",
+            "asOf": "2023-01-01"
+          },
+          {
+            "value": 1641000000.0,
+            "currency": "USD",
+            "asOf": "2024-01-01"
+          },
+          {
+            "value": 4335000000.0,
+            "currency": "USD",
+            "asOf": "2025-01-01"
+          }
+        ],
+        "totalAssets": [
+          {
+            "value": 6028000000.0,
+            "currency": "USD",
+            "asOf": "2019-01-01"
+          },
+          {
+            "value": 8962000000.0,
+            "currency": "USD",
+            "asOf": "2020-01-01"
+          },
+          {
+            "value": 12419000000.0,
+            "currency": "USD",
+            "asOf": "2021-01-01"
+          }
+        ],
+        "employees": [
+          {
+            "value": 8900,
+            "asOf": "2017-12-30"
+          },
+          {
+            "value": 11400,
+            "asOf": "2019-01-01"
+          },
+          {
+            "value": 15500,
+            "asOf": "2021-01-01"
+          },
+          {
+            "value": 28000,
+            "asOf": "2025-01-01"
+          }
+        ]
+      },
+      "retrievedAt": "2026-12-14",
+      "sourceRef": "src-wikidata"
+    },
+    "gleif": {
+      "lei": "R2I72C950HOYXII45366",
+      "url": "https://search.gleif.org/#/record/R2I72C950HOYXII45366",
+      "legalName": "ADVANCED MICRO DEVICES, INC.",
+      "legalCountry": "US",
+      "hqCountry": "US",
+      "hqCity": "WILMINGTON",
+      "entityStatus": "ACTIVE",
+      "registrationStatus": "ISSUED",
+      "lastUpdate": "2026-10-15",
+      "directParent": {
+        "status": "exception",
+        "reason": "NO_KNOWN_PERSON"
+      },
+      "ultimateParent": {
+        "status": "exception",
+        "reason": "NO_KNOWN_PERSON"
+      },
+      "retrievedAt": "2026-12-14",
+      "sourceRef": "src-gleif"
+    },
+    "sec": null
+  },
+  {
+    "companyId": "c-000004",
+    "nameJa": "ブロードコム",
+    "nameEn": "Broadcom",
+    "aliases": [],
+    "headquartersCountry": "US",
+    "listingStatus": "listed",
+    "listings": [
+      {
+        "ticker": "AVGO",
+        "market": "NASDAQ"
+      }
+    ],
+    "keywordsJa": [
+      "通信半導体",
+      "カスタムASIC"
+    ],
+    "wikidata": {
+      "qid": "Q555925",
+      "url": "https://www.wikidata.org/wiki/Q555925",
+      "matchMethod": "ticker",
+      "labelJa": "ブロードコム",
+      "labelEn": "Broadcom",
+      "descriptionJa": null,
+      "descriptionEn": "A subsidiary of Broadcom Inc.",
+      "foundedYear": 1991,
+      "website": "https://www.broadcom.com/",
+      "lei": "KFFV4ZWM9DJH1ND3BD89",
+      "isin": "US1113201073",
+      "headquartersCity": "アーバイン",
+      "headquartersCountry": "US",
+      "industriesJa": [
+        "半導体産業"
+      ],
+      "productsJa": [
+        "集積回路"
+      ],
+      "employees": null,
+      "financials": {
+        "revenue": null,
+        "operatingIncome": null,
+        "netIncome": null,
+        "totalAssets": null
+      },
+      "history": {
+        "revenue": [],
+        "operatingIncome": [],
+        "netIncome": [],
+        "totalAssets": [],
+        "employees": []
+      },
+      "retrievedAt": "2026-12-14",
+      "sourceRef": "src-wikidata"
+    },
+    "gleif": {
+      "lei": "KFFV4ZWM9DJH1ND3BD89",
+      "url": "https://search.gleif.org/#/record/KFFV4ZWM9DJH1ND3BD89",
+      "legalName": "Broadcom Corporation",
+      "legalCountry": "US",
+      "hqCountry": "US",
+      "hqCity": "PALO ALTO",
+      "entityStatus": "ACTIVE",
+      "registrationStatus": "LAPSED",
+      "lastUpdate": "2025-06-20",
+      "directParent": {
+        "status": "exception",
+        "reason": "NO_LEI"
+      },
+      "ultimateParent": {
+        "status": "exception",
+        "reason": "NO_LEI"
+      },
+      "retrievedAt": "2026-12-14",
+      "sourceRef": "src-gleif"
+    },
+    "sec": null
+  },
+  {
+    "companyId": "c-000010",
+    "nameJa": "インテル",
+    "nameEn": "Intel",
+    "aliases": [],
+    "headquartersCountry": "US",
+    "listingStatus": "listed",
+    "listings": [
+      {
+        "ticker": "INTC",
+        "market": "NASDAQ"
+      }
+    ],
+    "keywordsJa": [
+      "CPU",
+      "ファウンドリー"
+    ],
+    "wikidata": {
+      "qid": "Q248",
+      "url": "https://www.wikidata.org/wiki/Q248",
+      "matchMethod": "ticker",
+      "labelJa": "インテル",
+      "labelEn": "Intel",
+      "descriptionJa": "アメリカ合衆国の半導体メーカー",
+      "descriptionEn": "American multinational technology company",
+      "foundedYear": 1968,
+      "website": "https://www.intel.com",
+      "lei": "KNX4USFCNGPY45LOCE31",
+      "isin": "US4581401001",
+      "headquartersCity": "サンタ・クララ",
+      "headquartersCountry": "US",
+      "industriesJa": [
+        "電気産業",
+        "半導体産業"
+      ],
+      "productsJa": [],
+      "employees": {
+        "value": 121100,
+        "asOf": "2021-01-01"
+      },
+      "financials": {
+        "revenue": {
+          "value": 52853000000.0,
+          "currency": "USD",
+          "asOf": "2025-01-01"
+        },
+        "operatingIncome": {
+          "value": -2214000000.0,
+          "currency": "USD",
+          "asOf": "2025-01-01"
+        },
+        "netIncome": {
+          "value": -267000000.0,
+          "currency": "USD",
+          "asOf": "2025-01-01"
+        },
+        "totalAssets": {
+          "value": 168406000000.0,
+          "currency": "USD",
+          "asOf": "2021-01-01"
+        }
+      },
+      "history": {
+        "revenue": [
+          {
+            "value": 38334000000.0,
+            "currency": "USD",
+            "asOf": "2007-01-01"
+          },
+          {
+            "value": 37586000000.0,
+            "currency": "USD",
+            "asOf": "2008-01-01"
+          },
+          {
+            "value": 35127000000.0,
+            "currency": "USD",
+            "asOf": "2009-01-01"
+          },
+          {
+            "value": 43623000000.0,
+            "currency": "USD",
+            "asOf": "2010-01-01"
+          },
+          {
+            "value": 53999000000.0,
+            "currency": "USD",
+            "asOf": "2011-01-01"
+          },
+          {
+            "value": 53341000000.0,
+            "currency": "USD",
+            "asOf": "2012-01-01"
+          },
+          {
+            "value": 52708000000.0,
+            "currency": "USD",
+            "asOf": "2013-01-01"
+          },
+          {
+            "value": 55870000000.0,
+            "currency": "USD",
+            "asOf": "2014-01-01"
+          },
+          {
+            "value": 55355000000.0,
+            "currency": "USD",
+            "asOf": "2015-01-01"
+          },
+          {
+            "value": 59400000000.0,
+            "currency": "USD",
+            "asOf": "2016-01-01"
+          },
+          {
+            "value": 62761000000.0,
+            "currency": "USD",
+            "asOf": "2017-01-01"
+          },
+          {
+            "value": 70848000000.0,
+            "currency": "USD",
+            "asOf": "2018-01-01"
+          },
+          {
+            "value": 71965000000.0,
+            "currency": "USD",
+            "asOf": "2019-01-01"
+          },
+          {
+            "value": 77867000000.0,
+            "currency": "USD",
+            "asOf": "2020-01-01"
+          },
+          {
+            "value": 79024000000.0,
+            "currency": "USD",
+            "asOf": "2021-01-01"
+          },
+          {
+            "value": 63054000000.0,
+            "currency": "USD",
+            "asOf": "2022-01-01"
+          },
+          {
+            "value": 54228000000.0,
+            "currency": "USD",
+            "asOf": "2023-01-01"
+          },
+          {
+            "value": 53101000000.0,
+            "currency": "USD",
+            "asOf": "2024-01-01"
+          },
+          {
+            "value": 52853000000.0,
+            "currency": "USD",
+            "asOf": "2025-01-01"
+          }
+        ],
+        "operatingIncome": [
+          {
+            "value": 8216000000.0,
+            "currency": "USD",
+            "asOf": "2007-01-01"
+          },
+          {
+            "value": 8954000000.0,
+            "currency": "USD",
+            "asOf": "2008-01-01"
+          },
+          {
+            "value": 5711000000.0,
+            "currency": "USD",
+            "asOf": "2009-01-01"
+          },
+          {
+            "value": 15588000000.0,
+            "currency": "USD",
+            "asOf": "2010-01-01"
+          },
+          {
+            "value": 17477000000.0,
+            "currency": "USD",
+            "asOf": "2011-01-01"
+          },
+          {
+            "value": 14638000000.0,
+            "currency": "USD",
+            "asOf": "2012-01-01"
+          },
+          {
+            "value": 12291000000.0,
+            "currency": "USD",
+            "asOf": "2013-01-01"
+          },
+          {
+            "value": 15347000000.0,
+            "currency": "USD",
+            "asOf": "2014-01-01"
+          },
+          {
+            "value": 14002000000.0,
+            "currency": "USD",
+            "asOf": "2015-01-01"
+          },
+          {
+            "value": 12784000000.0,
+            "currency": "USD",
+            "asOf": "2016-01-01"
+          },
+          {
+            "value": 18050000000.0,
+            "currency": "USD",
+            "asOf": "2017-01-01"
+          },
+          {
+            "value": 23316000000.0,
+            "currency": "USD",
+            "asOf": "2018-01-01"
+          },
+          {
+            "value": 22035000000.0,
+            "currency": "USD",
+            "asOf": "2019-01-01"
+          },
+          {
+            "value": 23678000000.0,
+            "currency": "USD",
+            "asOf": "2020-01-01"
+          },
+          {
+            "value": 19456000000.0,
+            "currency": "USD",
+            "asOf": "2021-01-01"
+          },
+          {
+            "value": 2334000000.0,
+            "currency": "USD",
+            "asOf": "2022-01-01"
+          },
+          {
+            "value": 93000000.0,
+            "currency": "USD",
+            "asOf": "2023-01-01"
+          },
+          {
+            "value": -11678000000.0,
+            "currency": "USD",
+            "asOf": "2024-01-01"
+          },
+          {
+            "value": -2214000000.0,
+            "currency": "USD",
+            "asOf": "2025-01-01"
+          }
+        ],
+        "netIncome": [
+          {
+            "value": 6976000000.0,
+            "currency": "USD",
+            "asOf": "2007-01-01"
+          },
+          {
+            "value": 5292000000.0,
+            "currency": "USD",
+            "asOf": "2008-01-01"
+          },
+          {
+            "value": 4369000000.0,
+            "currency": "USD",
+            "asOf": "2009-01-01"
+          },
+          {
+            "value": 11464000000.0,
+            "currency": "USD",
+            "asOf": "2010-01-01"
+          },
+          {
+            "value": 12942000000.0,
+            "currency": "USD",
+            "asOf": "2011-01-01"
+          },
+          {
+            "value": 11005000000.0,
+            "currency": "USD",
+            "asOf": "2012-01-01"
+          },
+          {
+            "value": 9620000000.0,
+            "currency": "USD",
+            "asOf": "2013-01-01"
+          },
+          {
+            "value": 11704000000.0,
+            "currency": "USD",
+            "asOf": "2014-01-01"
+          },
+          {
+            "value": 11420000000.0,
+            "currency": "USD",
+            "asOf": "2015-01-01"
+          },
+          {
+            "value": 10316000000.0,
+            "currency": "USD",
+            "asOf": "2016-01-01"
+          },
+          {
+            "value": 9601000000.0,
+            "currency": "USD",
+            "asOf": "2017-01-01"
+          },
+          {
+            "value": 21053000000.0,
+            "currency": "USD",
+            "asOf": "2018-01-01"
+          },
+          {
+            "value": 21048000000.0,
+            "currency": "USD",
+            "asOf": "2019-01-01"
+          },
+          {
+            "value": 20899000000.0,
+            "currency": "USD",
+            "asOf": "2020-01-01"
+          },
+          {
+            "value": 19868000000.0,
+            "currency": "USD",
+            "asOf": "2021-01-01"
+          },
+          {
+            "value": 8014000000.0,
+            "currency": "USD",
+            "asOf": "2022-01-01"
+          },
+          {
+            "value": 1689000000.0,
+            "currency": "USD",
+            "asOf": "2023-01-01"
+          },
+          {
+            "value": -18756000000.0,
+            "currency": "USD",
+            "asOf": "2024-01-01"
+          },
+          {
+            "value": -267000000.0,
+            "currency": "USD",
+            "asOf": "2025-01-01"
+          }
+        ],
+        "totalAssets": [
+          {
+            "value": 103065000000.0,
+            "currency": "USD",
+            "asOf": "2015-12-26"
+          },
+          {
+            "value": 113327000000.0,
+            "currency": "USD",
+            "asOf": "2016-12-31"
+          },
+          {
+            "value": 136524000000.0,
+            "currency": "USD",
+            "asOf": "2019-01-01"
+          },
+          {
+            "value": 153091000000.0,
+            "currency": "USD",
+            "asOf": "2020-01-01"
+          },
+          {
+            "value": 168406000000.0,
+            "currency": "USD",
+            "asOf": "2021-01-01"
+          }
+        ],
+        "employees": [
+          {
+            "value": 107300,
+            "asOf": "2014-01-01"
+          },
+          {
+            "value": 106000,
+            "asOf": "2016-12-31"
+          },
+          {
+            "value": 110800,
+            "asOf": "2019-01-01"
+          },
+          {
+            "value": 110600,
+            "asOf": "2020-01-01"
+          },
+          {
+            "value": 121100,
+            "asOf": "2021-01-01"
+          }
+        ]
+      },
+      "retrievedAt": "2026-12-14",
+      "sourceRef": "src-wikidata"
+    },
+    "gleif": {
+      "lei": "KNX4USFCNGPY45LOCE31",
+      "url": "https://search.gleif.org/#/record/KNX4USFCNGPY45LOCE31",
+      "legalName": "INTEL CORPORATION",
+      "legalCountry": "US",
+      "hqCountry": "US",
+      "hqCity": "WILMINGTON",
+      "entityStatus": "ACTIVE",
+      "registrationStatus": "ISSUED",
+      "lastUpdate": "2026-06-04",
+      "directParent": {
+        "status": "exception",
+        "reason": "NON_CONSOLIDATING"
+      },
+      "ultimateParent": {
+        "status": "exception",
+        "reason": "NON_CONSOLIDATING"
+      },
+      "retrievedAt": "2026-12-14",
+      "sourceRef": "src-gleif"
+    },
+    "sec": null
+  },
+  {
+    "companyId": "c-000011",
+    "nameJa": "サムスン電子",
+    "nameEn": "Samsung Electronics",
+    "aliases": [],
+    "headquartersCountry": "KR",
+    "listingStatus": "listed",
+    "listings": [
+      {
+        "ticker": "005930",
+        "market": "韓国取引所"
+      }
+    ],
+    "keywordsJa": [
+      "メモリー",
+      "ファウンドリー"
+    ],
+    "wikidata": {
+      "qid": "Q20718",
+      "url": "https://www.wikidata.org/wiki/Q20718",
+      "matchMethod": "name",
+      "labelJa": "サムスン電子",
+      "labelEn": "Samsung Electronics",
+      "descriptionJa": "韓国の多国籍テクノロジー企業",
+      "descriptionEn": "South Korean multinational electronics corporation",
+      "foundedYear": 1969,
+      "website": "https://samsung.com/",
+      "lei": "9884007ER46L6N7EI764",
+      "isin": "KR7005930003",
+      "headquartersCity": "水原市",
+      "headquartersCountry": "KR",
+      "industriesJa": [
+        "電子工業"
+      ],
+      "productsJa": [
+        "磁気ディスク"
+      ],
+      "employees": {
+        "value": 109541,
+        "asOf": "2021-01-01"
+      },
+      "financials": {
+        "revenue": {
+          "value": 333605938000000.0,
+          "currency": "KRW",
+          "asOf": "2025-01-01"
+        },
+        "operatingIncome": {
+          "value": 49481471000000.0,
+          "currency": "KRW",
+          "asOf": "2025-01-01"
+        },
+        "netIncome": {
+          "value": 45206805000000.0,
+          "currency": "KRW",
+          "asOf": "2025-01-01"
+        },
+        "totalAssets": {
+          "value": 448424507000000.0,
+          "currency": "KRW",
+          "asOf": "2022-12-31"
+        }
+      },
+      "history": {
+        "revenue": [
+          {
+            "value": 200650000000000.0,
+            "currency": "KRW",
+            "asOf": "2015-01-01"
+          },
+          {
+            "value": 201870000000000.0,
+            "currency": "KRW",
+            "asOf": "2016-01-01"
+          },
+          {
+            "value": 230400881000000.0,
+            "currency": "KRW",
+            "asOf": "2019-01-01"
+          },
+          {
+            "value": 236806988000000.0,
+            "currency": "KRW",
+            "asOf": "2020-01-01"
+          },
+          {
+            "value": 279604799000000.0,
+            "currency": "KRW",
+            "asOf": "2021-01-01"
+          },
+          {
+            "value": 302231360000000.0,
+            "currency": "KRW",
+            "asOf": "2022-01-01"
+          },
+          {
+            "value": 258935494000000.0,
+            "currency": "KRW",
+            "asOf": "2023-01-01"
+          },
+          {
+            "value": 300870903000000.0,
+            "currency": "KRW",
+            "asOf": "2024-01-01"
+          },
+          {
+            "value": 333605938000000.0,
+            "currency": "KRW",
+            "asOf": "2025-01-01"
+          }
+        ],
+        "operatingIncome": [
+          {
+            "value": 53351827000000.0,
+            "currency": "KRW",
+            "asOf": "2021-01-01"
+          },
+          {
+            "value": 46440474000000.0,
+            "currency": "KRW",
+            "asOf": "2022-12-31"
+          },
+          {
+            "value": 11006265000000.0,
+            "currency": "KRW",
+            "asOf": "2023-01-01"
+          },
+          {
+            "value": 37529734000000.0,
+            "currency": "KRW",
+            "asOf": "2024-01-01"
+          },
+          {
+            "value": 49481471000000.0,
+            "currency": "KRW",
+            "asOf": "2025-01-01"
+          }
+        ],
+        "netIncome": [
+          {
+            "value": 19060000000000.0,
+            "currency": "KRW",
+            "asOf": "2015-01-01"
+          },
+          {
+            "value": 22730000000000.0,
+            "currency": "KRW",
+            "asOf": "2016-01-01"
+          },
+          {
+            "value": 21738865000000.0,
+            "currency": "KRW",
+            "asOf": "2019-01-01"
+          },
+          {
+            "value": 26407832000000.0,
+            "currency": "KRW",
+            "asOf": "2020-01-01"
+          },
+          {
+            "value": 39907450000000.0,
+            "currency": "KRW",
+            "asOf": "2021-01-01"
+          },
+          {
+            "value": 55654077000000.0,
+            "currency": "KRW",
+            "asOf": "2022-12-31"
+          },
+          {
+            "value": 15487100000000.0,
+            "currency": "KRW",
+            "asOf": "2023-01-01"
+          },
+          {
+            "value": 34451351000000.0,
+            "currency": "KRW",
+            "asOf": "2024-01-01"
+          },
+          {
+            "value": 45206805000000.0,
+            "currency": "KRW",
+            "asOf": "2025-01-01"
+          }
+        ],
+        "totalAssets": [
+          {
+            "value": 242179500000000.0,
+            "currency": "KRW",
+            "asOf": "2015-12-31"
+          },
+          {
+            "value": 262174300000000.0,
+            "currency": "KRW",
+            "asOf": "2016-12-31"
+          },
+          {
+            "value": 352564497000000.0,
+            "currency": "KRW",
+            "asOf": "2019-12-31"
+          },
+          {
+            "value": 378235718000000.0,
+            "currency": "KRW",
+            "asOf": "2020-12-31"
+          },
+          {
+            "value": 426621158000000.0,
+            "currency": "KRW",
+            "asOf": "2021-12-31"
+          },
+          {
+            "value": 448424507000000.0,
+            "currency": "KRW",
+            "asOf": "2022-12-31"
+          }
+        ],
+        "employees": [
+          {
+            "value": 109541,
+            "asOf": "2021-01-01"
+          }
+        ]
+      },
+      "retrievedAt": "2026-12-14",
+      "sourceRef": "src-wikidata"
+    },
+    "gleif": {
+      "lei": "9884007ER46L6N7EI764",
+      "url": "https://search.gleif.org/#/record/9884007ER46L6N7EI764",
+      "legalName": "삼성전자(주)",
+      "legalCountry": "KR",
+      "hqCountry": "KR",
+      "hqCity": "Suwon",
+      "entityStatus": "ACTIVE",
+      "registrationStatus": "ISSUED",
+      "lastUpdate": "2026-10-30",
+      "directParent": {
+        "status": "exception",
+        "reason": "NO_KNOWN_PERSON"
+      },
+      "ultimateParent": {
+        "status": "exception",
+        "reason": "NO_KNOWN_PERSON"
+      },
+      "retrievedAt": "2026-12-14",
+      "sourceRef": "src-gleif"
+    },
+    "sec": null
+  },
+  {
+    "companyId": "c-000015",
+    "nameJa": "SKハイニックス",
+    "nameEn": "SK hynix",
+    "aliases": [],
+    "headquartersCountry": "KR",
+    "listingStatus": "listed",
+    "listings": [
+      {
+        "ticker": "000660",
+        "market": "韓国取引所"
+      }
+    ],
+    "keywordsJa": [
+      "DRAM",
+      "NAND"
+    ],
+    "wikidata": {
+      "qid": "Q370719",
+      "url": "https://www.wikidata.org/wiki/Q370719",
+      "matchMethod": "name",
+      "labelJa": "SKハイニックス",
+      "labelEn": "SK Hynix",
+      "descriptionJa": "韓国の世界的テクノロジー企業",
+      "descriptionEn": "South Korean memory semiconductor supplier",
+      "foundedYear": 1983,
+      "website": "https://www.skhynix.com/",
+      "lei": "988400XAIK6XISWQV045",
+      "isin": "KR7000660001",
+      "headquartersCity": "利川市",
+      "headquartersCountry": "KR",
+      "industriesJa": [
+        "半導体産業"
+      ],
+      "productsJa": [
+        "主記憶装置"
+      ],
+      "employees": null,
+      "financials": {
+        "revenue": {
+          "value": 97146675000000.0,
+          "currency": "KRW",
+          "asOf": "2025-01-01"
+        },
+        "operatingIncome": {
+          "value": 47206319000000.0,
+          "currency": "KRW",
+          "asOf": "2025-01-01"
+        },
+        "netIncome": {
+          "value": 42947902000000.0,
+          "currency": "KRW",
+          "asOf": "2025-01-01"
+        },
+        "totalAssets": null
+      },
+      "history": {
+        "revenue": [
+          {
+            "value": 40445066000000.0,
+            "currency": "KRW",
+            "asOf": "2018-01-01"
+          },
+          {
+            "value": 26990733000000.0,
+            "currency": "KRW",
+            "asOf": "2019-01-01"
+          },
+          {
+            "value": 31900418000000.0,
+            "currency": "KRW",
+            "asOf": "2020-01-01"
+          },
+          {
+            "value": 42997792000000.0,
+            "currency": "KRW",
+            "asOf": "2021-01-01"
+          },
+          {
+            "value": 44621568000000.0,
+            "currency": "KRW",
+            "asOf": "2022-01-01"
+          },
+          {
+            "value": 32765719000000.0,
+            "currency": "KRW",
+            "asOf": "2023-01-01"
+          },
+          {
+            "value": 66192960000000.0,
+            "currency": "KRW",
+            "asOf": "2024-01-01"
+          },
+          {
+            "value": 97146675000000.0,
+            "currency": "KRW",
+            "asOf": "2025-01-01"
+          }
+        ],
+        "operatingIncome": [
+          {
+            "value": 20843750000000.0,
+            "currency": "KRW",
+            "asOf": "2018-01-01"
+          },
+          {
+            "value": 2719179000000.0,
+            "currency": "KRW",
+            "asOf": "2019-01-01"
+          },
+          {
+            "value": 5012624000000.0,
+            "currency": "KRW",
+            "asOf": "2020-01-01"
+          },
+          {
+            "value": 12410340000000.0,
+            "currency": "KRW",
+            "asOf": "2021-01-01"
+          },
+          {
+            "value": 6809417000000.0,
+            "currency": "KRW",
+            "asOf": "2022-01-01"
+          },
+          {
+            "value": -7730313000000.0,
+            "currency": "KRW",
+            "asOf": "2023-01-01"
+          },
+          {
+            "value": 23467319000000.0,
+            "currency": "KRW",
+            "asOf": "2024-01-01"
+          },
+          {
+            "value": 47206319000000.0,
+            "currency": "KRW",
+            "asOf": "2025-01-01"
+          }
+        ],
+        "netIncome": [
+          {
+            "value": 15539984000000.0,
+            "currency": "KRW",
+            "asOf": "2018-01-01"
+          },
+          {
+            "value": 2009078000000.0,
+            "currency": "KRW",
+            "asOf": "2019-01-01"
+          },
+          {
+            "value": 4758914000000.0,
+            "currency": "KRW",
+            "asOf": "2020-01-01"
+          },
+          {
+            "value": 9616188000000.0,
+            "currency": "KRW",
+            "asOf": "2021-01-01"
+          },
+          {
+            "value": 2241669000000.0,
+            "currency": "KRW",
+            "asOf": "2022-01-01"
+          },
+          {
+            "value": -9137547000000.0,
+            "currency": "KRW",
+            "asOf": "2023-01-01"
+          },
+          {
+            "value": 19796902000000.0,
+            "currency": "KRW",
+            "asOf": "2024-01-01"
+          },
+          {
+            "value": 42947902000000.0,
+            "currency": "KRW",
+            "asOf": "2025-01-01"
+          }
+        ],
+        "totalAssets": [],
+        "employees": []
+      },
+      "retrievedAt": "2026-12-14",
+      "sourceRef": "src-wikidata"
+    },
+    "gleif": {
+      "lei": "988400XAIK6XISWQV045",
+      "url": "https://search.gleif.org/#/record/988400XAIK6XISWQV045",
+      "legalName": "에스케이하이닉스 주식회사",
+      "legalCountry": "KR",
+      "hqCountry": "KR",
+      "hqCity": "Icheon-si",
+      "entityStatus": "ACTIVE",
+      "registrationStatus": "LAPSED",
+      "lastUpdate": "2025-11-17",
+      "directParent": {
+        "status": "exception",
+        "reason": "NO_KNOWN_PERSON"
+      },
+      "ultimateParent": {
+        "status": "exception",
+        "reason": "NO_KNOWN_PERSON"
+      },
+      "retrievedAt": "2026-12-14",
+      "sourceRef": "src-gleif"
+    },
+    "sec": null
+  },
+  {
+    "companyId": "c-000016",
+    "nameJa": "マイクロン",
+    "nameEn": "Micron Technology",
+    "aliases": [],
+    "headquartersCountry": "US",
+    "listingStatus": "listed",
+    "listings": [
+      {
+        "ticker": "MU",
+        "market": "NASDAQ"
+      }
+    ],
+    "keywordsJa": [
+      "DRAM",
+      "NAND"
+    ],
+    "wikidata": {
+      "qid": "Q1197548",
+      "url": "https://www.wikidata.org/wiki/Q1197548",
+      "matchMethod": "ticker",
+      "labelJa": "マイクロンテクノロジー",
+      "labelEn": "Micron Technology",
+      "descriptionJa": "アメリカの多国籍半導体企業",
+      "descriptionEn": "American multinational corporation based in Boise, Idaho",
+      "foundedYear": 1978,
+      "website": "https://www.micron.com/",
+      "lei": "B3DXGBC8GAIYWI2Z0172",
+      "isin": "US5951121038",
+      "headquartersCity": "ボイシ",
+      "headquartersCountry": "US",
+      "industriesJa": [],
+      "productsJa": [
+        "主記憶装置"
+      ],
+      "employees": {
+        "value": 48000,
+        "asOf": "2024-08-29"
+      },
+      "financials": {
+        "revenue": {
+          "value": 30758000000.0,
+          "currency": "USD",
+          "asOf": "2022-01-01"
+        },
+        "operatingIncome": {
+          "value": 9702000000.0,
+          "currency": "USD",
+          "asOf": "2022-01-01"
+        },
+        "netIncome": {
+          "value": 8687000000.0,
+          "currency": "USD",
+          "asOf": "2022-01-01"
+        },
+        "totalAssets": null
+      },
+      "history": {
+        "revenue": [
+          {
+            "value": 4803000000.0,
+            "currency": "USD",
+            "asOf": "2009-01-01"
+          },
+          {
+            "value": 8482000000.0,
+            "currency": "USD",
+            "asOf": "2010-01-01"
+          },
+          {
+            "value": 8788000000.0,
+            "currency": "USD",
+            "asOf": "2011-01-01"
+          },
+          {
+            "value": 8234000000.0,
+            "currency": "USD",
+            "asOf": "2012-01-01"
+          },
+          {
+            "value": 9073000000.0,
+            "currency": "USD",
+            "asOf": "2013-01-01"
+          },
+          {
+            "value": 16358000000.0,
+            "currency": "USD",
+            "asOf": "2014-01-01"
+          },
+          {
+            "value": 16192000000.0,
+            "currency": "USD",
+            "asOf": "2015-01-01"
+          },
+          {
+            "value": 12399000000.0,
+            "currency": "USD",
+            "asOf": "2016-01-01"
+          },
+          {
+            "value": 20322000000.0,
+            "currency": "USD",
+            "asOf": "2017-01-01"
+          },
+          {
+            "value": 30391000000.0,
+            "currency": "USD",
+            "asOf": "2018-01-01"
+          },
+          {
+            "value": 23406000000.0,
+            "currency": "USD",
+            "asOf": "2019-01-01"
+          },
+          {
+            "value": 21435000000.0,
+            "currency": "USD",
+            "asOf": "2020-01-01"
+          },
+          {
+            "value": 27705000000.0,
+            "currency": "USD",
+            "asOf": "2021-01-01"
+          },
+          {
+            "value": 30758000000.0,
+            "currency": "USD",
+            "asOf": "2022-01-01"
+          }
+        ],
+        "operatingIncome": [
+          {
+            "value": -1676000000.0,
+            "currency": "USD",
+            "asOf": "2009-01-01"
+          },
+          {
+            "value": 1589000000.0,
+            "currency": "USD",
+            "asOf": "2010-01-01"
+          },
+          {
+            "value": 761000000.0,
+            "currency": "USD",
+            "asOf": "2011-01-01"
+          },
+          {
+            "value": -612000000.0,
+            "currency": "USD",
+            "asOf": "2012-01-01"
+          },
+          {
+            "value": 236000000.0,
+            "currency": "USD",
+            "asOf": "2013-01-01"
+          },
+          {
+            "value": 3087000000.0,
+            "currency": "USD",
+            "asOf": "2014-01-01"
+          },
+          {
+            "value": 2998000000.0,
+            "currency": "USD",
+            "asOf": "2015-01-01"
+          },
+          {
+            "value": 168000000.0,
+            "currency": "USD",
+            "asOf": "2016-01-01"
+          },
+          {
+            "value": 5868000000.0,
+            "currency": "USD",
+            "asOf": "2017-01-01"
+          },
+          {
+            "value": 14994000000.0,
+            "currency": "USD",
+            "asOf": "2018-01-01"
+          },
+          {
+            "value": 7376000000.0,
+            "currency": "USD",
+            "asOf": "2019-01-01"
+          },
+          {
+            "value": 3003000000.0,
+            "currency": "USD",
+            "asOf": "2020-01-01"
+          },
+          {
+            "value": 6283000000.0,
+            "currency": "USD",
+            "asOf": "2021-01-01"
+          },
+          {
+            "value": 9702000000.0,
+            "currency": "USD",
+            "asOf": "2022-01-01"
+          }
+        ],
+        "netIncome": [
+          {
+            "value": -1882000000.0,
+            "currency": "USD",
+            "asOf": "2009-01-01"
+          },
+          {
+            "value": 1850000000.0,
+            "currency": "USD",
+            "asOf": "2010-01-01"
+          },
+          {
+            "value": 167000000.0,
+            "currency": "USD",
+            "asOf": "2011-01-01"
+          },
+          {
+            "value": -1032000000.0,
+            "currency": "USD",
+            "asOf": "2012-01-01"
+          },
+          {
+            "value": 1190000000.0,
+            "currency": "USD",
+            "asOf": "2013-01-01"
+          },
+          {
+            "value": 11573000000.0,
+            "currency": "USD",
+            "asOf": "2014-01-01"
+          },
+          {
+            "value": 2899000000.0,
+            "currency": "USD",
+            "asOf": "2015-01-01"
+          },
+          {
+            "value": -276000000.0,
+            "currency": "USD",
+            "asOf": "2016-01-01"
+          },
+          {
+            "value": 5089000000.0,
+            "currency": "USD",
+            "asOf": "2017-01-01"
+          },
+          {
+            "value": 14135000000.0,
+            "currency": "USD",
+            "asOf": "2018-01-01"
+          },
+          {
+            "value": 6313000000.0,
+            "currency": "USD",
+            "asOf": "2019-01-01"
+          },
+          {
+            "value": 2687000000.0,
+            "currency": "USD",
+            "asOf": "2020-01-01"
+          },
+          {
+            "value": 5861000000.0,
+            "currency": "USD",
+            "asOf": "2021-01-01"
+          },
+          {
+            "value": 8687000000.0,
+            "currency": "USD",
+            "asOf": "2022-01-01"
+          }
+        ],
+        "totalAssets": [],
+        "employees": [
+          {
+            "value": 48000,
+            "asOf": "2024-08-29"
+          }
+        ]
+      },
+      "retrievedAt": "2026-12-14",
+      "sourceRef": "src-wikidata"
+    },
+    "gleif": {
+      "lei": "B3DXGBC8GAIYWI2Z0172",
+      "url": "https://search.gleif.org/#/record/B3DXGBC8GAIYWI2Z0172",
+      "legalName": "MICRON TECHNOLOGY, INC.",
+      "legalCountry": "US",
+      "hqCountry": "US",
+      "hqCity": "WILMINGTON",
+      "entityStatus": "ACTIVE",
+      "registrationStatus": "ISSUED",
+      "lastUpdate": "2026-02-10",
+      "directParent": {
+        "status": "exception",
+        "reason": "NON_CONSOLIDATING"
+      },
+      "ultimateParent": {
+        "status": "exception",
+        "reason": "NON_CONSOLIDATING"
+      },
+      "retrievedAt": "2026-12-14",
+      "sourceRef": "src-gleif"
+    },
+    "sec": null
+  },
+  {
+    "companyId": "c-000065",
+    "nameJa": "アマゾン・ドット・コム",
+    "nameEn": "Amazon.com",
+    "aliases": [
+      "Amazon",
+      "AWS"
+    ],
+    "headquartersCountry": "US",
+    "listingStatus": "listed",
+    "listings": [
+      {
+        "ticker": "AMZN",
+        "market": "NASDAQ"
+      }
+    ],
+    "keywordsJa": [
+      "クラウド（AWS）",
+      "EC"
+    ],
+    "wikidata": {
+      "qid": "Q3884",
+      "url": "https://www.wikidata.org/wiki/Q3884",
+      "matchMethod": "ticker",
+      "labelJa": "Amazon.com",
+      "labelEn": "Amazon",
+      "descriptionJa": "アメリカ合衆国の多国籍テクノロジー企業",
+      "descriptionEn": "American multinational technology company",
+      "foundedYear": 1994,
+      "website": "https://www.amazon.com/",
+      "lei": "ZXTILKJKG63JELOEG630",
+      "isin": "US0231351067",
+      "headquartersCity": "シアトル",
+      "headquartersCountry": "US",
+      "industriesJa": [
+        "小売",
+        "Webサービス",
+        "電子商取引",
+        "ホスティングサーバ"
+      ],
+      "productsJa": [
+        "Amazon Fire TV",
+        "コミクソロジー",
+        "Amazon Prime Video",
+        "Amazon Web Services",
+        "Amazon Appstore"
+      ],
+      "employees": {
+        "value": 1500000,
+        "asOf": "2023-01-01"
+      },
+      "financials": {
+        "revenue": {
+          "value": 716924000000.0,
+          "currency": "USD",
+          "asOf": "2025-01-01"
+        },
+        "operatingIncome": {
+          "value": 79975000000.0,
+          "currency": "USD",
+          "asOf": "2025-01-01"
+        },
+        "netIncome": {
+          "value": 77670000000.0,
+          "currency": "USD",
+          "asOf": "2025-01-01"
+        },
+        "totalAssets": {
+          "value": 420549000000.0,
+          "currency": "USD",
+          "asOf": "2021-12-31"
+        }
+      },
+      "history": {
+        "revenue": [
+          {
+            "value": 14835000000.0,
+            "currency": "USD",
+            "asOf": "2007-01-01"
+          },
+          {
+            "value": 19166000000.0,
+            "currency": "USD",
+            "asOf": "2008-01-01"
+          },
+          {
+            "value": 24509000000.0,
+            "currency": "USD",
+            "asOf": "2009-01-01"
+          },
+          {
+            "value": 34204000000.0,
+            "currency": "USD",
+            "asOf": "2010-01-01"
+          },
+          {
+            "value": 48077000000.0,
+            "currency": "USD",
+            "asOf": "2011-01-01"
+          },
+          {
+            "value": 61093000000.0,
+            "currency": "USD",
+            "asOf": "2012-01-01"
+          },
+          {
+            "value": 74452000000.0,
+            "currency": "USD",
+            "asOf": "2013-01-01"
+          },
+          {
+            "value": 88988000000.0,
+            "currency": "USD",
+            "asOf": "2014-01-01"
+          },
+          {
+            "value": 107006000000.0,
+            "currency": "USD",
+            "asOf": "2015-01-01"
+          },
+          {
+            "value": 135987000000.0,
+            "currency": "USD",
+            "asOf": "2016-01-01"
+          },
+          {
+            "value": 177866000000.0,
+            "currency": "USD",
+            "asOf": "2017-01-01"
+          },
+          {
+            "value": 232887000000.0,
+            "currency": "USD",
+            "asOf": "2018-01-01"
+          },
+          {
+            "value": 280522000000.0,
+            "currency": "USD",
+            "asOf": "2019-01-01"
+          },
+          {
+            "value": 386064000000.0,
+            "currency": "USD",
+            "asOf": "2020-01-01"
+          },
+          {
+            "value": 469822000000.0,
+            "currency": "USD",
+            "asOf": "2021-12-31"
+          },
+          {
+            "value": 513983000000.0,
+            "currency": "USD",
+            "asOf": "2022-01-01"
+          },
+          {
+            "value": 574785000000.0,
+            "currency": "USD",
+            "asOf": "2023-01-01"
+          },
+          {
+            "value": 637959000000.0,
+            "currency": "USD",
+            "asOf": "2024-01-01"
+          },
+          {
+            "value": 716924000000.0,
+            "currency": "USD",
+            "asOf": "2025-01-01"
+          }
+        ],
+        "operatingIncome": [
+          {
+            "value": 655000000.0,
+            "currency": "USD",
+            "asOf": "2007-01-01"
+          },
+          {
+            "value": 842000000.0,
+            "currency": "USD",
+            "asOf": "2008-01-01"
+          },
+          {
+            "value": 1129000000.0,
+            "currency": "USD",
+            "asOf": "2009-01-01"
+          },
+          {
+            "value": 1406000000.0,
+            "currency": "USD",
+            "asOf": "2010-01-01"
+          },
+          {
+            "value": 862000000.0,
+            "currency": "USD",
+            "asOf": "2011-01-01"
+          },
+          {
+            "value": 676000000.0,
+            "currency": "USD",
+            "asOf": "2012-01-01"
+          },
+          {
+            "value": 745000000.0,
+            "currency": "USD",
+            "asOf": "2013-01-01"
+          },
+          {
+            "value": 178000000.0,
+            "currency": "USD",
+            "asOf": "2014-01-01"
+          },
+          {
+            "value": 2233000000.0,
+            "currency": "USD",
+            "asOf": "2015-01-01"
+          },
+          {
+            "value": 4186000000.0,
+            "currency": "USD",
+            "asOf": "2016-01-01"
+          },
+          {
+            "value": 4106000000.0,
+            "currency": "USD",
+            "asOf": "2017-01-01"
+          },
+          {
+            "value": 12421000000.0,
+            "currency": "USD",
+            "asOf": "2018-01-01"
+          },
+          {
+            "value": 14541000000.0,
+            "currency": "USD",
+            "asOf": "2019-01-01"
+          },
+          {
+            "value": 22900000000.0,
+            "currency": "USD",
+            "asOf": "2020-01-01"
+          },
+          {
+            "value": 24879000000.0,
+            "currency": "USD",
+            "asOf": "2021-12-31"
+          },
+          {
+            "value": 12248000000.0,
+            "currency": "USD",
+            "asOf": "2022-01-01"
+          },
+          {
+            "value": 36852000000.0,
+            "currency": "USD",
+            "asOf": "2023-01-01"
+          },
+          {
+            "value": 68593000000.0,
+            "currency": "USD",
+            "asOf": "2024-01-01"
+          },
+          {
+            "value": 79975000000.0,
+            "currency": "USD",
+            "asOf": "2025-01-01"
+          }
+        ],
+        "netIncome": [
+          {
+            "value": 476000000.0,
+            "currency": "USD",
+            "asOf": "2007-01-01"
+          },
+          {
+            "value": 645000000.0,
+            "currency": "USD",
+            "asOf": "2008-01-01"
+          },
+          {
+            "value": 902000000.0,
+            "currency": "USD",
+            "asOf": "2009-01-01"
+          },
+          {
+            "value": 1152000000.0,
+            "currency": "USD",
+            "asOf": "2010-01-01"
+          },
+          {
+            "value": 631000000.0,
+            "currency": "USD",
+            "asOf": "2011-01-01"
+          },
+          {
+            "value": -39000000.0,
+            "currency": "USD",
+            "asOf": "2012-01-01"
+          },
+          {
+            "value": 274000000.0,
+            "currency": "USD",
+            "asOf": "2013-01-01"
+          },
+          {
+            "value": -241000000.0,
+            "currency": "USD",
+            "asOf": "2014-01-01"
+          },
+          {
+            "value": 596000000.0,
+            "currency": "USD",
+            "asOf": "2015-01-01"
+          },
+          {
+            "value": 2371000000.0,
+            "currency": "USD",
+            "asOf": "2016-01-01"
+          },
+          {
+            "value": 3033000000.0,
+            "currency": "USD",
+            "asOf": "2017-01-01"
+          },
+          {
+            "value": 10073000000.0,
+            "currency": "USD",
+            "asOf": "2018-01-01"
+          },
+          {
+            "value": 11588000000.0,
+            "currency": "USD",
+            "asOf": "2019-01-01"
+          },
+          {
+            "value": 21331000000.0,
+            "currency": "USD",
+            "asOf": "2020-01-01"
+          },
+          {
+            "value": 33364000000.0,
+            "currency": "USD",
+            "asOf": "2021-12-31"
+          },
+          {
+            "value": -2722000000.0,
+            "currency": "USD",
+            "asOf": "2022-01-01"
+          },
+          {
+            "value": 30425000000.0,
+            "currency": "USD",
+            "asOf": "2023-01-01"
+          },
+          {
+            "value": 59248000000.0,
+            "currency": "USD",
+            "asOf": "2024-01-01"
+          },
+          {
+            "value": 77670000000.0,
+            "currency": "USD",
+            "asOf": "2025-01-01"
+          }
+        ],
+        "totalAssets": [
+          {
+            "value": 54505000000.0,
+            "currency": "USD",
+            "asOf": "2014-01-01"
+          },
+          {
+            "value": 64747000000.0,
+            "currency": "USD",
+            "asOf": "2015-01-01"
+          },
+          {
+            "value": 83402000000.0,
+            "currency": "USD",
+            "asOf": "2016-01-01"
+          },
+          {
+            "value": 131310000000.0,
+            "currency": "USD",
+            "asOf": "2017-12-31"
+          },
+          {
+            "value": 162648000000.0,
+            "currency": "USD",
+            "asOf": "2018-12-31"
+          },
+          {
+            "value": 321195000000.0,
+            "currency": "USD",
+            "asOf": "2020-12-31"
+          },
+          {
+            "value": 420549000000.0,
+            "currency": "USD",
+            "asOf": "2021-12-31"
+          }
+        ],
+        "employees": [
+          {
+            "value": 154100,
+            "asOf": "2014-01-01"
+          },
+          {
+            "value": 230800,
+            "asOf": "2015-12-01"
+          },
+          {
+            "value": 341400,
+            "asOf": "2016-12-31"
+          },
+          {
+            "value": 566000,
+            "asOf": "2017-01-01"
+          },
+          {
+            "value": 675500,
+            "asOf": "2018-12-31"
+          },
+          {
+            "value": 798000,
+            "asOf": "2019-01-01"
+          },
+          {
+            "value": 1298000,
+            "asOf": "2020-01-01"
+          },
+          {
+            "value": 1608000,
+            "asOf": "2021-12-31"
+          },
+          {
+            "value": 1500000,
+            "asOf": "2023-01-01"
+          }
+        ]
+      },
+      "retrievedAt": "2026-12-14",
+      "sourceRef": "src-wikidata"
+    },
+    "gleif": {
+      "lei": "ZXTILKJKG63JELOEG630",
+      "url": "https://search.gleif.org/#/record/ZXTILKJKG63JELOEG630",
+      "legalName": "AMAZON.COM, INC.",
+      "legalCountry": "US",
+      "hqCountry": "US",
+      "hqCity": "Seattle",
+      "entityStatus": "ACTIVE",
+      "registrationStatus": "ISSUED",
+      "lastUpdate": "2026-10-16",
+      "directParent": {
+        "status": "exception",
+        "reason": "NON_CONSOLIDATING"
+      },
+      "ultimateParent": {
+        "status": "exception",
+        "reason": "NON_CONSOLIDATING"
+      },
+      "retrievedAt": "2026-12-14",
+      "sourceRef": "src-gleif"
+    },
+    "sec": null
+  },
+  {
+    "companyId": "c-000066",
+    "nameJa": "マイクロソフト",
+    "nameEn": "Microsoft",
+    "aliases": [
+      "Microsoft Corporation"
+    ],
+    "headquartersCountry": "US",
+    "listingStatus": "listed",
+    "listings": [
+      {
+        "ticker": "MSFT",
+        "market": "NASDAQ"
+      }
+    ],
+    "keywordsJa": [
+      "クラウド（Azure）",
+      "OS",
+      "ゲーム（Xbox）"
+    ],
+    "wikidata": {
+      "qid": "Q2283",
+      "url": "https://www.wikidata.org/wiki/Q2283",
+      "matchMethod": "ticker",
+      "labelJa": "マイクロソフト",
+      "labelEn": "Microsoft",
+      "descriptionJa": "アメリカの多国籍テクノロジー企業",
+      "descriptionEn": "American multinational technology corporation",
+      "foundedYear": 1975,
+      "website": "https://www.microsoft.com/",
+      "lei": "INR2EJN1ERAN0W5ZP974",
+      "isin": "US5949181045",
+      "headquartersCity": "レドモンド",
+      "headquartersCountry": "US",
+      "industriesJa": [
+        "ソフトウェア開発",
+        "ソフトウェア産業",
+        "国際標準産業分類",
+        "民生用電子機器産業"
+      ],
+      "productsJa": [
+        "Microsoft Servers",
+        "Microsoft Dynamics",
+        "マイクロソフト・モバイル",
+        "Microsoft Surface",
+        "Microsoft Bing"
+      ],
+      "employees": {
+        "value": 228000,
+        "asOf": "2024-01-01"
+      },
+      "financials": {
+        "revenue": {
+          "value": 331839000000.0,
+          "currency": "USD",
+          "asOf": "2026-01-01"
+        },
+        "operatingIncome": {
+          "value": 155237000000.0,
+          "currency": "USD",
+          "asOf": "2026-01-01"
+        },
+        "netIncome": {
+          "value": 133749000000.0,
+          "currency": "USD",
+          "asOf": "2026-01-01"
+        },
+        "totalAssets": {
+          "value": 512100000000.0,
+          "currency": "USD",
+          "asOf": "2024-01-01"
+        }
+      },
+      "history": {
+        "revenue": [
+          {
+            "value": 60420000000.0,
+            "currency": "USD",
+            "asOf": "2008-01-01"
+          },
+          {
+            "value": 58437000000.0,
+            "currency": "USD",
+            "asOf": "2009-01-01"
+          },
+          {
+            "value": 62484000000.0,
+            "currency": "USD",
+            "asOf": "2010-01-01"
+          },
+          {
+            "value": 69943000000.0,
+            "currency": "USD",
+            "asOf": "2011-01-01"
+          },
+          {
+            "value": 73723000000.0,
+            "currency": "USD",
+            "asOf": "2012-01-01"
+          },
+          {
+            "value": 77849000000.0,
+            "currency": "USD",
+            "asOf": "2013-01-01"
+          },
+          {
+            "value": 86833000000.0,
+            "currency": "USD",
+            "asOf": "2014-01-01"
+          },
+          {
+            "value": 93580000000.0,
+            "currency": "USD",
+            "asOf": "2015-01-01"
+          },
+          {
+            "value": 85320000000.0,
+            "currency": "USD",
+            "asOf": "2016-01-01"
+          },
+          {
+            "value": 89950000000.0,
+            "currency": "USD",
+            "asOf": "2017-01-01"
+          },
+          {
+            "value": 110360000000.0,
+            "currency": "USD",
+            "asOf": "2018-01-01"
+          },
+          {
+            "value": 125843000000.0,
+            "currency": "USD",
+            "asOf": "2019-01-01"
+          },
+          {
+            "value": 143015000000.0,
+            "currency": "USD",
+            "asOf": "2020-01-01"
+          },
+          {
+            "value": 168088000000.0,
+            "currency": "USD",
+            "asOf": "2021-01-01"
+          },
+          {
+            "value": 198270000000.0,
+            "currency": "USD",
+            "asOf": "2022-01-01"
+          },
+          {
+            "value": 211915000000.0,
+            "currency": "USD",
+            "asOf": "2023-01-01"
+          },
+          {
+            "value": 245122000000.0,
+            "currency": "USD",
+            "asOf": "2024-01-01"
+          },
+          {
+            "value": 281724000000.0,
+            "currency": "USD",
+            "asOf": "2025-01-01"
+          },
+          {
+            "value": 331839000000.0,
+            "currency": "USD",
+            "asOf": "2026-01-01"
+          }
+        ],
+        "operatingIncome": [
+          {
+            "value": 22271000000.0,
+            "currency": "USD",
+            "asOf": "2008-01-01"
+          },
+          {
+            "value": 20363000000.0,
+            "currency": "USD",
+            "asOf": "2009-01-01"
+          },
+          {
+            "value": 24098000000.0,
+            "currency": "USD",
+            "asOf": "2010-01-01"
+          },
+          {
+            "value": 27161000000.0,
+            "currency": "USD",
+            "asOf": "2011-01-01"
+          },
+          {
+            "value": 21763000000.0,
+            "currency": "USD",
+            "asOf": "2012-01-01"
+          },
+          {
+            "value": 26764000000.0,
+            "currency": "USD",
+            "asOf": "2013-01-01"
+          },
+          {
+            "value": 27759000000.0,
+            "currency": "USD",
+            "asOf": "2014-01-01"
+          },
+          {
+            "value": 18161000000.0,
+            "currency": "USD",
+            "asOf": "2015-01-01"
+          },
+          {
+            "value": 20182000000.0,
+            "currency": "USD",
+            "asOf": "2016-01-01"
+          },
+          {
+            "value": 29025000000.0,
+            "currency": "USD",
+            "asOf": "2017-01-01"
+          },
+          {
+            "value": 35058000000.0,
+            "currency": "USD",
+            "asOf": "2018-01-01"
+          },
+          {
+            "value": 42959000000.0,
+            "currency": "USD",
+            "asOf": "2019-01-01"
+          },
+          {
+            "value": 52959000000.0,
+            "currency": "USD",
+            "asOf": "2020-01-01"
+          },
+          {
+            "value": 69916000000.0,
+            "currency": "USD",
+            "asOf": "2021-01-01"
+          },
+          {
+            "value": 83383000000.0,
+            "currency": "USD",
+            "asOf": "2022-01-01"
+          },
+          {
+            "value": 88523000000.0,
+            "currency": "USD",
+            "asOf": "2023-01-01"
+          },
+          {
+            "value": 109433000000.0,
+            "currency": "USD",
+            "asOf": "2024-01-01"
+          },
+          {
+            "value": 128528000000.0,
+            "currency": "USD",
+            "asOf": "2025-01-01"
+          },
+          {
+            "value": 155237000000.0,
+            "currency": "USD",
+            "asOf": "2026-01-01"
+          }
+        ],
+        "netIncome": [
+          {
+            "value": 17681000000.0,
+            "currency": "USD",
+            "asOf": "2008-01-01"
+          },
+          {
+            "value": 14569000000.0,
+            "currency": "USD",
+            "asOf": "2009-01-01"
+          },
+          {
+            "value": 18760000000.0,
+            "currency": "USD",
+            "asOf": "2010-01-01"
+          },
+          {
+            "value": 23150000000.0,
+            "currency": "USD",
+            "asOf": "2011-01-01"
+          },
+          {
+            "value": 16978000000.0,
+            "currency": "USD",
+            "asOf": "2012-01-01"
+          },
+          {
+            "value": 21863000000.0,
+            "currency": "USD",
+            "asOf": "2013-01-01"
+          },
+          {
+            "value": 22074000000.0,
+            "currency": "USD",
+            "asOf": "2014-01-01"
+          },
+          {
+            "value": 12193000000.0,
+            "currency": "USD",
+            "asOf": "2015-01-01"
+          },
+          {
+            "value": 16798000000.0,
+            "currency": "USD",
+            "asOf": "2016-01-01"
+          },
+          {
+            "value": 25489000000.0,
+            "currency": "USD",
+            "asOf": "2017-01-01"
+          },
+          {
+            "value": 16571000000.0,
+            "currency": "USD",
+            "asOf": "2018-01-01"
+          },
+          {
+            "value": 39240000000.0,
+            "currency": "USD",
+            "asOf": "2019-01-01"
+          },
+          {
+            "value": 44281000000.0,
+            "currency": "USD",
+            "asOf": "2020-01-01"
+          },
+          {
+            "value": 61271000000.0,
+            "currency": "USD",
+            "asOf": "2021-01-01"
+          },
+          {
+            "value": 72738000000.0,
+            "currency": "USD",
+            "asOf": "2022-01-01"
+          },
+          {
+            "value": 72361000000.0,
+            "currency": "USD",
+            "asOf": "2023-01-01"
+          },
+          {
+            "value": 88136000000.0,
+            "currency": "USD",
+            "asOf": "2024-01-01"
+          },
+          {
+            "value": 101832000000.0,
+            "currency": "USD",
+            "asOf": "2025-01-01"
+          },
+          {
+            "value": 133749000000.0,
+            "currency": "USD",
+            "asOf": "2026-01-01"
+          }
+        ],
+        "totalAssets": [
+          {
+            "value": 176223000000.0,
+            "currency": "USD",
+            "asOf": "2015-06-30"
+          },
+          {
+            "value": 193694000000.0,
+            "currency": "USD",
+            "asOf": "2016-06-30"
+          },
+          {
+            "value": 250312000000.0,
+            "currency": "USD",
+            "asOf": "2017-06-30"
+          },
+          {
+            "value": 258848000000.0,
+            "currency": "USD",
+            "asOf": "2018-06-30"
+          },
+          {
+            "value": 286556000000.0,
+            "currency": "USD",
+            "asOf": "2019-06-30"
+          },
+          {
+            "value": 301311000000.0,
+            "currency": "USD",
+            "asOf": "2020-06-30"
+          },
+          {
+            "value": 333779000000.0,
+            "currency": "USD",
+            "asOf": "2021-06-30"
+          },
+          {
+            "value": 364840000000.0,
+            "currency": "USD",
+            "asOf": "2022-06-30"
+          },
+          {
+            "value": 411976000000.0,
+            "currency": "USD",
+            "asOf": "2023-06-30"
+          },
+          {
+            "value": 512100000000.0,
+            "currency": "USD",
+            "asOf": "2024-01-01"
+          }
+        ],
+        "employees": [
+          {
+            "value": 118000,
+            "asOf": "2015-06-30"
+          },
+          {
+            "value": 120849,
+            "asOf": "2016-12-31"
+          },
+          {
+            "value": 124000,
+            "asOf": "2017-06-30"
+          },
+          {
+            "value": 140768,
+            "asOf": "2018-06-30"
+          },
+          {
+            "value": 144000,
+            "asOf": "2019-06-30"
+          },
+          {
+            "value": 163000,
+            "asOf": "2020-06-30"
+          },
+          {
+            "value": 181000,
+            "asOf": "2021-06-30"
+          },
+          {
+            "value": 221000,
+            "asOf": "2022-01-01"
+          },
+          {
+            "value": 228000,
+            "asOf": "2024-01-01"
+          }
+        ]
+      },
+      "retrievedAt": "2026-12-14",
+      "sourceRef": "src-wikidata"
+    },
+    "gleif": {
+      "lei": "INR2EJN1ERAN0W5ZP974",
+      "url": "https://search.gleif.org/#/record/INR2EJN1ERAN0W5ZP974",
+      "legalName": "MICROSOFT CORPORATION",
+      "legalCountry": "US",
+      "hqCountry": "US",
+      "hqCity": "REDMOND",
+      "entityStatus": "ACTIVE",
+      "registrationStatus": "ISSUED",
+      "lastUpdate": "2026-04-07",
+      "directParent": {
+        "status": "exception",
+        "reason": "NON_CONSOLIDATING"
+      },
+      "ultimateParent": {
+        "status": "exception",
+        "reason": "NON_CONSOLIDATING"
+      },
+      "retrievedAt": "2026-12-14",
+      "sourceRef": "src-gleif"
+    },
+    "sec": null
+  },
+  {
+    "companyId": "c-000067",
+    "nameJa": "アルファベット",
+    "nameEn": "Alphabet",
+    "aliases": [
+      "Google"
+    ],
+    "headquartersCountry": "US",
+    "listingStatus": "listed",
+    "listings": [
+      {
+        "ticker": "GOOGL",
+        "market": "NASDAQ"
+      }
+    ],
+    "keywordsJa": [
+      "クラウド（Google Cloud）",
+      "Android",
+      "検索"
+    ],
+    "wikidata": {
+      "qid": "Q20800404",
+      "url": "https://www.wikidata.org/wiki/Q20800404",
+      "matchMethod": "ticker",
+      "labelJa": "Alphabet Inc.",
+      "labelEn": "Alphabet Inc.",
+      "descriptionJa": "アメリカ合衆国の多国籍テクノロジー・コングロマリット",
+      "descriptionEn": "American multinational technology conglomerate",
+      "foundedYear": 2015,
+      "website": "https://abc.xyz/",
+      "lei": "5493006MHB84DD0ZWV18",
+      "isin": "US02079K3059",
+      "headquartersCity": "マウンテン・ヴュー",
+      "headquartersCountry": "US",
+      "industriesJa": [
+        "情報技術"
+      ],
+      "productsJa": [],
+      "employees": {
+        "value": 190234,
+        "asOf": "2022-12-31"
+      },
+      "financials": {
+        "revenue": {
+          "value": 402836000000.0,
+          "currency": "USD",
+          "asOf": "2025-01-01"
+        },
+        "operatingIncome": {
+          "value": 129039000000.0,
+          "currency": "USD",
+          "asOf": "2025-01-01"
+        },
+        "netIncome": {
+          "value": 132170000000.0,
+          "currency": "USD",
+          "asOf": "2025-01-01"
+        },
+        "totalAssets": {
+          "value": 365264000000.0,
+          "currency": "USD",
+          "asOf": "2022-12-31"
+        }
+      },
+      "history": {
+        "revenue": [
+          {
+            "value": 37905000000.0,
+            "currency": "USD",
+            "asOf": "2011-01-01"
+          },
+          {
+            "value": 46039000000.0,
+            "currency": "USD",
+            "asOf": "2012-01-01"
+          },
+          {
+            "value": 55519000000.0,
+            "currency": "USD",
+            "asOf": "2013-01-01"
+          },
+          {
+            "value": 66001000000.0,
+            "currency": "USD",
+            "asOf": "2014-01-01"
+          },
+          {
+            "value": 74989000000.0,
+            "currency": "USD",
+            "asOf": "2015-01-01"
+          },
+          {
+            "value": 90272000000.0,
+            "currency": "USD",
+            "asOf": "2016-01-01"
+          },
+          {
+            "value": 110855000000.0,
+            "currency": "USD",
+            "asOf": "2017-01-01"
+          },
+          {
+            "value": 136819000000.0,
+            "currency": "USD",
+            "asOf": "2018-01-01"
+          },
+          {
+            "value": 161857000000.0,
+            "currency": "USD",
+            "asOf": "2019-01-01"
+          },
+          {
+            "value": 182527000000.0,
+            "currency": "USD",
+            "asOf": "2020-01-01"
+          },
+          {
+            "value": 257637000000.0,
+            "currency": "USD",
+            "asOf": "2021-01-01"
+          },
+          {
+            "value": 282836000000.0,
+            "currency": "USD",
+            "asOf": "2022-01-01"
+          },
+          {
+            "value": 307394000000.0,
+            "currency": "USD",
+            "asOf": "2023-01-01"
+          },
+          {
+            "value": 350018000000.0,
+            "currency": "USD",
+            "asOf": "2024-01-01"
+          },
+          {
+            "value": 402836000000.0,
+            "currency": "USD",
+            "asOf": "2025-01-01"
+          }
+        ],
+        "operatingIncome": [
+          {
+            "value": 11742000000.0,
+            "currency": "USD",
+            "asOf": "2011-01-01"
+          },
+          {
+            "value": 13834000000.0,
+            "currency": "USD",
+            "asOf": "2012-01-01"
+          },
+          {
+            "value": 15403000000.0,
+            "currency": "USD",
+            "asOf": "2013-01-01"
+          },
+          {
+            "value": 16496000000.0,
+            "currency": "USD",
+            "asOf": "2014-01-01"
+          },
+          {
+            "value": 19360000000.0,
+            "currency": "USD",
+            "asOf": "2015-01-01"
+          },
+          {
+            "value": 23716000000.0,
+            "currency": "USD",
+            "asOf": "2016-01-01"
+          },
+          {
+            "value": 26178000000.0,
+            "currency": "USD",
+            "asOf": "2017-01-01"
+          },
+          {
+            "value": 27524000000.0,
+            "currency": "USD",
+            "asOf": "2018-01-01"
+          },
+          {
+            "value": 34231000000.0,
+            "currency": "USD",
+            "asOf": "2019-01-01"
+          },
+          {
+            "value": 41224000000.0,
+            "currency": "USD",
+            "asOf": "2020-01-01"
+          },
+          {
+            "value": 78714000000.0,
+            "currency": "USD",
+            "asOf": "2021-12-31"
+          },
+          {
+            "value": 74842000000.0,
+            "currency": "USD",
+            "asOf": "2022-01-01"
+          },
+          {
+            "value": 84293000000.0,
+            "currency": "USD",
+            "asOf": "2023-01-01"
+          },
+          {
+            "value": 112390000000.0,
+            "currency": "USD",
+            "asOf": "2024-01-01"
+          },
+          {
+            "value": 129039000000.0,
+            "currency": "USD",
+            "asOf": "2025-01-01"
+          }
+        ],
+        "netIncome": [
+          {
+            "value": 9706000000.0,
+            "currency": "USD",
+            "asOf": "2011-01-01"
+          },
+          {
+            "value": 10619000000.0,
+            "currency": "USD",
+            "asOf": "2012-01-01"
+          },
+          {
+            "value": 12733000000.0,
+            "currency": "USD",
+            "asOf": "2013-01-01"
+          },
+          {
+            "value": 14136000000.0,
+            "currency": "USD",
+            "asOf": "2014-01-01"
+          },
+          {
+            "value": 16348000000.0,
+            "currency": "USD",
+            "asOf": "2015-01-01"
+          },
+          {
+            "value": 19478000000.0,
+            "currency": "USD",
+            "asOf": "2016-01-01"
+          },
+          {
+            "value": 12662000000.0,
+            "currency": "USD",
+            "asOf": "2017-01-01"
+          },
+          {
+            "value": 30736000000.0,
+            "currency": "USD",
+            "asOf": "2018-01-01"
+          },
+          {
+            "value": 34343000000.0,
+            "currency": "USD",
+            "asOf": "2019-01-01"
+          },
+          {
+            "value": 40269000000.0,
+            "currency": "USD",
+            "asOf": "2020-01-01"
+          },
+          {
+            "value": 76033000000.0,
+            "currency": "USD",
+            "asOf": "2021-12-31"
+          },
+          {
+            "value": 59972000000.0,
+            "currency": "USD",
+            "asOf": "2022-01-01"
+          },
+          {
+            "value": 73795000000.0,
+            "currency": "USD",
+            "asOf": "2023-01-01"
+          },
+          {
+            "value": 100118000000.0,
+            "currency": "USD",
+            "asOf": "2024-01-01"
+          },
+          {
+            "value": 132170000000.0,
+            "currency": "USD",
+            "asOf": "2025-01-01"
+          }
+        ],
+        "totalAssets": [
+          {
+            "value": 72359000000.0,
+            "currency": "USD",
+            "asOf": "2011-12-31"
+          },
+          {
+            "value": 92711000000.0,
+            "currency": "USD",
+            "asOf": "2012-12-31"
+          },
+          {
+            "value": 109050000000.0,
+            "currency": "USD",
+            "asOf": "2013-12-31"
+          },
+          {
+            "value": 129187000000.0,
+            "currency": "USD",
+            "asOf": "2014-12-31"
+          },
+          {
+            "value": 147461000000.0,
+            "currency": "USD",
+            "asOf": "2015-12-31"
+          },
+          {
+            "value": 167497000000.0,
+            "currency": "USD",
+            "asOf": "2016-12-31"
+          },
+          {
+            "value": 197295000000.0,
+            "currency": "USD",
+            "asOf": "2017-12-31"
+          },
+          {
+            "value": 232000000000.0,
+            "currency": "USD",
+            "asOf": "2018-12-31"
+          },
+          {
+            "value": 275909000000.0,
+            "currency": "USD",
+            "asOf": "2019-12-31"
+          },
+          {
+            "value": 319616000000.0,
+            "currency": "USD",
+            "asOf": "2020-12-31"
+          },
+          {
+            "value": 359268000000.0,
+            "currency": "USD",
+            "asOf": "2021-12-31"
+          },
+          {
+            "value": 365264000000.0,
+            "currency": "USD",
+            "asOf": "2022-12-31"
+          }
+        ],
+        "employees": [
+          {
+            "value": 72053,
+            "asOf": "2016-12-31"
+          },
+          {
+            "value": 80110,
+            "asOf": "2017-12-31"
+          },
+          {
+            "value": 98771,
+            "asOf": "2018-12-31"
+          },
+          {
+            "value": 118899,
+            "asOf": "2019-12-31"
+          },
+          {
+            "value": 135301,
+            "asOf": "2020-12-31"
+          },
+          {
+            "value": 156500,
+            "asOf": "2021-12-31"
+          },
+          {
+            "value": 190234,
+            "asOf": "2022-12-31"
+          }
+        ]
+      },
+      "retrievedAt": "2026-12-14",
+      "sourceRef": "src-wikidata"
+    },
+    "gleif": {
+      "lei": "5493006MHB84DD0ZWV18",
+      "url": "https://search.gleif.org/#/record/5493006MHB84DD0ZWV18",
+      "legalName": "ALPHABET INC.",
+      "legalCountry": "US",
+      "hqCountry": "US",
+      "hqCity": "Mountain View",
+      "entityStatus": "ACTIVE",
+      "registrationStatus": "ISSUED",
+      "lastUpdate": "2026-09-17",
+      "directParent": {
+        "status": "exception",
+        "reason": "NO_KNOWN_PERSON"
+      },
+      "ultimateParent": {
+        "status": "exception",
+        "reason": "NO_KNOWN_PERSON"
+      },
+      "retrievedAt": "2026-12-14",
+      "sourceRef": "src-gleif"
+    },
+    "sec": null
+  },
+  {
+    "companyId": "c-000068",
+    "nameJa": "オラクル",
+    "nameEn": "Oracle",
+    "aliases": [
+      "Oracle Corporation"
+    ],
+    "headquartersCountry": "US",
+    "listingStatus": "listed",
+    "listings": [
+      {
+        "ticker": "ORCL",
+        "market": "NYSE"
+      }
+    ],
+    "keywordsJa": [
+      "クラウド",
+      "データベース"
+    ],
+    "wikidata": {
+      "qid": "Q19900",
+      "url": "https://www.wikidata.org/wiki/Q19900",
+      "matchMethod": "ticker",
+      "labelJa": "オラクル",
+      "labelEn": "Oracle Corporation",
+      "descriptionJa": "アメリカのソフトウェアメーカー",
+      "descriptionEn": "American multinational computer corporation",
+      "foundedYear": 1977,
+      "website": "https://www.oracle.com/",
+      "lei": "1Z4GXXU7ZHVWFCD8TV52",
+      "isin": "US68389X1054",
+      "headquartersCity": "オースティン",
+      "headquartersCountry": "US",
+      "industriesJa": [
+        "ソフトウェア開発",
+        "ITコンサルティング"
+      ],
+      "productsJa": [
+        "関係データベース管理システム",
+        "データベース管理システム",
+        "ソフトウェア"
+      ],
+      "employees": {
+        "value": 162000,
+        "asOf": "2025-05-31"
+      },
+      "financials": {
+        "revenue": {
+          "value": 57399000000.0,
+          "currency": "USD",
+          "asOf": "2024-01-01"
+        },
+        "operatingIncome": {
+          "value": 17678000000.0,
+          "currency": "USD",
+          "asOf": "2024-01-01"
+        },
+        "netIncome": {
+          "value": 12443000000.0,
+          "currency": "USD",
+          "asOf": "2024-01-01"
+        },
+        "totalAssets": {
+          "value": 131107000000.0,
+          "currency": "USD",
+          "asOf": "2021-05-31"
+        }
+      },
+      "history": {
+        "revenue": [
+          {
+            "value": 22430000000.0,
+            "currency": "USD",
+            "asOf": "2007-01-01"
+          },
+          {
+            "value": 23252000000.0,
+            "currency": "USD",
+            "asOf": "2008-01-01"
+          },
+          {
+            "value": 26820000000.0,
+            "currency": "USD",
+            "asOf": "2009-01-01"
+          },
+          {
+            "value": 35622000000.0,
+            "currency": "USD",
+            "asOf": "2010-01-01"
+          },
+          {
+            "value": 37121000000.0,
+            "currency": "USD",
+            "asOf": "2011-01-01"
+          },
+          {
+            "value": 37180000000.0,
+            "currency": "USD",
+            "asOf": "2012-01-01"
+          },
+          {
+            "value": 38275000000.0,
+            "currency": "USD",
+            "asOf": "2013-01-01"
+          },
+          {
+            "value": 38226000000.0,
+            "currency": "USD",
+            "asOf": "2014-01-01"
+          },
+          {
+            "value": 37047000000.0,
+            "currency": "USD",
+            "asOf": "2015-01-01"
+          },
+          {
+            "value": 37728000000.0,
+            "currency": "USD",
+            "asOf": "2016-01-01"
+          },
+          {
+            "value": 39831000000.0,
+            "currency": "USD",
+            "asOf": "2017-01-01"
+          },
+          {
+            "value": 39506000000.0,
+            "currency": "USD",
+            "asOf": "2018-01-01"
+          },
+          {
+            "value": 39068000000.0,
+            "currency": "USD",
+            "asOf": "2019-01-01"
+          },
+          {
+            "value": 40479000000.0,
+            "currency": "USD",
+            "asOf": "2020-01-01"
+          },
+          {
+            "value": 42440000000.0,
+            "currency": "USD",
+            "asOf": "2021-01-01"
+          },
+          {
+            "value": 49954000000.0,
+            "currency": "USD",
+            "asOf": "2022-01-01"
+          },
+          {
+            "value": 52961000000.0,
+            "currency": "USD",
+            "asOf": "2023-01-01"
+          },
+          {
+            "value": 57399000000.0,
+            "currency": "USD",
+            "asOf": "2024-01-01"
+          }
+        ],
+        "operatingIncome": [
+          {
+            "value": 7844000000.0,
+            "currency": "USD",
+            "asOf": "2007-01-01"
+          },
+          {
+            "value": 8321000000.0,
+            "currency": "USD",
+            "asOf": "2008-01-01"
+          },
+          {
+            "value": 9062000000.0,
+            "currency": "USD",
+            "asOf": "2009-01-01"
+          },
+          {
+            "value": 12033000000.0,
+            "currency": "USD",
+            "asOf": "2010-01-01"
+          },
+          {
+            "value": 13706000000.0,
+            "currency": "USD",
+            "asOf": "2011-01-01"
+          },
+          {
+            "value": 14684000000.0,
+            "currency": "USD",
+            "asOf": "2012-01-01"
+          },
+          {
+            "value": 14759000000.0,
+            "currency": "USD",
+            "asOf": "2013-01-01"
+          },
+          {
+            "value": 13871000000.0,
+            "currency": "USD",
+            "asOf": "2014-01-01"
+          },
+          {
+            "value": 12604000000.0,
+            "currency": "USD",
+            "asOf": "2015-01-01"
+          },
+          {
+            "value": 12710000000.0,
+            "currency": "USD",
+            "asOf": "2016-01-01"
+          },
+          {
+            "value": 13679000000.0,
+            "currency": "USD",
+            "asOf": "2017-01-01"
+          },
+          {
+            "value": 13535000000.0,
+            "currency": "USD",
+            "asOf": "2018-01-01"
+          },
+          {
+            "value": 13896000000.0,
+            "currency": "USD",
+            "asOf": "2019-01-01"
+          },
+          {
+            "value": 15213000000.0,
+            "currency": "USD",
+            "asOf": "2020-01-01"
+          },
+          {
+            "value": 10926000000.0,
+            "currency": "USD",
+            "asOf": "2021-01-01"
+          },
+          {
+            "value": 13093000000.0,
+            "currency": "USD",
+            "asOf": "2022-01-01"
+          },
+          {
+            "value": 15353000000.0,
+            "currency": "USD",
+            "asOf": "2023-01-01"
+          },
+          {
+            "value": 17678000000.0,
+            "currency": "USD",
+            "asOf": "2024-01-01"
+          }
+        ],
+        "netIncome": [
+          {
+            "value": 5581000000.0,
+            "currency": "USD",
+            "asOf": "2007-01-01"
+          },
+          {
+            "value": 5677000000.0,
+            "currency": "USD",
+            "asOf": "2008-01-01"
+          },
+          {
+            "value": 6230000000.0,
+            "currency": "USD",
+            "asOf": "2009-01-01"
+          },
+          {
+            "value": 8547000000.0,
+            "currency": "USD",
+            "asOf": "2010-01-01"
+          },
+          {
+            "value": 9981000000.0,
+            "currency": "USD",
+            "asOf": "2011-01-01"
+          },
+          {
+            "value": 10925000000.0,
+            "currency": "USD",
+            "asOf": "2012-01-01"
+          },
+          {
+            "value": 10955000000.0,
+            "currency": "USD",
+            "asOf": "2013-01-01"
+          },
+          {
+            "value": 9938000000.0,
+            "currency": "USD",
+            "asOf": "2014-01-01"
+          },
+          {
+            "value": 8901000000.0,
+            "currency": "USD",
+            "asOf": "2015-01-01"
+          },
+          {
+            "value": 9335000000.0,
+            "currency": "USD",
+            "asOf": "2016-01-01"
+          },
+          {
+            "value": 3825000000.0,
+            "currency": "USD",
+            "asOf": "2017-01-01"
+          },
+          {
+            "value": 11083000000.0,
+            "currency": "USD",
+            "asOf": "2018-01-01"
+          },
+          {
+            "value": 10135000000.0,
+            "currency": "USD",
+            "asOf": "2019-01-01"
+          },
+          {
+            "value": 13746000000.0,
+            "currency": "USD",
+            "asOf": "2020-01-01"
+          },
+          {
+            "value": 6717000000.0,
+            "currency": "USD",
+            "asOf": "2021-01-01"
+          },
+          {
+            "value": 8503000000.0,
+            "currency": "USD",
+            "asOf": "2022-01-01"
+          },
+          {
+            "value": 10467000000.0,
+            "currency": "USD",
+            "asOf": "2023-01-01"
+          },
+          {
+            "value": 12443000000.0,
+            "currency": "USD",
+            "asOf": "2024-01-01"
+          }
+        ],
+        "totalAssets": [
+          {
+            "value": 98800000000.0,
+            "currency": "USD",
+            "asOf": "2015-01-01"
+          },
+          {
+            "value": 131107000000.0,
+            "currency": "USD",
+            "asOf": "2021-05-31"
+          }
+        ],
+        "employees": [
+          {
+            "value": 135000,
+            "asOf": "2020-05-31"
+          },
+          {
+            "value": 132000,
+            "asOf": "2021-05-31"
+          },
+          {
+            "value": 162000,
+            "asOf": "2025-05-31"
+          }
+        ]
+      },
+      "retrievedAt": "2026-12-14",
+      "sourceRef": "src-wikidata"
+    },
+    "gleif": {
+      "lei": "1Z4GXXU7ZHVWFCD8TV52",
+      "url": "https://search.gleif.org/#/record/1Z4GXXU7ZHVWFCD8TV52",
+      "legalName": "ORACLE CORPORATION",
+      "legalCountry": "US",
+      "hqCountry": "US",
+      "hqCity": "AUSTIN",
+      "entityStatus": "ACTIVE",
+      "registrationStatus": "ISSUED",
+      "lastUpdate": "2026-11-17",
+      "directParent": {
+        "status": "exception",
+        "reason": "NO_KNOWN_PERSON"
+      },
+      "ultimateParent": {
+        "status": "exception",
+        "reason": "NO_KNOWN_PERSON"
+      },
+      "retrievedAt": "2026-12-14",
+      "sourceRef": "src-gleif"
+    },
+    "sec": null
+  },
+  {
+    "companyId": "c-000069",
+    "nameJa": "アリババ・グループ",
+    "nameEn": "Alibaba Group",
+    "aliases": [
+      "Alibaba"
+    ],
+    "headquartersCountry": "CN",
+    "listingStatus": "listed",
+    "listings": [
+      {
+        "ticker": "BABA",
+        "market": "NYSE"
+      },
+      {
+        "ticker": "9988",
+        "market": "香港証券取引所"
+      }
+    ],
+    "keywordsJa": [
+      "クラウド",
+      "EC"
+    ],
+    "wikidata": {
+      "qid": "Q1359568",
+      "url": "https://www.wikidata.org/wiki/Q1359568",
+      "matchMethod": "ticker",
+      "labelJa": "アリババグループ",
+      "labelEn": "Alibaba Group",
+      "descriptionJa": "中国の多国籍テクノロジー企業",
+      "descriptionEn": "Chinese multinational technology company",
+      "foundedYear": 1999,
+      "website": "https://www.alibabagroup.com/",
+      "lei": "5493001NTNQJDH60PM02",
+      "isin": "KYG017191142",
+      "headquartersCity": "浜江区",
+      "headquartersCountry": "CN",
+      "industriesJa": [
+        "電子商取引"
+      ],
+      "productsJa": [],
+      "employees": {
+        "value": 251462,
+        "asOf": "2021-03-31"
+      },
+      "financials": {
+        "revenue": {
+          "value": 137300000000.0,
+          "currency": "USD",
+          "asOf": "2024-01-01"
+        },
+        "operatingIncome": {
+          "value": 19417000000.0,
+          "currency": "USD",
+          "asOf": "2024-01-01"
+        },
+        "netIncome": {
+          "value": 17929000000.0,
+          "currency": "USD",
+          "asOf": "2024-01-01"
+        },
+        "totalAssets": {
+          "value": 1690218000000.0,
+          "currency": "CNY",
+          "asOf": "2021-01-01"
+        }
+      },
+      "history": {
+        "revenue": [
+          {
+            "value": 126491000000.0,
+            "currency": "USD",
+            "asOf": "2022-01-01"
+          },
+          {
+            "value": 130350000000.0,
+            "currency": "USD",
+            "asOf": "2023-01-01"
+          },
+          {
+            "value": 137300000000.0,
+            "currency": "USD",
+            "asOf": "2024-01-01"
+          }
+        ],
+        "operatingIncome": [
+          {
+            "value": 14612000000.0,
+            "currency": "USD",
+            "asOf": "2022-01-01"
+          },
+          {
+            "value": 15699000000.0,
+            "currency": "USD",
+            "asOf": "2023-01-01"
+          },
+          {
+            "value": 19417000000.0,
+            "currency": "USD",
+            "asOf": "2024-01-01"
+          }
+        ],
+        "netIncome": [
+          {
+            "value": 10598000000.0,
+            "currency": "USD",
+            "asOf": "2022-01-01"
+          },
+          {
+            "value": 11081000000.0,
+            "currency": "USD",
+            "asOf": "2023-01-01"
+          },
+          {
+            "value": 17929000000.0,
+            "currency": "USD",
+            "asOf": "2024-01-01"
+          }
+        ],
+        "totalAssets": [
+          {
+            "value": 364245000000.0,
+            "currency": "CNY",
+            "asOf": "2016-01-01"
+          },
+          {
+            "value": 506812000000.0,
+            "currency": "CNY",
+            "asOf": "2017-01-01"
+          },
+          {
+            "value": 1312985000000.0,
+            "currency": "CNY",
+            "asOf": "2020-01-01"
+          },
+          {
+            "value": 1690218000000.0,
+            "currency": "CNY",
+            "asOf": "2021-01-01"
+          }
+        ],
+        "employees": [
+          {
+            "value": 25000,
+            "asOf": "2012-01-01"
+          },
+          {
+            "value": 50097,
+            "asOf": "2017-03-31"
+          },
+          {
+            "value": 150000,
+            "asOf": "2020-01-01"
+          },
+          {
+            "value": 251462,
+            "asOf": "2021-03-31"
+          }
+        ]
+      },
+      "retrievedAt": "2026-12-14",
+      "sourceRef": "src-wikidata"
+    },
+    "gleif": {
+      "lei": "5493001NTNQJDH60PM02",
+      "url": "https://search.gleif.org/#/record/5493001NTNQJDH60PM02",
+      "legalName": "Alibaba Group Holding Limited",
+      "legalCountry": "KY",
+      "hqCountry": "HK",
+      "hqCity": "Hong Kong",
+      "entityStatus": "ACTIVE",
+      "registrationStatus": "ISSUED",
+      "lastUpdate": "2026-04-28",
+      "directParent": {
+        "status": "exception",
+        "reason": "NATURAL_PERSONS"
+      },
+      "ultimateParent": {
+        "status": "exception",
+        "reason": "NATURAL_PERSONS"
+      },
+      "retrievedAt": "2026-12-14",
+      "sourceRef": "src-gleif"
+    },
+    "sec": null
+  },
+  {
+    "companyId": "c-000070",
+    "nameJa": "エクイニクス",
+    "nameEn": "Equinix",
+    "aliases": [
+      "Equinix, Inc."
+    ],
+    "headquartersCountry": "US",
+    "listingStatus": "listed",
+    "listings": [
+      {
+        "ticker": "EQIX",
+        "market": "NASDAQ"
+      }
+    ],
+    "keywordsJa": [
+      "データセンター"
+    ],
+    "wikidata": {
+      "qid": "Q851641",
+      "url": "https://www.wikidata.org/wiki/Q851641",
+      "matchMethod": "ticker",
+      "labelJa": "エクイニクス",
+      "labelEn": "Equinix",
+      "descriptionJa": "米国のデータセンターREIT",
+      "descriptionEn": "data center and colocation infrastructure provider",
+      "foundedYear": 1998,
+      "website": "https://www.equinix.com",
+      "lei": "549300EVUN2BTLJ3GT74",
+      "isin": "US29444U5020",
+      "headquartersCity": "レッドウッド・シティ",
+      "headquartersCountry": "US",
+      "industriesJa": [
+        "インターネット"
+      ],
+      "productsJa": [
+        "データセンター"
+      ],
+      "employees": {
+        "value": 8378,
+        "asOf": "2019-12-31"
+      },
+      "financials": {
+        "revenue": {
+          "value": 5562000000.0,
+          "currency": "USD",
+          "asOf": "2019-12-31"
+        },
+        "operatingIncome": null,
+        "netIncome": null,
+        "totalAssets": {
+          "value": 22491091000.0,
+          "currency": "USD",
+          "asOf": "2019-03-31"
+        }
+      },
+      "history": {
+        "revenue": [
+          {
+            "value": 2726000000.0,
+            "currency": "USD",
+            "asOf": "2015-12-31"
+          },
+          {
+            "value": 3612000000.0,
+            "currency": "USD",
+            "asOf": "2016-12-31"
+          },
+          {
+            "value": 4368000000.0,
+            "currency": "USD",
+            "asOf": "2017-12-31"
+          },
+          {
+            "value": 5072000000.0,
+            "currency": "USD",
+            "asOf": "2018-12-31"
+          },
+          {
+            "value": 5562000000.0,
+            "currency": "USD",
+            "asOf": "2019-12-31"
+          }
+        ],
+        "operatingIncome": [],
+        "netIncome": [],
+        "totalAssets": [
+          {
+            "value": 20244638000.0,
+            "currency": "USD",
+            "asOf": "2018-03-31"
+          },
+          {
+            "value": 22491091000.0,
+            "currency": "USD",
+            "asOf": "2019-03-31"
+          }
+        ],
+        "employees": [
+          {
+            "value": 8378,
+            "asOf": "2019-12-31"
+          }
+        ]
+      },
+      "retrievedAt": "2026-12-14",
+      "sourceRef": "src-wikidata"
+    },
+    "gleif": {
+      "lei": "549300EVUN2BTLJ3GT74",
+      "url": "https://search.gleif.org/#/record/549300EVUN2BTLJ3GT74",
+      "legalName": "EQUINIX, INC.",
+      "legalCountry": "US",
+      "hqCountry": "US",
+      "hqCity": "Redwood City",
+      "entityStatus": "ACTIVE",
+      "registrationStatus": "ISSUED",
+      "lastUpdate": "2026-01-02",
+      "directParent": {
+        "status": "exception",
+        "reason": "NON_CONSOLIDATING"
+      },
+      "ultimateParent": {
+        "status": "exception",
+        "reason": "NON_CONSOLIDATING"
+      },
+      "retrievedAt": "2026-12-14",
+      "sourceRef": "src-gleif"
+    },
+    "sec": null
+  },
+  {
+    "companyId": "c-000071",
+    "nameJa": "デジタル・リアルティ",
+    "nameEn": "Digital Realty",
+    "aliases": [
+      "Digital Realty Trust"
+    ],
+    "headquartersCountry": "US",
+    "listingStatus": "listed",
+    "listings": [
+      {
+        "ticker": "DLR",
+        "market": "NYSE"
+      }
+    ],
+    "keywordsJa": [
+      "データセンター"
+    ],
+    "wikidata": {
+      "qid": "Q5275969",
+      "url": "https://www.wikidata.org/wiki/Q5275969",
+      "matchMethod": "ticker",
+      "labelJa": "デジタル・リアルティ",
+      "labelEn": "Digital Realty Trust",
+      "descriptionJa": "米国のデータセンターREIT",
+      "descriptionEn": "American datacenter company",
+      "foundedYear": 2004,
+      "website": "https://www.digitalrealty.com",
+      "lei": "549300HKCZ31D08NEI41",
+      "isin": "US2538681030",
+      "headquartersCity": "オースティン",
+      "headquartersCountry": "US",
+      "industriesJa": [
+        "REIT"
+      ],
+      "productsJa": [
+        "データセンター"
+      ],
+      "employees": null,
+      "financials": {
+        "revenue": null,
+        "operatingIncome": null,
+        "netIncome": null,
+        "totalAssets": null
+      },
+      "history": {
+        "revenue": [],
+        "operatingIncome": [],
+        "netIncome": [],
+        "totalAssets": [],
+        "employees": []
+      },
+      "retrievedAt": "2026-12-14",
+      "sourceRef": "src-wikidata"
+    },
+    "gleif": {
+      "lei": "549300HKCZ31D08NEI41",
+      "url": "https://search.gleif.org/#/record/549300HKCZ31D08NEI41",
+      "legalName": "DIGITAL REALTY TRUST, INC.",
+      "legalCountry": "US",
+      "hqCountry": "US",
+      "hqCity": "BALTIMORE",
+      "entityStatus": "ACTIVE",
+      "registrationStatus": "ISSUED",
+      "lastUpdate": "2026-10-22",
+      "directParent": {
+        "status": "exception",
+        "reason": "NO_KNOWN_PERSON"
+      },
+      "ultimateParent": {
+        "status": "exception",
+        "reason": "NO_KNOWN_PERSON"
+      },
+      "retrievedAt": "2026-12-14",
+      "sourceRef": "src-gleif"
+    },
+    "sec": null
+  },
+  {
+    "companyId": "c-000072",
+    "nameJa": "NTT",
+    "nameEn": "NTT",
+    "aliases": [
+      "日本電信電話",
+      "Nippon Telegraph and Telephone"
+    ],
+    "headquartersCountry": "JP",
+    "listingStatus": "listed",
+    "listings": [
+      {
+        "ticker": "9432",
+        "market": "東証プライム"
+      }
+    ],
+    "keywordsJa": [
+      "データセンター",
+      "通信"
+    ],
+    "wikidata": {
+      "qid": "Q1054787",
+      "url": "https://www.wikidata.org/wiki/Q1054787",
+      "matchMethod": "ticker",
+      "labelJa": "NTT",
+      "labelEn": "NTT, Inc.",
+      "descriptionJa": "日本の電気通信事業者",
+      "descriptionEn": "Japanese telecommunication company",
+      "foundedYear": 1985,
+      "website": "https://group.ntt/jp/",
+      "lei": "353800VHQU5VIXVUA841",
+      "isin": "JP3735400008",
+      "headquartersCity": "内幸町",
+      "headquartersCountry": "JP",
+      "industriesJa": [
+        "電気通信産業"
+      ],
+      "productsJa": [],
+      "employees": null,
+      "financials": {
+        "revenue": null,
+        "operatingIncome": null,
+        "netIncome": null,
+        "totalAssets": null
+      },
+      "history": {
+        "revenue": [],
+        "operatingIncome": [],
+        "netIncome": [],
+        "totalAssets": [],
+        "employees": []
+      },
+      "retrievedAt": "2026-12-14",
+      "sourceRef": "src-wikidata"
+    },
+    "gleif": {
+      "lei": "353800VHQU5VIXVUA841",
+      "url": "https://search.gleif.org/#/record/353800VHQU5VIXVUA841",
+      "legalName": "ＮＴＴ株式会社",
+      "legalCountry": "JP",
+      "hqCountry": "JP",
+      "hqCity": "東京都 千代田区",
+      "entityStatus": "ACTIVE",
+      "registrationStatus": "ISSUED",
+      "lastUpdate": "2026-02-13",
+      "directParent": {
+        "status": "exception",
+        "reason": "NO_KNOWN_PERSON"
+      },
+      "ultimateParent": {
+        "status": "exception",
+        "reason": "NO_KNOWN_PERSON"
+      },
+      "retrievedAt": "2026-12-14",
+      "sourceRef": "src-gleif"
+    },
+    "sec": null,
+    "edinet": {
+      "edinetCode": "E04430",
+      "docID": "S100YCP3",
+      "docTypeJa": "有価証券報告書",
+      "url": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YCP3,,",
+      "filerNameJa": "NTT株式会社",
+      "submitted": "2026-06-16",
+      "periodEnd": "2026-03-31",
+      "accountingStandard": "IFRS",
+      "basis": "consolidated",
+      "series": {
+        "revenue": [
+          {
+            "periodStart": "2021-04-01",
+            "periodEnd": "2022-03-31",
+            "value": 12156447000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:RevenueIFRSSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": "2022-04-01",
+            "periodEnd": "2023-03-31",
+            "value": 13136194000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:RevenueIFRSSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": "2023-04-01",
+            "periodEnd": "2024-03-31",
+            "value": 13374569000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:RevenueIFRSSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": "2024-04-01",
+            "periodEnd": "2025-03-31",
+            "value": 13704727000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:RevenueIFRSSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": "2025-04-01",
+            "periodEnd": "2026-03-31",
+            "value": 14409121000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:RevenueIFRSSummaryOfBusinessResults"
+          }
+        ],
+        "operatingIncome": [
+          {
+            "periodStart": "2024-04-01",
+            "periodEnd": "2025-03-31",
+            "value": 1649571000000,
+            "unit": "JPY",
+            "element": "jpigp_cor:OperatingProfitLossIFRS"
+          },
+          {
+            "periodStart": "2025-04-01",
+            "periodEnd": "2026-03-31",
+            "value": 1706221000000,
+            "unit": "JPY",
+            "element": "jpigp_cor:OperatingProfitLossIFRS"
+          }
+        ],
+        "netIncome": [
+          {
+            "periodStart": "2021-04-01",
+            "periodEnd": "2022-03-31",
+            "value": 1181083000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:ProfitLossAttributableToOwnersOfParentIFRSSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": "2022-04-01",
+            "periodEnd": "2023-03-31",
+            "value": 1213116000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:ProfitLossAttributableToOwnersOfParentIFRSSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": "2023-04-01",
+            "periodEnd": "2024-03-31",
+            "value": 1279521000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:ProfitLossAttributableToOwnersOfParentIFRSSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": "2024-04-01",
+            "periodEnd": "2025-03-31",
+            "value": 1000016000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:ProfitLossAttributableToOwnersOfParentIFRSSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": "2025-04-01",
+            "periodEnd": "2026-03-31",
+            "value": 1037032000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:ProfitLossAttributableToOwnersOfParentIFRSSummaryOfBusinessResults"
+          }
+        ],
+        "totalAssets": [
+          {
+            "periodStart": null,
+            "periodEnd": "2022-03-31",
+            "value": 23862241000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:TotalAssetsIFRSSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": null,
+            "periodEnd": "2023-03-31",
+            "value": 25308851000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:TotalAssetsIFRSSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": null,
+            "periodEnd": "2024-03-31",
+            "value": 29604223000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:TotalAssetsIFRSSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": null,
+            "periodEnd": "2025-03-31",
+            "value": 30062483000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:TotalAssetsIFRSSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": null,
+            "periodEnd": "2026-03-31",
+            "value": 46721259000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:TotalAssetsIFRSSummaryOfBusinessResults"
+          }
+        ],
+        "employees": [
+          {
+            "periodStart": null,
+            "periodEnd": "2022-03-31",
+            "value": 333840,
+            "unit": "pure",
+            "element": "jpcrp_cor:NumberOfEmployees"
+          },
+          {
+            "periodStart": null,
+            "periodEnd": "2023-03-31",
+            "value": 338651,
+            "unit": "pure",
+            "element": "jpcrp_cor:NumberOfEmployees"
+          },
+          {
+            "periodStart": null,
+            "periodEnd": "2024-03-31",
+            "value": 338467,
+            "unit": "pure",
+            "element": "jpcrp_cor:NumberOfEmployees"
+          },
+          {
+            "periodStart": null,
+            "periodEnd": "2025-03-31",
+            "value": 341321,
+            "unit": "pure",
+            "element": "jpcrp_cor:NumberOfEmployees"
+          },
+          {
+            "periodStart": null,
+            "periodEnd": "2026-03-31",
+            "value": 344196,
+            "unit": "pure",
+            "element": "jpcrp_cor:NumberOfEmployees"
+          }
+        ]
+      },
+      "retrievedAt": "2026-12-14",
+      "sourceRef": "src-edinet"
+    }
+  },
+  {
+    "companyId": "c-000073",
+    "nameJa": "さくらインターネット",
+    "nameEn": "Sakura Internet",
+    "aliases": [
+      "SAKURA internet"
+    ],
+    "headquartersCountry": "JP",
+    "listingStatus": "listed",
+    "listings": [
+      {
+        "ticker": "3778",
+        "market": "東証プライム"
+      }
+    ],
+    "keywordsJa": [
+      "データセンター",
+      "クラウド"
+    ],
+    "wikidata": {
+      "qid": "Q11267769",
+      "url": "https://www.wikidata.org/wiki/Q11267769",
+      "matchMethod": "ticker",
+      "labelJa": "さくらインターネット",
+      "labelEn": "Sakura Internet",
+      "descriptionJa": "日本の大阪府大阪市にあるクラウドコンピューティングサービスを提供する企業",
+      "descriptionEn": "A company providing cloud computing services, based in Osaka City, Osaka Prefecture, Japan.",
+      "foundedYear": 1999,
+      "website": "https://www.sakura.ad.jp/",
+      "lei": null,
+      "isin": null,
+      "headquartersCity": "中央区",
+      "headquartersCountry": "JP",
+      "industriesJa": [],
+      "productsJa": [],
+      "employees": null,
+      "financials": {
+        "revenue": null,
+        "operatingIncome": null,
+        "netIncome": null,
+        "totalAssets": null
+      },
+      "history": {
+        "revenue": [],
+        "operatingIncome": [],
+        "netIncome": [],
+        "totalAssets": [],
+        "employees": []
+      },
+      "retrievedAt": "2026-12-14",
+      "sourceRef": "src-wikidata"
+    },
+    "gleif": null,
+    "sec": null,
+    "edinet": {
+      "edinetCode": "E05518",
+      "docID": "S100YBG6",
+      "docTypeJa": "有価証券報告書",
+      "url": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YBG6,,",
+      "filerNameJa": "さくらインターネット株式会社",
+      "submitted": "2026-06-15",
+      "periodEnd": "2026-03-31",
+      "accountingStandard": "Japan GAAP",
+      "basis": "consolidated",
+      "series": {
+        "revenue": [
+          {
+            "periodStart": "2021-04-01",
+            "periodEnd": "2022-03-31",
+            "value": 20019177000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:NetSalesSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": "2022-04-01",
+            "periodEnd": "2023-03-31",
+            "value": 20622900000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:NetSalesSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": "2023-04-01",
+            "periodEnd": "2024-03-31",
+            "value": 21826794000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:NetSalesSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": "2024-04-01",
+            "periodEnd": "2025-03-31",
+            "value": 31412382000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:NetSalesSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": "2025-04-01",
+            "periodEnd": "2026-03-31",
+            "value": 35301649000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:NetSalesSummaryOfBusinessResults"
+          }
+        ],
+        "operatingIncome": [
+          {
+            "periodStart": "2024-04-01",
+            "periodEnd": "2025-03-31",
+            "value": 4145586000,
+            "unit": "JPY",
+            "element": "jppfs_cor:OperatingIncome"
+          },
+          {
+            "periodStart": "2025-04-01",
+            "periodEnd": "2026-03-31",
+            "value": -403654000,
+            "unit": "JPY",
+            "element": "jppfs_cor:OperatingIncome"
+          }
+        ],
+        "netIncome": [
+          {
+            "periodStart": "2021-04-01",
+            "periodEnd": "2022-03-31",
+            "value": 275451000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:ProfitLossAttributableToOwnersOfParentSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": "2022-04-01",
+            "periodEnd": "2023-03-31",
+            "value": 666551000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:ProfitLossAttributableToOwnersOfParentSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": "2023-04-01",
+            "periodEnd": "2024-03-31",
+            "value": 651716000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:ProfitLossAttributableToOwnersOfParentSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": "2024-04-01",
+            "periodEnd": "2025-03-31",
+            "value": 2937459000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:ProfitLossAttributableToOwnersOfParentSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": "2025-04-01",
+            "periodEnd": "2026-03-31",
+            "value": 216023000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:ProfitLossAttributableToOwnersOfParentSummaryOfBusinessResults"
+          }
+        ],
+        "totalAssets": [
+          {
+            "periodStart": null,
+            "periodEnd": "2022-03-31",
+            "value": 28396327000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:TotalAssetsSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": null,
+            "periodEnd": "2023-03-31",
+            "value": 26256109000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:TotalAssetsSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": null,
+            "periodEnd": "2024-03-31",
+            "value": 30224447000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:TotalAssetsSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": null,
+            "periodEnd": "2025-03-31",
+            "value": 81419470000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:TotalAssetsSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": null,
+            "periodEnd": "2026-03-31",
+            "value": 82451076000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:TotalAssetsSummaryOfBusinessResults"
+          }
+        ],
+        "employees": [
+          {
+            "periodStart": null,
+            "periodEnd": "2022-03-31",
+            "value": 710,
+            "unit": "pure",
+            "element": "jpcrp_cor:NumberOfEmployees"
+          },
+          {
+            "periodStart": null,
+            "periodEnd": "2023-03-31",
+            "value": 755,
+            "unit": "pure",
+            "element": "jpcrp_cor:NumberOfEmployees"
+          },
+          {
+            "periodStart": null,
+            "periodEnd": "2024-03-31",
+            "value": 839,
+            "unit": "pure",
+            "element": "jpcrp_cor:NumberOfEmployees"
+          },
+          {
+            "periodStart": null,
+            "periodEnd": "2025-03-31",
+            "value": 997,
+            "unit": "pure",
+            "element": "jpcrp_cor:NumberOfEmployees"
+          },
+          {
+            "periodStart": null,
+            "periodEnd": "2026-03-31",
+            "value": 1135,
+            "unit": "pure",
+            "element": "jpcrp_cor:NumberOfEmployees"
+          }
+        ]
+      },
+      "retrievedAt": "2026-12-14",
+      "sourceRef": "src-edinet"
+    }
+  },
+  {
+    "companyId": "c-000074",
+    "nameJa": "デル・テクノロジーズ",
+    "nameEn": "Dell Technologies",
+    "aliases": [
+      "Dell"
+    ],
+    "headquartersCountry": "US",
+    "listingStatus": "listed",
+    "listings": [
+      {
+        "ticker": "DELL",
+        "market": "NYSE"
+      }
+    ],
+    "keywordsJa": [
+      "サーバー"
+    ],
+    "wikidata": {
+      "qid": "Q27500963",
+      "url": "https://www.wikidata.org/wiki/Q27500963",
+      "matchMethod": "ticker",
+      "labelJa": "デル・テクノロジーズ",
+      "labelEn": "Dell Technologies",
+      "descriptionJa": null,
+      "descriptionEn": "American multinational technology company",
+      "foundedYear": 2016,
+      "website": "http://www.delltechnologies.com/",
+      "lei": "549300TJB5YBRUPOG437",
+      "isin": "US24703L2025",
+      "headquartersCity": "ラウンドロック",
+      "headquartersCountry": "US",
+      "industriesJa": [
+        "情報技術"
+      ],
+      "productsJa": [
+        "ネットワーク機器",
+        "コンピューター・ハードウェア"
+      ],
+      "employees": null,
+      "financials": {
+        "revenue": null,
+        "operatingIncome": null,
+        "netIncome": null,
+        "totalAssets": null
+      },
+      "history": {
+        "revenue": [],
+        "operatingIncome": [],
+        "netIncome": [],
+        "totalAssets": [],
+        "employees": []
+      },
+      "retrievedAt": "2026-12-14",
+      "sourceRef": "src-wikidata"
+    },
+    "gleif": {
+      "lei": "549300TJB5YBRUPOG437",
+      "url": "https://search.gleif.org/#/record/549300TJB5YBRUPOG437",
+      "legalName": "Dell Technologies Inc.",
+      "legalCountry": "US",
+      "hqCountry": "US",
+      "hqCity": "Menlo Park",
+      "entityStatus": "ACTIVE",
+      "registrationStatus": "LAPSED",
+      "lastUpdate": "2023-08-04",
+      "directParent": {
+        "status": "exception",
+        "reason": "NON_CONSOLIDATING"
+      },
+      "ultimateParent": {
+        "status": "exception",
+        "reason": "NON_CONSOLIDATING"
+      },
+      "retrievedAt": "2026-12-14",
+      "sourceRef": "src-gleif"
+    },
+    "sec": null
+  },
+  {
+    "companyId": "c-000075",
+    "nameJa": "ヒューレット・パッカード エンタープライズ",
+    "nameEn": "Hewlett Packard Enterprise",
+    "aliases": [
+      "HPE"
+    ],
+    "headquartersCountry": "US",
+    "listingStatus": "listed",
+    "listings": [
+      {
+        "ticker": "HPE",
+        "market": "NYSE"
+      }
+    ],
+    "keywordsJa": [
+      "サーバー"
+    ],
+    "wikidata": {
+      "qid": "Q19923099",
+      "url": "https://www.wikidata.org/wiki/Q19923099",
+      "matchMethod": "ticker",
+      "labelJa": "ヒューレット・パッカード・エンタープライズ",
+      "labelEn": "Hewlett Packard Enterprise",
+      "descriptionJa": "アメリカのコンピュータ関連企業",
+      "descriptionEn": "American information technology company",
+      "foundedYear": 2015,
+      "website": "https://www.hpe.com/",
+      "lei": "549300BX44RGX6ANDV88",
+      "isin": "US42824C1099",
+      "headquartersCity": "スプリング",
+      "headquartersCountry": "US",
+      "industriesJa": [
+        "ソフトウェア産業",
+        "情報通信業",
+        "情報技術産業"
+      ],
+      "productsJa": [
+        "サーバーコンピュータ",
+        "ストレージエリアネットワーク",
+        "クラウドコンピューティング",
+        "ネットワークアタッチトストレージ",
+        "ネットワーク機器"
+      ],
+      "employees": {
+        "value": 60000,
+        "asOf": "2018-10-31"
+      },
+      "financials": {
+        "revenue": {
+          "value": 28496000000.0,
+          "currency": "USD",
+          "asOf": "2022-01-01"
+        },
+        "operatingIncome": {
+          "value": 782000000.0,
+          "currency": "USD",
+          "asOf": "2022-01-01"
+        },
+        "netIncome": {
+          "value": 868000000.0,
+          "currency": "USD",
+          "asOf": "2022-01-01"
+        },
+        "totalAssets": {
+          "value": 55493000000.0,
+          "currency": "USD",
+          "asOf": "2018-10-31"
+        }
+      },
+      "history": {
+        "revenue": [
+          {
+            "value": 57371000000.0,
+            "currency": "USD",
+            "asOf": "2013-01-01"
+          },
+          {
+            "value": 55123000000.0,
+            "currency": "USD",
+            "asOf": "2014-01-01"
+          },
+          {
+            "value": 52107000000.0,
+            "currency": "USD",
+            "asOf": "2015-01-01"
+          },
+          {
+            "value": 50123000000.0,
+            "currency": "USD",
+            "asOf": "2016-01-01"
+          },
+          {
+            "value": 28871000000.0,
+            "currency": "USD",
+            "asOf": "2017-01-01"
+          },
+          {
+            "value": 30852000000.0,
+            "currency": "USD",
+            "asOf": "2018-01-01"
+          },
+          {
+            "value": 29135000000.0,
+            "currency": "USD",
+            "asOf": "2019-01-01"
+          },
+          {
+            "value": 26982000000.0,
+            "currency": "USD",
+            "asOf": "2020-01-01"
+          },
+          {
+            "value": 27784000000.0,
+            "currency": "USD",
+            "asOf": "2021-01-01"
+          },
+          {
+            "value": 28496000000.0,
+            "currency": "USD",
+            "asOf": "2022-01-01"
+          }
+        ],
+        "operatingIncome": [
+          {
+            "value": 2952000000.0,
+            "currency": "USD",
+            "asOf": "2013-01-01"
+          },
+          {
+            "value": 2335000000.0,
+            "currency": "USD",
+            "asOf": "2014-01-01"
+          },
+          {
+            "value": 1523000000.0,
+            "currency": "USD",
+            "asOf": "2015-01-01"
+          },
+          {
+            "value": 4150000000.0,
+            "currency": "USD",
+            "asOf": "2016-01-01"
+          },
+          {
+            "value": 625000000.0,
+            "currency": "USD",
+            "asOf": "2017-01-01"
+          },
+          {
+            "value": 1858000000.0,
+            "currency": "USD",
+            "asOf": "2018-01-01"
+          },
+          {
+            "value": 1274000000.0,
+            "currency": "USD",
+            "asOf": "2019-01-01"
+          },
+          {
+            "value": -329000000.0,
+            "currency": "USD",
+            "asOf": "2020-01-01"
+          },
+          {
+            "value": 1132000000.0,
+            "currency": "USD",
+            "asOf": "2021-01-01"
+          },
+          {
+            "value": 782000000.0,
+            "currency": "USD",
+            "asOf": "2022-01-01"
+          }
+        ],
+        "netIncome": [
+          {
+            "value": 2051000000.0,
+            "currency": "USD",
+            "asOf": "2013-01-01"
+          },
+          {
+            "value": 1648000000.0,
+            "currency": "USD",
+            "asOf": "2014-01-01"
+          },
+          {
+            "value": 2461000000.0,
+            "currency": "USD",
+            "asOf": "2015-01-01"
+          },
+          {
+            "value": 3161000000.0,
+            "currency": "USD",
+            "asOf": "2016-01-01"
+          },
+          {
+            "value": 344000000.0,
+            "currency": "USD",
+            "asOf": "2017-01-01"
+          },
+          {
+            "value": 1908000000.0,
+            "currency": "USD",
+            "asOf": "2018-01-01"
+          },
+          {
+            "value": 1049000000.0,
+            "currency": "USD",
+            "asOf": "2019-01-01"
+          },
+          {
+            "value": -322000000.0,
+            "currency": "USD",
+            "asOf": "2020-01-01"
+          },
+          {
+            "value": 3427000000.0,
+            "currency": "USD",
+            "asOf": "2021-01-01"
+          },
+          {
+            "value": 868000000.0,
+            "currency": "USD",
+            "asOf": "2022-01-01"
+          }
+        ],
+        "totalAssets": [
+          {
+            "value": 64626000000.0,
+            "currency": "USD",
+            "asOf": "2014-10-31"
+          },
+          {
+            "value": 79862000000.0,
+            "currency": "USD",
+            "asOf": "2015-10-31"
+          },
+          {
+            "value": 79679000000.0,
+            "currency": "USD",
+            "asOf": "2016-01-01"
+          },
+          {
+            "value": 61406000000.0,
+            "currency": "USD",
+            "asOf": "2017-10-31"
+          },
+          {
+            "value": 55493000000.0,
+            "currency": "USD",
+            "asOf": "2018-10-31"
+          }
+        ],
+        "employees": [
+          {
+            "value": 195000,
+            "asOf": "2016-01-01"
+          },
+          {
+            "value": 60000,
+            "asOf": "2018-10-31"
+          }
+        ]
+      },
+      "retrievedAt": "2026-12-14",
+      "sourceRef": "src-wikidata"
+    },
+    "gleif": {
+      "lei": "549300BX44RGX6ANDV88",
+      "url": "https://search.gleif.org/#/record/549300BX44RGX6ANDV88",
+      "legalName": "HEWLETT PACKARD ENTERPRISE COMPANY",
+      "legalCountry": "US",
+      "hqCountry": "US",
+      "hqCity": "Houston",
+      "entityStatus": "ACTIVE",
+      "registrationStatus": "ISSUED",
+      "lastUpdate": "2026-04-03",
+      "directParent": {
+        "status": "exception",
+        "reason": "NATURAL_PERSONS"
+      },
+      "ultimateParent": {
+        "status": "exception",
+        "reason": "NATURAL_PERSONS"
+      },
+      "retrievedAt": "2026-12-14",
+      "sourceRef": "src-gleif"
+    },
+    "sec": null
+  },
+  {
+    "companyId": "c-000076",
+    "nameJa": "スーパー・マイクロ・コンピューター",
+    "nameEn": "Super Micro Computer",
+    "aliases": [
+      "Supermicro"
+    ],
+    "headquartersCountry": "US",
+    "listingStatus": "listed",
+    "listings": [
+      {
+        "ticker": "SMCI",
+        "market": "NASDAQ"
+      }
+    ],
+    "keywordsJa": [
+      "AIサーバー"
+    ],
+    "wikidata": {
+      "qid": "Q1817174",
+      "url": "https://www.wikidata.org/wiki/Q1817174",
+      "matchMethod": "ticker",
+      "labelJa": "スーパーマイクロ",
+      "labelEn": "Supermicro",
+      "descriptionJa": "企業",
+      "descriptionEn": "American manufacturer of computer servers and enterprise equipment",
+      "foundedYear": 1993,
+      "website": "https://www.supermicro.com/",
+      "lei": "54930022CZO1N2UGVW07",
+      "isin": "US86800U1043",
+      "headquartersCity": "サンノゼ",
+      "headquartersCountry": "US",
+      "industriesJa": [],
+      "productsJa": [
+        "サーバーコンピュータ",
+        "ソフトウェア",
+        "PCケース",
+        "コンピューター・ハードウェア"
+      ],
+      "employees": null,
+      "financials": {
+        "revenue": null,
+        "operatingIncome": null,
+        "netIncome": null,
+        "totalAssets": null
+      },
+      "history": {
+        "revenue": [],
+        "operatingIncome": [],
+        "netIncome": [],
+        "totalAssets": [],
+        "employees": []
+      },
+      "retrievedAt": "2026-12-14",
+      "sourceRef": "src-wikidata"
+    },
+    "gleif": {
+      "lei": "54930022CZO1N2UGVW07",
+      "url": "https://search.gleif.org/#/record/54930022CZO1N2UGVW07",
+      "legalName": "SUPER MICRO COMPUTER, INC.",
+      "legalCountry": "US",
+      "hqCountry": "US",
+      "hqCity": "San Jose",
+      "entityStatus": "ACTIVE",
+      "registrationStatus": "ISSUED",
+      "lastUpdate": "2026-01-21",
+      "directParent": {
+        "status": "exception",
+        "reason": "NON_CONSOLIDATING"
+      },
+      "ultimateParent": {
+        "status": "exception",
+        "reason": "NON_CONSOLIDATING"
+      },
+      "retrievedAt": "2026-12-14",
+      "sourceRef": "src-gleif"
+    },
+    "sec": null
+  },
+  {
+    "companyId": "c-000077",
+    "nameJa": "シスコシステムズ",
+    "nameEn": "Cisco Systems",
+    "aliases": [
+      "Cisco"
+    ],
+    "headquartersCountry": "US",
+    "listingStatus": "listed",
+    "listings": [
+      {
+        "ticker": "CSCO",
+        "market": "NASDAQ"
+      }
+    ],
+    "keywordsJa": [
+      "ネットワーク機器"
+    ],
+    "wikidata": {
+      "qid": "Q173395",
+      "url": "https://www.wikidata.org/wiki/Q173395",
+      "matchMethod": "ticker",
+      "labelJa": "シスコシステムズ",
+      "labelEn": "Cisco",
+      "descriptionJa": "アメリカのネットワーク機器メーカー",
+      "descriptionEn": "American multinational technology company",
+      "foundedYear": 2021,
+      "website": "https://www.cisco.com/",
+      "lei": "549300LKFJ962MZ46593",
+      "isin": "US17275R1023",
+      "headquartersCity": "サンノゼ",
+      "headquartersCountry": "US",
+      "industriesJa": [
+        "ネットワーク機器",
+        "電気通信産業"
+      ],
+      "productsJa": [
+        "ホームゲートウェイ",
+        "セットトップボックス",
+        "ケーブルモデム",
+        "ネットワーク機器",
+        "ソフトウェア"
+      ],
+      "employees": {
+        "value": 86200,
+        "asOf": "2025-07-26"
+      },
+      "financials": {
+        "revenue": {
+          "value": 56654000000.0,
+          "currency": "USD",
+          "asOf": "2025-01-01"
+        },
+        "operatingIncome": {
+          "value": 11760000000.0,
+          "currency": "USD",
+          "asOf": "2025-01-01"
+        },
+        "netIncome": {
+          "value": 10180000000.0,
+          "currency": "USD",
+          "asOf": "2025-01-01"
+        },
+        "totalAssets": {
+          "value": 122291000000.0,
+          "currency": "USD",
+          "asOf": "2025-07-26"
+        }
+      },
+      "history": {
+        "revenue": [
+          {
+            "value": 39540000000.0,
+            "currency": "USD",
+            "asOf": "2008-01-01"
+          },
+          {
+            "value": 36117000000.0,
+            "currency": "USD",
+            "asOf": "2009-01-01"
+          },
+          {
+            "value": 40040000000.0,
+            "currency": "USD",
+            "asOf": "2010-01-01"
+          },
+          {
+            "value": 43218000000.0,
+            "currency": "USD",
+            "asOf": "2011-07-30"
+          },
+          {
+            "value": 46061000000.0,
+            "currency": "USD",
+            "asOf": "2012-07-28"
+          },
+          {
+            "value": 48607000000.0,
+            "currency": "USD",
+            "asOf": "2013-07-27"
+          },
+          {
+            "value": 47142000000.0,
+            "currency": "USD",
+            "asOf": "2014-07-26"
+          },
+          {
+            "value": 49161000000.0,
+            "currency": "USD",
+            "asOf": "2015-07-25"
+          },
+          {
+            "value": 49247000000.0,
+            "currency": "USD",
+            "asOf": "2016-07-30"
+          },
+          {
+            "value": 48005000000.0,
+            "currency": "USD",
+            "asOf": "2017-07-29"
+          },
+          {
+            "value": 49330000000.0,
+            "currency": "USD",
+            "asOf": "2018-07-28"
+          },
+          {
+            "value": 51904000000.0,
+            "currency": "USD",
+            "asOf": "2019-07-27"
+          },
+          {
+            "value": 49301000000.0,
+            "currency": "USD",
+            "asOf": "2020-01-01"
+          },
+          {
+            "value": 49818000000.0,
+            "currency": "USD",
+            "asOf": "2021-07-31"
+          },
+          {
+            "value": 51557000000.0,
+            "currency": "USD",
+            "asOf": "2022-01-01"
+          },
+          {
+            "value": 56998000000.0,
+            "currency": "USD",
+            "asOf": "2023-01-01"
+          },
+          {
+            "value": 53803000000.0,
+            "currency": "USD",
+            "asOf": "2024-01-01"
+          },
+          {
+            "value": 56654000000.0,
+            "currency": "USD",
+            "asOf": "2025-01-01"
+          }
+        ],
+        "operatingIncome": [
+          {
+            "value": 9442000000.0,
+            "currency": "USD",
+            "asOf": "2008-01-01"
+          },
+          {
+            "value": 7322000000.0,
+            "currency": "USD",
+            "asOf": "2009-01-01"
+          },
+          {
+            "value": 9164000000.0,
+            "currency": "USD",
+            "asOf": "2010-01-01"
+          },
+          {
+            "value": 7674000000.0,
+            "currency": "USD",
+            "asOf": "2011-01-01"
+          },
+          {
+            "value": 10065000000.0,
+            "currency": "USD",
+            "asOf": "2012-01-01"
+          },
+          {
+            "value": 11196000000.0,
+            "currency": "USD",
+            "asOf": "2013-01-01"
+          },
+          {
+            "value": 9345000000.0,
+            "currency": "USD",
+            "asOf": "2014-01-01"
+          },
+          {
+            "value": 10770000000.0,
+            "currency": "USD",
+            "asOf": "2015-01-01"
+          },
+          {
+            "value": 12660000000.0,
+            "currency": "USD",
+            "asOf": "2016-01-01"
+          },
+          {
+            "value": 11973000000.0,
+            "currency": "USD",
+            "asOf": "2017-01-01"
+          },
+          {
+            "value": 12309000000.0,
+            "currency": "USD",
+            "asOf": "2018-01-01"
+          },
+          {
+            "value": 14219000000.0,
+            "currency": "USD",
+            "asOf": "2019-01-01"
+          },
+          {
+            "value": 13620000000.0,
+            "currency": "USD",
+            "asOf": "2020-01-01"
+          },
+          {
+            "value": 12833000000.0,
+            "currency": "USD",
+            "asOf": "2021-07-31"
+          },
+          {
+            "value": 13969000000.0,
+            "currency": "USD",
+            "asOf": "2022-01-01"
+          },
+          {
+            "value": 15031000000.0,
+            "currency": "USD",
+            "asOf": "2023-01-01"
+          },
+          {
+            "value": 12181000000.0,
+            "currency": "USD",
+            "asOf": "2024-01-01"
+          },
+          {
+            "value": 11760000000.0,
+            "currency": "USD",
+            "asOf": "2025-01-01"
+          }
+        ],
+        "netIncome": [
+          {
+            "value": 8052000000.0,
+            "currency": "USD",
+            "asOf": "2008-01-01"
+          },
+          {
+            "value": 6134000000.0,
+            "currency": "USD",
+            "asOf": "2009-01-01"
+          },
+          {
+            "value": 7767000000.0,
+            "currency": "USD",
+            "asOf": "2010-01-01"
+          },
+          {
+            "value": 6490000000.0,
+            "currency": "USD",
+            "asOf": "2011-01-01"
+          },
+          {
+            "value": 8041000000.0,
+            "currency": "USD",
+            "asOf": "2012-01-01"
+          },
+          {
+            "value": 9983000000.0,
+            "currency": "USD",
+            "asOf": "2013-01-01"
+          },
+          {
+            "value": 7853000000.0,
+            "currency": "USD",
+            "asOf": "2014-01-01"
+          },
+          {
+            "value": 8981000000.0,
+            "currency": "USD",
+            "asOf": "2015-01-01"
+          },
+          {
+            "value": 10739000000.0,
+            "currency": "USD",
+            "asOf": "2016-01-01"
+          },
+          {
+            "value": 9609000000.0,
+            "currency": "USD",
+            "asOf": "2017-01-01"
+          },
+          {
+            "value": 110000000.0,
+            "currency": "USD",
+            "asOf": "2018-01-01"
+          },
+          {
+            "value": 11621000000.0,
+            "currency": "USD",
+            "asOf": "2019-01-01"
+          },
+          {
+            "value": 11214000000.0,
+            "currency": "USD",
+            "asOf": "2020-01-01"
+          },
+          {
+            "value": 10591000000.0,
+            "currency": "USD",
+            "asOf": "2021-01-01"
+          },
+          {
+            "value": 11812000000.0,
+            "currency": "USD",
+            "asOf": "2022-01-01"
+          },
+          {
+            "value": 12613000000.0,
+            "currency": "USD",
+            "asOf": "2023-01-01"
+          },
+          {
+            "value": 10320000000.0,
+            "currency": "USD",
+            "asOf": "2024-01-01"
+          },
+          {
+            "value": 10180000000.0,
+            "currency": "USD",
+            "asOf": "2025-01-01"
+          }
+        ],
+        "totalAssets": [
+          {
+            "value": 87026000000.0,
+            "currency": "USD",
+            "asOf": "2011-07-30"
+          },
+          {
+            "value": 91697000000.0,
+            "currency": "USD",
+            "asOf": "2012-07-28"
+          },
+          {
+            "value": 101138000000.0,
+            "currency": "USD",
+            "asOf": "2013-07-27"
+          },
+          {
+            "value": 105070000000.0,
+            "currency": "USD",
+            "asOf": "2014-07-26"
+          },
+          {
+            "value": 113373000000.0,
+            "currency": "USD",
+            "asOf": "2015-07-25"
+          },
+          {
+            "value": 121652000000.0,
+            "currency": "USD",
+            "asOf": "2016-07-30"
+          },
+          {
+            "value": 129818000000.0,
+            "currency": "USD",
+            "asOf": "2017-07-29"
+          },
+          {
+            "value": 108784000000.0,
+            "currency": "USD",
+            "asOf": "2018-07-28"
+          },
+          {
+            "value": 97793000000.0,
+            "currency": "USD",
+            "asOf": "2019-07-27"
+          },
+          {
+            "value": 97497000000.0,
+            "currency": "USD",
+            "asOf": "2021-07-31"
+          },
+          {
+            "value": 122291000000.0,
+            "currency": "USD",
+            "asOf": "2025-07-26"
+          }
+        ],
+        "employees": [
+          {
+            "value": 75900,
+            "asOf": "2019-07-27"
+          },
+          {
+            "value": 77500,
+            "asOf": "2020-01-01"
+          },
+          {
+            "value": 79500,
+            "asOf": "2021-07-31"
+          },
+          {
+            "value": 86200,
+            "asOf": "2025-07-26"
+          }
+        ]
+      },
+      "retrievedAt": "2026-12-14",
+      "sourceRef": "src-wikidata"
+    },
+    "gleif": {
+      "lei": "549300LKFJ962MZ46593",
+      "url": "https://search.gleif.org/#/record/549300LKFJ962MZ46593",
+      "legalName": "CISCO SYSTEMS, INC.",
+      "legalCountry": "US",
+      "hqCountry": "US",
+      "hqCity": "WILMINGTON",
+      "entityStatus": "ACTIVE",
+      "registrationStatus": "ISSUED",
+      "lastUpdate": "2026-05-04",
+      "directParent": {
+        "status": "exception",
+        "reason": "NO_KNOWN_PERSON"
+      },
+      "ultimateParent": {
+        "status": "exception",
+        "reason": "NO_KNOWN_PERSON"
+      },
+      "retrievedAt": "2026-12-14",
+      "sourceRef": "src-gleif"
+    },
+    "sec": null
+  },
+  {
+    "companyId": "c-000078",
+    "nameJa": "アリスタネットワークス",
+    "nameEn": "Arista Networks",
+    "aliases": [
+      "Arista"
+    ],
+    "headquartersCountry": "US",
+    "listingStatus": "listed",
+    "listings": [
+      {
+        "ticker": "ANET",
+        "market": "NYSE"
+      }
+    ],
+    "keywordsJa": [
+      "ネットワーク機器"
+    ],
+    "wikidata": {
+      "qid": "Q2861324",
+      "url": "https://www.wikidata.org/wiki/Q2861324",
+      "matchMethod": "ticker",
+      "labelJa": "アリスタネットワークス",
+      "labelEn": "Arista Networks",
+      "descriptionJa": null,
+      "descriptionEn": "American technology company",
+      "foundedYear": 2004,
+      "website": "https://www.arista.com/",
+      "lei": "635400H1WKBLOQERUU95",
+      "isin": "US0404131064",
+      "headquartersCity": "サンタ・クララ",
+      "headquartersCountry": "US",
+      "industriesJa": [
+        "コンピューター・ネットワーク"
+      ],
+      "productsJa": [
+        "ネットワーク機器"
+      ],
+      "employees": null,
+      "financials": {
+        "revenue": null,
+        "operatingIncome": null,
+        "netIncome": null,
+        "totalAssets": null
+      },
+      "history": {
+        "revenue": [],
+        "operatingIncome": [],
+        "netIncome": [],
+        "totalAssets": [],
+        "employees": []
+      },
+      "retrievedAt": "2026-12-14",
+      "sourceRef": "src-wikidata"
+    },
+    "gleif": {
+      "lei": "635400H1WKBLOQERUU95",
+      "url": "https://search.gleif.org/#/record/635400H1WKBLOQERUU95",
+      "legalName": "Arista Networks, Inc",
+      "legalCountry": "US",
+      "hqCountry": "US",
+      "hqCity": "New Castle",
+      "entityStatus": "ACTIVE",
+      "registrationStatus": "ISSUED",
+      "lastUpdate": "2026-05-07",
+      "directParent": {
+        "status": "exception",
+        "reason": "NO_KNOWN_PERSON"
+      },
+      "ultimateParent": {
+        "status": "exception",
+        "reason": "NO_KNOWN_PERSON"
+      },
+      "retrievedAt": "2026-12-14",
+      "sourceRef": "src-gleif"
+    },
+    "sec": null
+  },
+  {
+    "companyId": "c-000079",
+    "nameJa": "富士通",
+    "nameEn": "Fujitsu",
+    "aliases": [
+      "Fujitsu Limited"
+    ],
+    "headquartersCountry": "JP",
+    "listingStatus": "listed",
+    "listings": [
+      {
+        "ticker": "6702",
+        "market": "東証プライム"
+      }
+    ],
+    "keywordsJa": [
+      "サーバー",
+      "ITサービス"
+    ],
+    "wikidata": {
+      "qid": "Q186394",
+      "url": "https://www.wikidata.org/wiki/Q186394",
+      "matchMethod": "ticker",
+      "labelJa": "富士通",
+      "labelEn": "Fujitsu",
+      "descriptionJa": "日本の電機メーカー",
+      "descriptionEn": "Japanese multinational information technology equipment and services company",
+      "foundedYear": 1935,
+      "website": "https://global.fujitsu",
+      "lei": "3538000246DHJLRTUZ24",
+      "isin": "JP3818000006",
+      "headquartersCity": "汐留シティセンター",
+      "headquartersCountry": "JP",
+      "industriesJa": [
+        "電子工業",
+        "電気通信産業"
+      ],
+      "productsJa": [
+        "ワークステーション",
+        "ポインティングデバイス",
+        "サーバ",
+        "カーオーディオ",
+        "スーパーコンピュータ"
+      ],
+      "employees": {
+        "value": 99000,
+        "asOf": "2026-01-01"
+      },
+      "financials": {
+        "revenue": {
+          "value": 1270000000.0,
+          "currency": "USD",
+          "asOf": "2018-01-01"
+        },
+        "operatingIncome": {
+          "value": 1015000000.0,
+          "currency": "USD",
+          "asOf": "2010-01-01"
+        },
+        "netIncome": {
+          "value": 1001000000.0,
+          "currency": "USD",
+          "asOf": "2010-01-01"
+        },
+        "totalAssets": null
+      },
+      "history": {
+        "revenue": [
+          {
+            "value": 50317000000.0,
+            "currency": "USD",
+            "asOf": "2010-01-01"
+          },
+          {
+            "value": 1270000000.0,
+            "currency": "USD",
+            "asOf": "2018-01-01"
+          }
+        ],
+        "operatingIncome": [
+          {
+            "value": 1015000000.0,
+            "currency": "USD",
+            "asOf": "2010-01-01"
+          }
+        ],
+        "netIncome": [
+          {
+            "value": 1001000000.0,
+            "currency": "USD",
+            "asOf": "2010-01-01"
+          }
+        ],
+        "totalAssets": [],
+        "employees": [
+          {
+            "value": 99000,
+            "asOf": "2026-01-01"
+          }
+        ]
+      },
+      "retrievedAt": "2026-12-14",
+      "sourceRef": "src-wikidata"
+    },
+    "gleif": {
+      "lei": "3538000246DHJLRTUZ24",
+      "url": "https://search.gleif.org/#/record/3538000246DHJLRTUZ24",
+      "legalName": "富士通株式会社",
+      "legalCountry": "JP",
+      "hqCountry": "JP",
+      "hqCity": "神奈川県 川崎市中原区",
+      "entityStatus": "ACTIVE",
+      "registrationStatus": "ISSUED",
+      "lastUpdate": "2026-08-21",
+      "directParent": {
+        "status": "exception",
+        "reason": "NON_CONSOLIDATING"
+      },
+      "ultimateParent": {
+        "status": "exception",
+        "reason": "NON_CONSOLIDATING"
+      },
+      "retrievedAt": "2026-12-14",
+      "sourceRef": "src-gleif"
+    },
+    "sec": null,
+    "edinet": {
+      "edinetCode": "E01766",
+      "docID": "S100YM3K",
+      "docTypeJa": "有価証券報告書",
+      "url": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YM3K,,",
+      "filerNameJa": "富士通株式会社",
+      "submitted": "2026-06-26",
+      "periodEnd": "2026-03-31",
+      "accountingStandard": "IFRS",
+      "basis": "consolidated",
+      "series": {
+        "revenue": [
+          {
+            "periodStart": "2021-04-01",
+            "periodEnd": "2022-03-31",
+            "value": 3586839000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:RevenueIFRSSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": "2022-04-01",
+            "periodEnd": "2023-03-31",
+            "value": 3713767000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:RevenueIFRSSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": "2023-04-01",
+            "periodEnd": "2024-03-31",
+            "value": 3476985000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:RevenueIFRSSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": "2024-04-01",
+            "periodEnd": "2025-03-31",
+            "value": 3550116000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:RevenueIFRSSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": "2025-04-01",
+            "periodEnd": "2026-03-31",
+            "value": 3502971000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:RevenueIFRSSummaryOfBusinessResults"
+          }
+        ],
+        "operatingIncome": [
+          {
+            "periodStart": "2024-04-01",
+            "periodEnd": "2025-03-31",
+            "value": 265089000000,
+            "unit": "JPY",
+            "element": "jpigp_cor:OperatingProfitLossIFRS"
+          },
+          {
+            "periodStart": "2025-04-01",
+            "periodEnd": "2026-03-31",
+            "value": 348329000000,
+            "unit": "JPY",
+            "element": "jpigp_cor:OperatingProfitLossIFRS"
+          }
+        ],
+        "netIncome": [
+          {
+            "periodStart": "2021-04-01",
+            "periodEnd": "2022-03-31",
+            "value": 182691000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:ProfitLossAttributableToOwnersOfParentIFRSSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": "2022-04-01",
+            "periodEnd": "2023-03-31",
+            "value": 215182000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:ProfitLossAttributableToOwnersOfParentIFRSSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": "2023-04-01",
+            "periodEnd": "2024-03-31",
+            "value": 254478000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:ProfitLossAttributableToOwnersOfParentIFRSSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": "2024-04-01",
+            "periodEnd": "2025-03-31",
+            "value": 219807000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:ProfitLossAttributableToOwnersOfParentIFRSSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": "2025-04-01",
+            "periodEnd": "2026-03-31",
+            "value": 449408000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:ProfitLossAttributableToOwnersOfParentIFRSSummaryOfBusinessResults"
+          }
+        ],
+        "totalAssets": [
+          {
+            "periodStart": null,
+            "periodEnd": "2022-03-31",
+            "value": 3331809000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:TotalAssetsIFRSSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": null,
+            "periodEnd": "2023-03-31",
+            "value": 3265579000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:TotalAssetsIFRSSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": null,
+            "periodEnd": "2024-03-31",
+            "value": 3514818000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:TotalAssetsIFRSSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": null,
+            "periodEnd": "2025-03-31",
+            "value": 3497808000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:TotalAssetsIFRSSummaryOfBusinessResults"
+          },
+          {
+            "periodStart": null,
+            "periodEnd": "2026-03-31",
+            "value": 3399745000000,
+            "unit": "JPY",
+            "element": "jpcrp_cor:TotalAssetsIFRSSummaryOfBusinessResults"
+          }
+        ],
+        "employees": [
+          {
+            "periodStart": null,
+            "periodEnd": "2022-03-31",
+            "value": 124216,
+            "unit": "pure",
+            "element": "jpcrp_cor:NumberOfEmployees"
+          },
+          {
+            "periodStart": null,
+            "periodEnd": "2023-03-31",
+            "value": 124055,
+            "unit": "pure",
+            "element": "jpcrp_cor:NumberOfEmployees"
+          },
+          {
+            "periodStart": null,
+            "periodEnd": "2024-03-31",
+            "value": 123527,
+            "unit": "pure",
+            "element": "jpcrp_cor:NumberOfEmployees"
+          },
+          {
+            "periodStart": null,
+            "periodEnd": "2025-03-31",
+            "value": 112743,
+            "unit": "pure",
+            "element": "jpcrp_cor:NumberOfEmployees"
+          },
+          {
+            "periodStart": null,
+            "periodEnd": "2026-03-31",
+            "value": 99203,
+            "unit": "pure",
+            "element": "jpcrp_cor:NumberOfEmployees"
+          }
+        ]
+      },
+      "retrievedAt": "2026-12-14",
+      "sourceRef": "src-edinet"
+    }
+  },
+  {
+    "companyId": "c-000080",
+    "nameJa": "ウエスタンデジタル",
+    "nameEn": "Western Digital",
+    "aliases": [
+      "WD"
+    ],
+    "headquartersCountry": "US",
+    "listingStatus": "listed",
+    "listings": [
+      {
+        "ticker": "WDC",
+        "market": "NASDAQ"
+      }
+    ],
+    "keywordsJa": [
+      "HDD",
+      "ストレージ"
+    ],
+    "wikidata": {
+      "qid": "Q738770",
+      "url": "https://www.wikidata.org/wiki/Q738770",
+      "matchMethod": "ticker",
+      "labelJa": "ウェスタン・デジタル",
+      "labelEn": "Western Digital",
+      "descriptionJa": "アメリカのストレージ製造企業",
+      "descriptionEn": "American computer storage corporation",
+      "foundedYear": 1970,
+      "website": "https://www.westerndigital.com",
+      "lei": "549300QQXOOYEF89IC56",
+      "isin": "US9581021055",
+      "headquartersCity": "サンノゼ",
+      "headquartersCountry": "US",
+      "industriesJa": [
+        "コンピュータ記憶機能"
+      ],
+      "productsJa": [
+        "磁気ディスク"
+      ],
+      "employees": null,
+      "financials": {
+        "revenue": null,
+        "operatingIncome": null,
+        "netIncome": null,
+        "totalAssets": null
+      },
+      "history": {
+        "revenue": [],
+        "operatingIncome": [],
+        "netIncome": [],
+        "totalAssets": [],
+        "employees": []
+      },
+      "retrievedAt": "2026-12-14",
+      "sourceRef": "src-wikidata"
+    },
+    "gleif": {
+      "lei": "549300QQXOOYEF89IC56",
+      "url": "https://search.gleif.org/#/record/549300QQXOOYEF89IC56",
+      "legalName": "WESTERN DIGITAL CORPORATION",
+      "legalCountry": "US",
+      "hqCountry": "US",
+      "hqCity": "WILMINGTON",
+      "entityStatus": "ACTIVE",
+      "registrationStatus": "LAPSED",
+      "lastUpdate": "2025-06-21",
+      "directParent": {
+        "status": "exception",
+        "reason": "NON_CONSOLIDATING"
+      },
+      "ultimateParent": {
+        "status": "exception",
+        "reason": "NON_CONSOLIDATING"
+      },
+      "retrievedAt": "2026-12-14",
+      "sourceRef": "src-gleif"
+    },
+    "sec": null
+  },
+  {
+    "companyId": "c-000081",
+    "nameJa": "シュナイダーエレクトリック",
+    "nameEn": "Schneider Electric",
+    "aliases": [
+      "Schneider Electric SE"
+    ],
+    "headquartersCountry": "FR",
+    "listingStatus": "listed",
+    "listings": [
+      {
+        "ticker": "SU",
+        "market": "ユーロネクスト・パリ"
+      }
+    ],
+    "keywordsJa": [
+      "電源設備",
+      "冷却"
+    ],
+    "wikidata": {
+      "qid": "Q49053",
+      "url": "https://www.wikidata.org/wiki/Q49053",
+      "matchMethod": "ticker",
+      "labelJa": "シュナイダーエレクトリック",
+      "labelEn": "Schneider Electric",
+      "descriptionJa": "フランスの重電機企業",
+      "descriptionEn": "France-based multinational corporation",
+      "foundedYear": 1836,
+      "website": "https://www.se.com",
+      "lei": "969500A1YF1XUYYXS284",
+      "isin": "FR0000121972",
+      "headquartersCity": "リュエイユ＝マルメゾン",
+      "headquartersCountry": "FR",
+      "industriesJa": [
+        "電気産業"
+      ],
+      "productsJa": [
+        "電気機器",
+        "ソフトウェア"
+      ],
+      "employees": {
+        "value": 166025,
+        "asOf": "2021-12-31"
+      },
+      "financials": {
+        "revenue": {
+          "value": 35902000000.0,
+          "currency": "EUR",
+          "asOf": "2023-01-01"
+        },
+        "operatingIncome": {
+          "value": 5933000000.0,
+          "currency": "EUR",
+          "asOf": "2023-01-01"
+        },
+        "netIncome": {
+          "value": 4003000000.0,
+          "currency": "EUR",
+          "asOf": "2023-01-01"
+        },
+        "totalAssets": {
+          "value": 54547000000.0,
+          "currency": "EUR",
+          "asOf": "2021-12-31"
+        }
+      },
+      "history": {
+        "revenue": [
+          {
+            "value": 9695500000.0,
+            "currency": "EUR",
+            "asOf": "2000-01-01"
+          },
+          {
+            "value": 9828200000.0,
+            "currency": "EUR",
+            "asOf": "2001-01-01"
+          },
+          {
+            "value": 9060500000.0,
+            "currency": "EUR",
+            "asOf": "2002-01-01"
+          },
+          {
+            "value": 8780300000.0,
+            "currency": "EUR",
+            "asOf": "2003-01-01"
+          },
+          {
+            "value": 10365300000.0,
+            "currency": "EUR",
+            "asOf": "2004-01-01"
+          },
+          {
+            "value": 11678800000.0,
+            "currency": "EUR",
+            "asOf": "2005-01-01"
+          },
+          {
+            "value": 13729700000.0,
+            "currency": "EUR",
+            "asOf": "2006-01-01"
+          },
+          {
+            "value": 17308600000.0,
+            "currency": "EUR",
+            "asOf": "2007-01-01"
+          },
+          {
+            "value": 18311000000.0,
+            "currency": "EUR",
+            "asOf": "2008-01-01"
+          },
+          {
+            "value": 15793000000.0,
+            "currency": "EUR",
+            "asOf": "2009-01-01"
+          },
+          {
+            "value": 19580000000.0,
+            "currency": "EUR",
+            "asOf": "2010-01-01"
+          },
+          {
+            "value": 22387000000.0,
+            "currency": "EUR",
+            "asOf": "2011-01-01"
+          },
+          {
+            "value": 23946000000.0,
+            "currency": "EUR",
+            "asOf": "2012-01-01"
+          },
+          {
+            "value": 23551000000.0,
+            "currency": "EUR",
+            "asOf": "2013-01-01"
+          },
+          {
+            "value": 24939000000.0,
+            "currency": "EUR",
+            "asOf": "2014-01-01"
+          },
+          {
+            "value": 26640000000.0,
+            "currency": "EUR",
+            "asOf": "2015-01-01"
+          },
+          {
+            "value": 24693000000.0,
+            "currency": "EUR",
+            "asOf": "2016-01-01"
+          },
+          {
+            "value": 24743000000.0,
+            "currency": "EUR",
+            "asOf": "2017-01-01"
+          },
+          {
+            "value": 25720000000.0,
+            "currency": "EUR",
+            "asOf": "2018-01-01"
+          },
+          {
+            "value": 27158000000.0,
+            "currency": "EUR",
+            "asOf": "2019-01-01"
+          },
+          {
+            "value": 25159000000.0,
+            "currency": "EUR",
+            "asOf": "2020-01-01"
+          },
+          {
+            "value": 28905000000.0,
+            "currency": "EUR",
+            "asOf": "2021-12-31"
+          },
+          {
+            "value": 34176000000.0,
+            "currency": "EUR",
+            "asOf": "2022-01-01"
+          },
+          {
+            "value": 35902000000.0,
+            "currency": "EUR",
+            "asOf": "2023-01-01"
+          }
+        ],
+        "operatingIncome": [
+          {
+            "value": 4331000000.0,
+            "currency": "EUR",
+            "asOf": "2021-12-31"
+          },
+          {
+            "value": 4933000000.0,
+            "currency": "EUR",
+            "asOf": "2022-01-01"
+          },
+          {
+            "value": 5933000000.0,
+            "currency": "EUR",
+            "asOf": "2023-01-01"
+          }
+        ],
+        "netIncome": [
+          {
+            "value": 625000000.0,
+            "currency": "EUR",
+            "asOf": "2000-01-01"
+          },
+          {
+            "value": -986400000.0,
+            "currency": "EUR",
+            "asOf": "2001-01-01"
+          },
+          {
+            "value": 422000000.0,
+            "currency": "EUR",
+            "asOf": "2002-01-01"
+          },
+          {
+            "value": 432800000.0,
+            "currency": "EUR",
+            "asOf": "2003-01-01"
+          },
+          {
+            "value": 564600000.0,
+            "currency": "EUR",
+            "asOf": "2004-01-01"
+          },
+          {
+            "value": 994300000.0,
+            "currency": "EUR",
+            "asOf": "2005-01-01"
+          },
+          {
+            "value": 1309400000.0,
+            "currency": "EUR",
+            "asOf": "2006-01-01"
+          },
+          {
+            "value": 1583100000.0,
+            "currency": "EUR",
+            "asOf": "2007-01-01"
+          },
+          {
+            "value": 1682000000.0,
+            "currency": "EUR",
+            "asOf": "2008-01-01"
+          },
+          {
+            "value": 852000000.0,
+            "currency": "EUR",
+            "asOf": "2009-01-01"
+          },
+          {
+            "value": 1720000000.0,
+            "currency": "EUR",
+            "asOf": "2010-01-01"
+          },
+          {
+            "value": 1820000000.0,
+            "currency": "EUR",
+            "asOf": "2011-01-01"
+          },
+          {
+            "value": 1840000000.0,
+            "currency": "EUR",
+            "asOf": "2012-01-01"
+          },
+          {
+            "value": 1888000000.0,
+            "currency": "EUR",
+            "asOf": "2013-01-01"
+          },
+          {
+            "value": 1941000000.0,
+            "currency": "EUR",
+            "asOf": "2014-01-01"
+          },
+          {
+            "value": 1407000000.0,
+            "currency": "EUR",
+            "asOf": "2015-01-01"
+          },
+          {
+            "value": 1750000000.0,
+            "currency": "EUR",
+            "asOf": "2016-01-01"
+          },
+          {
+            "value": 2150000000.0,
+            "currency": "EUR",
+            "asOf": "2017-01-01"
+          },
+          {
+            "value": 2334000000.0,
+            "currency": "EUR",
+            "asOf": "2018-01-01"
+          },
+          {
+            "value": 2413000000.0,
+            "currency": "EUR",
+            "asOf": "2019-01-01"
+          },
+          {
+            "value": 2126000000.0,
+            "currency": "EUR",
+            "asOf": "2020-01-01"
+          },
+          {
+            "value": 3204000000.0,
+            "currency": "EUR",
+            "asOf": "2021-12-31"
+          },
+          {
+            "value": 3477000000.0,
+            "currency": "EUR",
+            "asOf": "2022-01-01"
+          },
+          {
+            "value": 4003000000.0,
+            "currency": "EUR",
+            "asOf": "2023-01-01"
+          }
+        ],
+        "totalAssets": [
+          {
+            "value": 54547000000.0,
+            "currency": "EUR",
+            "asOf": "2021-12-31"
+          }
+        ],
+        "employees": [
+          {
+            "value": 155000,
+            "asOf": "2018-01-01"
+          },
+          {
+            "value": 166025,
+            "asOf": "2021-12-31"
+          }
+        ]
+      },
+      "retrievedAt": "2026-12-14",
+      "sourceRef": "src-wikidata"
+    },
+    "gleif": {
+      "lei": "969500A1YF1XUYYXS284",
+      "url": "https://search.gleif.org/#/record/969500A1YF1XUYYXS284",
+      "legalName": "SCHNEIDER ELECTRIC SE",
+      "legalCountry": "FR",
+      "hqCountry": "FR",
+      "hqCity": "Paris",
+      "entityStatus": "ACTIVE",
+      "registrationStatus": "ISSUED",
+      "lastUpdate": "2026-12-09",
+      "directParent": {
+        "status": "exception",
+        "reason": "NO_KNOWN_PERSON"
+      },
+      "ultimateParent": {
+        "status": "exception",
+        "reason": "NO_KNOWN_PERSON"
+      },
+      "retrievedAt": "2026-12-14",
+      "sourceRef": "src-gleif"
+    },
+    "sec": null
+  },
+  {
+    "companyId": "c-000082",
+    "nameJa": "バーティブ",
+    "nameEn": "Vertiv",
+    "aliases": [
+      "Vertiv Holdings"
+    ],
+    "headquartersCountry": "US",
+    "listingStatus": "listed",
+    "listings": [
+      {
+        "ticker": "VRT",
+        "market": "NYSE"
+      }
+    ],
+    "keywordsJa": [
+      "電源設備",
+      "冷却"
+    ],
+    "wikidata": {
+      "qid": "Q5370909",
+      "url": "https://www.wikidata.org/wiki/Q5370909",
+      "matchMethod": "ticker",
+      "labelJa": null,
+      "labelEn": "Vertiv",
+      "descriptionJa": null,
+      "descriptionEn": "Multinational provider of critical infrastructure and services for data centers, communication networks, and commercial and industrial environments",
+      "foundedYear": 1965,
+      "website": "https://www.vertiv.com/",
+      "lei": "549300KTTIRAOGXCRV69",
+      "isin": "US92537N1081",
+      "headquartersCity": "ウェスターヴィル",
+      "headquartersCountry": "US",
+      "industriesJa": [
+        "製造業",
+        "電気産業"
+      ],
+      "productsJa": [
+        "ITインフラストラクチャ",
+        "電気機器の冷却方式",
+        "電源管理"
+      ],
+      "employees": {
+        "value": 34000,
+        "asOf": "2025-12-01"
+      },
+      "financials": {
+        "revenue": {
+          "value": 10229900000.0,
+          "currency": "USD",
+          "asOf": "2025-01-01"
+        },
+        "operatingIncome": {
+          "value": 1896200000.0,
+          "currency": "USD",
+          "asOf": "2025-01-01"
+        },
+        "netIncome": {
+          "value": 1332800000.0,
+          "currency": "USD",
+          "asOf": "2025-01-01"
+        },
+        "totalAssets": null
+      },
+      "history": {
+        "revenue": [
+          {
+            "value": 4998100000.0,
+            "currency": "USD",
+            "asOf": "2021-01-01"
+          },
+          {
+            "value": 5691500000.0,
+            "currency": "USD",
+            "asOf": "2022-01-01"
+          },
+          {
+            "value": 6863200000.0,
+            "currency": "USD",
+            "asOf": "2023-01-01"
+          },
+          {
+            "value": 8011800000.0,
+            "currency": "USD",
+            "asOf": "2024-01-01"
+          },
+          {
+            "value": 10229900000.0,
+            "currency": "USD",
+            "asOf": "2025-01-01"
+          }
+        ],
+        "operatingIncome": [
+          {
+            "value": 273200000.0,
+            "currency": "USD",
+            "asOf": "2021-01-01"
+          },
+          {
+            "value": 227800000.0,
+            "currency": "USD",
+            "asOf": "2022-01-01"
+          },
+          {
+            "value": 916800000.0,
+            "currency": "USD",
+            "asOf": "2023-01-01"
+          },
+          {
+            "value": 1382000000.0,
+            "currency": "USD",
+            "asOf": "2024-01-01"
+          },
+          {
+            "value": 1896200000.0,
+            "currency": "USD",
+            "asOf": "2025-01-01"
+          }
+        ],
+        "netIncome": [
+          {
+            "value": 119600000.0,
+            "currency": "USD",
+            "asOf": "2021-01-01"
+          },
+          {
+            "value": 76600000.0,
+            "currency": "USD",
+            "asOf": "2022-01-01"
+          },
+          {
+            "value": 460200000.0,
+            "currency": "USD",
+            "asOf": "2023-01-01"
+          },
+          {
+            "value": 495800000.0,
+            "currency": "USD",
+            "asOf": "2024-01-01"
+          },
+          {
+            "value": 1332800000.0,
+            "currency": "USD",
+            "asOf": "2025-01-01"
+          }
+        ],
+        "totalAssets": [],
+        "employees": [
+          {
+            "value": 31000,
+            "asOf": "2024-12-01"
+          },
+          {
+            "value": 34000,
+            "asOf": "2025-12-01"
+          }
+        ]
+      },
+      "retrievedAt": "2026-12-14",
+      "sourceRef": "src-wikidata"
+    },
+    "gleif": {
+      "lei": "549300KTTIRAOGXCRV69",
+      "url": "https://search.gleif.org/#/record/549300KTTIRAOGXCRV69",
+      "legalName": "VERTIV HOLDINGS CO",
+      "legalCountry": "US",
+      "hqCountry": "US",
+      "hqCity": "NEW YORK",
+      "entityStatus": "ACTIVE",
+      "registrationStatus": "ISSUED",
+      "lastUpdate": "2026-12-08",
+      "directParent": {
+        "status": "exception",
+        "reason": "NON_CONSOLIDATING"
+      },
+      "ultimateParent": {
+        "status": "exception",
+        "reason": "NON_CONSOLIDATING"
+      },
+      "retrievedAt": "2026-12-14",
+      "sourceRef": "src-gleif"
+    },
+    "sec": null
+  }
+]

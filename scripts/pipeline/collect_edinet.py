@@ -31,7 +31,7 @@ JP_MARKETS = ("東証", "名証", "福証", "札証")
 FIRST_SCAN_DAYS = 400  # 初回に見る日数（決算期が1年の会社なら、最新の有価証券報告書が必ず入る）
 RESCAN_MARGIN_DAYS = 7  # 前回見た日の少し前から見直す（書類一覧は後から増えることがある）
 # 取り出し方を変えたら上げる（同じ書類でも取り出し直す）
-PARSER_VERSION = 2
+PARSER_VERSION = 3
 ANNUAL_DOC_TYPES = {"120": "有価証券報告書", "130": "訂正有価証券報告書"}
 
 XBRLI = "{http://www.xbrl.org/2003/instance}"
@@ -39,6 +39,7 @@ XSI_NIL = "{http://www.w3.org/2001/XMLSchema-instance}nil"
 
 # 取り出す項目。上から順に探し、最初に見つかった要素を使う（会計基準で名前が違う）
 SUMMARY = "jpcrp_cor"
+COMPANY = "*"  # 会社独自の項目（名前空間が標準の …_cor でないもの）
 METRICS: dict[str, list[tuple[str, str]]] = {
     "revenue": [
         (SUMMARY, "NetSalesSummaryOfBusinessResults"),
@@ -47,6 +48,13 @@ METRICS: dict[str, list[tuple[str, str]]] = {
         (SUMMARY, "OperatingRevenue1SummaryOfBusinessResults"),
         (SUMMARY, "OperatingRevenue2SummaryOfBusinessResults"),
         (SUMMARY, "NetSalesIFRSSummaryOfBusinessResults"),
+        # 会社が独自に作った「主要な経営指標等」の売上の項目（標準の項目が無いときだけ使う）。
+        # 例：トヨタ自動車「営業収益」、ソニーグループ「売上高及び金融ビジネス収入」
+        (COMPANY, "OperatingRevenuesIFRSKeyFinancialData"),
+        (COMPANY, "SalesAndFinancialServicesRevenueIFRSKeyFinancialData"),
+        (COMPANY, "RevenueIFRSKeyFinancialData"),
+        (COMPANY, "RevenuesIFRSKeyFinancialData"),
+        (COMPANY, "NetSalesIFRSKeyFinancialData"),
     ],
     "operatingIncome": [
         ("jppfs_cor", "OperatingIncome"),
@@ -136,7 +144,7 @@ def parse_xbrl(blob: bytes) -> dict:
     if len(inst) != 1:
         raise RuntimeError(f"XBRL の本体が見つかりません（{len(inst)}件）")
     root = ET.fromstring(z.read(inst[0]))
-    ns = {v: k for k, v in re.findall(r'xmlns:(\w+)="([^"]+)"', z.read(inst[0])[:20000].decode("utf-8", "ignore"))}
+    ns = {v: k for k, v in re.findall(r'xmlns:([\w.-]+)="([^"]+)"', z.read(inst[0])[:20000].decode("utf-8", "ignore"))}
 
     contexts = {}
     for c in root.iter(XBRLI + "context"):
@@ -184,7 +192,12 @@ def extract(x: dict) -> tuple[dict, dict]:
     for m, cands in METRICS.items():
         rows: dict[str, dict] = {}
         for prefix, name in sorted(cands, key=rank):
-            for cref, raw in x["facts"].get((prefix, name), {}).items():
+            if prefix == COMPANY:
+                pairs = [(k, v) for k, v in x["facts"].items() if k[1] == name and not k[0].endswith("_cor")]
+                found = [(f"{k[0]}", cref, raw) for k, v in pairs for cref, raw in v.items()]
+            else:
+                found = [(prefix, cref, raw) for cref, raw in x["facts"].get((prefix, name), {}).items()]
+            for prefix_used, cref, raw in found:
                 ctx = x["contexts"].get(cref)
                 base = cref.split("_")[0]
                 if not ctx or not CTX.fullmatch(base) or ctx["dims"] not in allowed_dims:
@@ -205,7 +218,7 @@ def extract(x: dict) -> tuple[dict, dict]:
                     "periodEnd": ctx["end"],
                     "value": int(value) if value.is_integer() else value,
                     "unit": unit,
-                    "element": f"{prefix}:{name}",
+                    "element": f"{prefix_used}:{name}",
                 }
         metrics[m] = [rows[k] for k in sorted(rows)]
     info = {

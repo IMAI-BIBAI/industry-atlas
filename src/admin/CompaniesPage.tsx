@@ -1,12 +1,11 @@
 // 企業管理：一覧・編集・追加・地図への配置・取得値の手動修正
 import { useEffect, useMemo, useState } from 'react';
 import { Link, useNavigate, useParams } from 'react-router-dom';
-import { Badge, Btn, Card, Field, Text, inputCls, useToast } from './ui';
+import { Badge, Btn, Card, Field, IndustryPicker, Text, inputCls, useAdminIndustry, useToast } from './ui';
 import { saveFile, todayIso, useFile, type MasterCompany, type MasterFile, type OverridesFile } from './api';
 import type { Company, Country, IndustryDetail, IndustryFields, IndustryLayout } from '../types/data';
 import { Flag } from '../components/common/Flag';
 
-const INDUSTRY = 'semiconductor'; // 今は半導体のみ。業界が増えたら選べるようにする
 
 // 手動修正できる取得値（取得し直しても、この修正が上に重なる）
 const OVERRIDABLE: { path: string; label: string; kind: 'text' | 'number' }[] = [
@@ -22,6 +21,7 @@ function getPath(obj: unknown, path: string): unknown {
 }
 
 export function CompaniesPage() {
+  const INDUSTRY = useAdminIndustry();
   const master = useFile<MasterFile>('master');
   const layout = useFile<IndustryLayout>(`layout/${INDUSTRY}`);
   const industry = useFile<IndustryDetail>(`industry/${INDUSTRY}`);
@@ -44,8 +44,9 @@ export function CompaniesPage() {
       title={`企業（${master.data?.companies.length ?? '…'}社）`}
       actions={
         <>
+          <IndustryPicker />
           <input value={q} onChange={(e) => setQ(e.target.value)} placeholder="名前・ID・証券コード" className={`${inputCls} !w-56`} />
-          <Btn kind="primary" onClick={() => nav('/admin/companies/new')}>
+          <Btn kind="primary" onClick={() => nav(`/admin/companies/new?industry=${INDUSTRY}`)}>
             ＋ 企業を追加
           </Btn>
         </>
@@ -68,7 +69,7 @@ export function CompaniesPage() {
             return (
               <tr key={c.companyId} className="border-b border-line-soft hover:bg-chip/50">
                 <td className="py-2 pr-3">
-                  <Link to={`/admin/companies/${c.companyId}`} className="flex items-center gap-2 group">
+                  <Link to={`/admin/companies/${c.companyId}?industry=${c.industryIds.includes(INDUSTRY) ? INDUSTRY : (c.industryIds[0] ?? INDUSTRY)}`} className="flex items-center gap-2 group">
                     <Flag code={c.headquartersCountry} />
                     <b className="group-hover:text-accent">{c.nameJa}</b>
                     <span className="text-muted text-xs">{c.nameEn}</span>
@@ -92,7 +93,7 @@ export function CompaniesPage() {
   );
 }
 
-const blank = (): MasterCompany => ({
+const blank = (INDUSTRY: string): MasterCompany => ({
   companyId: '',
   nameJa: '',
   nameEn: '',
@@ -109,6 +110,7 @@ const blank = (): MasterCompany => ({
 
 export function CompanyEditPage() {
   const { companyId = '' } = useParams();
+  const INDUSTRY = useAdminIndustry();
   const isNew = companyId === 'new';
   const master = useFile<MasterFile>('master');
   const layout = useFile<IndustryLayout>(`layout/${INDUSTRY}`);
@@ -129,7 +131,7 @@ export function CompanyEditPage() {
   useEffect(() => {
     if (!master.data || !layout.data || !fields.data || !overrides.data) return;
     const found = master.data.companies.find((x) => x.companyId === companyId);
-    setC(isNew ? blank() : found ? structuredClone(found) : null);
+    setC(isNew ? blank(INDUSTRY) : found ? structuredClone(found) : null);
     const p: Record<string, string> = {};
     for (const n of layout.data.nodes.filter((n) => n.companyId === companyId)) {
       const f = fields.data.fields.find((f) => f.groupId === n.groupId);
@@ -215,7 +217,7 @@ export function CompanyEditPage() {
       layout.reload();
       fields.reload();
       overrides.reload();
-      if (isNew) nav(`/admin/companies/${id}`, { replace: true });
+      if (isNew) nav(`/admin/companies/${id}?industry=${INDUSTRY}`, { replace: true });
     } catch (e) {
       toast(String((e as Error).message), 'error');
     } finally {

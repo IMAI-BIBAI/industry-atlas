@@ -1,0 +1,68 @@
+{
+  "industryId": "automotive",
+  "nameJa": "自動車",
+  "nameEn": "Automotive",
+  "titleJa": "世界の自動車業界地図",
+  "descriptionJa": "完成車メーカー・EV専業・部品・タイヤ・車載電池・車載半導体の事業分野ごとに、主要企業を配置した地図です。",
+  "relatedIndustryIds": [
+    "semiconductor",
+    "smartphone",
+    "renewable",
+    "steel"
+  ],
+  "marketSize": {
+    "value": null,
+    "currency": null,
+    "year": null,
+    "dataStatus": "not_acquired"
+  },
+  "growthRate": {
+    "value": null,
+    "year": null,
+    "dataStatus": "not_acquired"
+  },
+  "groups": [
+    {
+      "groupId": "oem",
+      "nameJa": "完成車メーカー",
+      "nameEn": "Automakers",
+      "color": "#2563eb",
+      "descriptionJa": "乗用車・商用車を設計・製造し、自社のブランドで販売する分野。"
+    },
+    {
+      "groupId": "ev",
+      "nameJa": "EV専業",
+      "nameEn": "EV Makers",
+      "color": "#16a34a",
+      "descriptionJa": "電気自動車（EV）を中心に作るメーカーの分野。"
+    },
+    {
+      "groupId": "parts",
+      "nameJa": "自動車部品",
+      "nameEn": "Auto Parts",
+      "color": "#0d9488",
+      "descriptionJa": "エンジン・電装品・変速機・車体部品などを完成車メーカーに納める分野。"
+    },
+    {
+      "groupId": "tire",
+      "nameJa": "タイヤ",
+      "nameEn": "Tires",
+      "color": "#d97706",
+      "descriptionJa": "乗用車・トラック向けのタイヤを製造する分野。"
+    },
+    {
+      "groupId": "battery",
+      "nameJa": "車載電池",
+      "nameEn": "EV Batteries",
+      "color": "#e11d48",
+      "descriptionJa": "EV・ハイブリッド車に積むリチウムイオン電池を作る分野。"
+    },
+    {
+      "groupId": "auto-semi",
+      "nameJa": "車載半導体",
+      "nameEn": "Automotive Semiconductors",
+      "color": "#9333ea",
+      "descriptionJa": "車の制御や電力変換に使う半導体を作る分野。"
+    }
+  ]
+}

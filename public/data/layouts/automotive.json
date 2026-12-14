@@ -1,0 +1,289 @@
+{
+  "industryId": "automotive",
+  "layoutVersion": "0.1",
+  "groups": [
+    {
+      "groupId": "oem",
+      "col": 0,
+      "row": 0,
+      "cols": 2
+    },
+    {
+      "groupId": "ev",
+      "col": 1,
+      "row": 0,
+      "cols": 2
+    },
+    {
+      "groupId": "parts",
+      "col": 2,
+      "row": 0,
+      "cols": 2
+    },
+    {
+      "groupId": "tire",
+      "col": 3,
+      "row": 0,
+      "cols": 2
+    },
+    {
+      "groupId": "battery",
+      "col": 0,
+      "row": 1,
+      "cols": 2
+    },
+    {
+      "groupId": "auto-semi",
+      "col": 1,
+      "row": 1,
+      "cols": 2
+    }
+  ],
+  "nodes": [
+    {
+      "nodeId": "n-auto-toyota",
+      "groupId": "oem",
+      "companyId": "c-000034",
+      "order": 1,
+      "locked": false
+    },
+    {
+      "nodeId": "n-auto-honda",
+      "groupId": "oem",
+      "companyId": "c-000035",
+      "order": 2,
+      "locked": false
+    },
+    {
+      "nodeId": "n-auto-nissan",
+      "groupId": "oem",
+      "companyId": "c-000036",
+      "order": 3,
+      "locked": false
+    },
+    {
+      "nodeId": "n-auto-suzuki",
+      "groupId": "oem",
+      "companyId": "c-000037",
+      "order": 4,
+      "locked": false
+    },
+    {
+      "nodeId": "n-auto-mazda",
+      "groupId": "oem",
+      "companyId": "c-000038",
+      "order": 5,
+      "locked": false
+    },
+    {
+      "nodeId": "n-auto-subaru",
+      "groupId": "oem",
+      "companyId": "c-000039",
+      "order": 6,
+      "locked": false
+    },
+    {
+      "nodeId": "n-auto-vw",
+      "groupId": "oem",
+      "companyId": "c-000040",
+      "order": 7,
+      "locked": false
+    },
+    {
+      "nodeId": "n-auto-mercedes",
+      "groupId": "oem",
+      "companyId": "c-000041",
+      "order": 8,
+      "locked": false
+    },
+    {
+      "nodeId": "n-auto-bmw",
+      "groupId": "oem",
+      "companyId": "c-000042",
+      "order": 9,
+      "locked": false
+    },
+    {
+      "nodeId": "n-auto-stellantis",
+      "groupId": "oem",
+      "companyId": "c-000043",
+      "order": 10,
+      "locked": false
+    },
+    {
+      "nodeId": "n-auto-gm",
+      "groupId": "oem",
+      "companyId": "c-000044",
+      "order": 11,
+      "locked": false
+    },
+    {
+      "nodeId": "n-auto-ford",
+      "groupId": "oem",
+      "companyId": "c-000045",
+      "order": 12,
+      "locked": false
+    },
+    {
+      "nodeId": "n-auto-hyundai",
+      "groupId": "oem",
+      "companyId": "c-000046",
+      "order": 13,
+      "locked": false
+    },
+    {
+      "nodeId": "n-auto-kia",
+      "groupId": "oem",
+      "companyId": "c-000047",
+      "order": 14,
+      "locked": false
+    },
+    {
+      "nodeId": "n-auto-tesla",
+      "groupId": "ev",
+      "companyId": "c-000048",
+      "order": 1,
+      "locked": false
+    },
+    {
+      "nodeId": "n-auto-rivian",
+      "groupId": "ev",
+      "companyId": "c-000050",
+      "order": 2,
+      "locked": false
+    },
+    {
+      "nodeId": "n-auto-byd",
+      "groupId": "ev",
+      "companyId": "c-000049",
+      "order": 3,
+      "locked": false
+    },
+    {
+      "nodeId": "n-auto-nio",
+      "groupId": "ev",
+      "companyId": "c-000051",
+      "order": 4,
+      "locked": false
+    },
+    {
+      "nodeId": "n-auto-denso",
+      "groupId": "parts",
+      "companyId": "c-000052",
+      "order": 1,
+      "locked": false
+    },
+    {
+      "nodeId": "n-auto-aisin",
+      "groupId": "parts",
+      "companyId": "c-000053",
+      "order": 2,
+      "locked": false
+    },
+    {
+      "nodeId": "n-auto-continental",
+      "groupId": "parts",
+      "companyId": "c-000054",
+      "order": 3,
+      "locked": false
+    },
+    {
+      "nodeId": "n-auto-magna",
+      "groupId": "parts",
+      "companyId": "c-000055",
+      "order": 4,
+      "locked": false
+    },
+    {
+      "nodeId": "n-auto-bridgestone",
+      "groupId": "tire",
+      "companyId": "c-000056",
+      "order": 1,
+      "locked": false
+    },
+    {
+      "nodeId": "n-auto-michelin",
+      "groupId": "tire",
+      "companyId": "c-000057",
+      "order": 2,
+      "locked": false
+    },
+    {
+      "nodeId": "n-auto-goodyear",
+      "groupId": "tire",
+      "companyId": "c-000058",
+      "order": 3,
+      "locked": false
+    },
+    {
+      "nodeId": "n-auto-srubber",
+      "groupId": "tire",
+      "companyId": "c-000059",
+      "order": 4,
+      "locked": false
+    },
+    {
+      "nodeId": "n-auto-continental",
+      "groupId": "tire",
+      "companyId": "c-000054",
+      "order": 5,
+      "locked": false
+    },
+    {
+      "nodeId": "n-auto-catl",
+      "groupId": "battery",
+      "companyId": "c-000060",
+      "order": 1,
+      "locked": false
+    },
+    {
+      "nodeId": "n-auto-byd",
+      "groupId": "battery",
+      "companyId": "c-000049",
+      "order": 2,
+      "locked": false
+    },
+    {
+      "nodeId": "n-auto-lges",
+      "groupId": "battery",
+      "companyId": "c-000061",
+      "order": 3,
+      "locked": false
+    },
+    {
+      "nodeId": "n-auto-sdi",
+      "groupId": "battery",
+      "companyId": "c-000063",
+      "order": 4,
+      "locked": false
+    },
+    {
+      "nodeId": "n-auto-panasonic",
+      "groupId": "battery",
+      "companyId": "c-000062",
+      "order": 5,
+      "locked": false
+    },
+    {
+      "nodeId": "n-auto-infineon",
+      "groupId": "auto-semi",
+      "companyId": "c-000012",
+      "order": 1,
+      "locked": false
+    },
+    {
+      "nodeId": "n-auto-nxp",
+      "groupId": "auto-semi",
+      "companyId": "c-000064",
+      "order": 2,
+      "locked": false
+    },
+    {
+      "nodeId": "n-auto-renesas",
+      "groupId": "auto-semi",
+      "companyId": "c-000013",
+      "order": 3,
+      "locked": false
+    }
+  ]
+}

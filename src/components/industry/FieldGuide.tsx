@@ -157,6 +157,8 @@ function FlowDiagram({
   activeId: string | null;
 }) {
   const byId = new Map(groups.map((g) => [g.groupId, g]));
+  // 工程ごとに「中身・矢印」の2列。工程の数は業界ごとに違う（最後の工程は少し広く）
+  const cols = flow.main.map((_, i) => (i === flow.main.length - 1 ? '1.5fr auto' : '1fr auto')).join(' ');
   const box = (id: string) => {
     const g = byId.get(id);
     if (!g) return null;
@@ -185,7 +187,7 @@ function FlowDiagram({
     <figure className="rounded-2xl bg-surface-2 border border-line p-4">
       <figcaption className="text-[15px] font-bold text-ink-2 mb-3">{flow.titleJa}</figcaption>
       {/* 主な流れ（左→右） */}
-      <div className="grid grid-cols-[1fr_auto_1fr_auto_1.5fr_auto_1fr] items-stretch gap-2">
+      <div className="grid items-stretch gap-2" style={{ gridTemplateColumns: `${cols} 1fr` }}>
         {flow.main.map((stage, i) => (
           <Stage key={i} label={flow.mainLabelsJa[i]}>
             <div className={stage.length > 1 ? 'grid grid-cols-1 gap-1.5' : 'flex flex-col justify-center h-full'}>{stage.map(box)}</div>
@@ -194,22 +196,30 @@ function FlowDiagram({
         <div className="flex flex-col">
           <span className="text-[12px] text-faint text-center mb-1.5">使われる先</span>
           <div className="flex-1 grid place-items-center rounded-lg border border-dashed border-line-strong bg-surface text-[13px] text-muted text-center px-2 leading-relaxed">
-            スマホ・PC
-            <br />
-            自動車
-            <br />
-            データセンター
+            {(flow.usedByJa ?? []).map((u, i) => (
+              <span key={u}>
+                {i > 0 && <br />}
+                {u}
+              </span>
+            ))}
           </div>
         </div>
       </div>
-      {/* 製造を支える分野（下から製造へ） */}
-      <div className="grid grid-cols-[1fr_auto_1fr_auto_1.5fr_auto_1fr] gap-2 mt-1.5">
-        <div className="col-start-5 text-center text-faint text-base leading-none">▲</div>
-      </div>
-      <div className="mt-1.5 rounded-xl border border-line bg-surface p-2.5">
-        <div className="text-[12px] text-faint mb-1.5">{flow.supportLabelJa}（材料・装置を製造工場へ供給）</div>
-        <div className="grid grid-cols-3 gap-2">{flow.support.map(box)}</div>
-      </div>
+      {/* 主な流れを支える分野（下から最後の工程へ） */}
+      {flow.support.length > 0 && (
+        <>
+          <div className="grid gap-2 mt-1.5" style={{ gridTemplateColumns: `${cols} 1fr` }}>
+            <div className="text-center text-faint text-base leading-none" style={{ gridColumnStart: flow.main.length * 2 - 1 }}>▲</div>
+          </div>
+          <div className="mt-1.5 rounded-xl border border-line bg-surface p-2.5">
+            <div className="text-[12px] text-faint mb-1.5">
+              {flow.supportLabelJa}
+              {flow.supportNoteJa && `（${flow.supportNoteJa}）`}
+            </div>
+            <div className="grid gap-2" style={{ gridTemplateColumns: `repeat(${Math.min(flow.support.length, 3)}, minmax(0,1fr))` }}>{flow.support.map(box)}</div>
+          </div>
+        </>
+      )}
       <p className="mt-3 text-[13px] text-muted leading-relaxed">{flow.endJa}</p>
     </figure>
   );

@@ -1,0 +1,205 @@
+{
+  "industryId": "smartphone",
+  "layoutVersion": "0.1",
+  "groups": [
+    {
+      "groupId": "maker",
+      "col": 0,
+      "row": 0,
+      "cols": 2
+    },
+    {
+      "groupId": "os",
+      "col": 1,
+      "row": 0,
+      "cols": 2
+    },
+    {
+      "groupId": "chip",
+      "col": 2,
+      "row": 0,
+      "cols": 2
+    },
+    {
+      "groupId": "components",
+      "col": 3,
+      "row": 0,
+      "cols": 2
+    },
+    {
+      "groupId": "display",
+      "col": 0,
+      "row": 1,
+      "cols": 2
+    },
+    {
+      "groupId": "ems",
+      "col": 1,
+      "row": 1,
+      "cols": 2
+    }
+  ],
+  "nodes": [
+    {
+      "nodeId": "n-smar-apple",
+      "groupId": "maker",
+      "companyId": "c-000100",
+      "order": 1,
+      "locked": false
+    },
+    {
+      "nodeId": "n-smar-samsung",
+      "groupId": "maker",
+      "companyId": "c-000011",
+      "order": 2,
+      "locked": false
+    },
+    {
+      "nodeId": "n-smar-xiaomi",
+      "groupId": "maker",
+      "companyId": "c-000101",
+      "order": 3,
+      "locked": false
+    },
+    {
+      "nodeId": "n-smar-huawei",
+      "groupId": "maker",
+      "companyId": "c-000102",
+      "order": 4,
+      "locked": false
+    },
+    {
+      "nodeId": "n-smar-transsion",
+      "groupId": "maker",
+      "companyId": "c-000103",
+      "order": 5,
+      "locked": false
+    },
+    {
+      "nodeId": "n-smar-sony",
+      "groupId": "maker",
+      "companyId": "c-000084",
+      "order": 6,
+      "locked": false
+    },
+    {
+      "nodeId": "n-smar-alphabet",
+      "groupId": "os",
+      "companyId": "c-000067",
+      "order": 1,
+      "locked": false
+    },
+    {
+      "nodeId": "n-smar-apple",
+      "groupId": "os",
+      "companyId": "c-000100",
+      "order": 2,
+      "locked": false
+    },
+    {
+      "nodeId": "n-smar-qualcomm",
+      "groupId": "chip",
+      "companyId": "c-000003",
+      "order": 1,
+      "locked": false
+    },
+    {
+      "nodeId": "n-smar-mediatek",
+      "groupId": "chip",
+      "companyId": "c-000005",
+      "order": 2,
+      "locked": false
+    },
+    {
+      "nodeId": "n-smar-arm",
+      "groupId": "chip",
+      "companyId": "c-000033",
+      "order": 3,
+      "locked": false
+    },
+    {
+      "nodeId": "n-smar-tsmc",
+      "groupId": "chip",
+      "companyId": "c-000006",
+      "order": 4,
+      "locked": false
+    },
+    {
+      "nodeId": "n-smar-murata",
+      "groupId": "components",
+      "companyId": "c-000104",
+      "order": 1,
+      "locked": false
+    },
+    {
+      "nodeId": "n-smar-tdk",
+      "groupId": "components",
+      "companyId": "c-000105",
+      "order": 2,
+      "locked": false
+    },
+    {
+      "nodeId": "n-smar-sony",
+      "groupId": "components",
+      "companyId": "c-000084",
+      "order": 3,
+      "locked": false
+    },
+    {
+      "nodeId": "n-smar-semco",
+      "groupId": "components",
+      "companyId": "c-000106",
+      "order": 4,
+      "locked": false
+    },
+    {
+      "nodeId": "n-smar-corning",
+      "groupId": "components",
+      "companyId": "c-000107",
+      "order": 5,
+      "locked": false
+    },
+    {
+      "nodeId": "n-smar-samsung",
+      "groupId": "display",
+      "companyId": "c-000011",
+      "order": 1,
+      "locked": false
+    },
+    {
+      "nodeId": "n-smar-lgd",
+      "groupId": "display",
+      "companyId": "c-000108",
+      "order": 2,
+      "locked": false
+    },
+    {
+      "nodeId": "n-smar-boe",
+      "groupId": "display",
+      "companyId": "c-000109",
+      "order": 3,
+      "locked": false
+    },
+    {
+      "nodeId": "n-smar-foxconn",
+      "groupId": "ems",
+      "companyId": "c-000110",
+      "order": 1,
+      "locked": false
+    },
+    {
+      "nodeId": "n-smar-pegatron",
+      "groupId": "ems",
+      "companyId": "c-000111",
+      "order": 2,
+      "locked": false
+    },
+    {
+      "nodeId": "n-smar-luxshare",
+      "groupId": "ems",
+      "companyId": "c-000112",
+      "order": 3,
+      "locked": false
+    }
+  ]
+}

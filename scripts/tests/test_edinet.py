@@ -33,7 +33,8 @@ def doc(body: str, standard: str = "Japan GAAP", consolidated: str = "true", con
  xmlns:jpdei_cor="http://disclosure.edinet-fsa.go.jp/taxonomy/jpdei/2013-08-31/jpdei_cor"
  xmlns:jpcrp_cor="http://disclosure.edinet-fsa.go.jp/taxonomy/jpcrp/2025-11-01/jpcrp_cor"
  xmlns:jppfs_cor="http://disclosure.edinet-fsa.go.jp/taxonomy/jppfs/2025-11-01/jppfs_cor"
- xmlns:jpigp_cor="http://disclosure.edinet-fsa.go.jp/taxonomy/jpigp/2025-11-01/jpigp_cor">
+ xmlns:jpigp_cor="http://disclosure.edinet-fsa.go.jp/taxonomy/jpigp/2025-11-01/jpigp_cor"
+ xmlns:jpcrp030000-asr_E0-000="http://disclosure.edinet-fsa.go.jp/jpcrp030000/asr/001/E0-000/2026-03-31/01/2026-06-20">
 {ctx("FilingDateInstant", None, "2026-06-20")}
 {ctx("CurrentYearDuration", "2025-04-01", "2026-03-31")}
 {ctx("Prior1YearDuration", "2024-04-01", "2025-03-31")}
@@ -105,6 +106,14 @@ class ExtractTest(unittest.TestCase):
         ])
         m, _ = self.run_extract(doc(body, contexts=extra))
         self.assertEqual([r["value"] for r in m["revenue"]], [80])
+
+    def test_company_specific_revenue_is_fallback_only(self):
+        own = "jpcrp030000-asr_E0-000:OperatingRevenuesIFRSKeyFinancialData"
+        m, _ = self.run_extract(doc(fact(own, "CurrentYearDuration", "500"), standard="IFRS"))
+        self.assertEqual((m["revenue"][0]["value"], m["revenue"][0]["element"]), (500, own))
+        both = fact(own, "CurrentYearDuration", "500") + fact("jpcrp_cor:RevenueIFRSSummaryOfBusinessResults", "CurrentYearDuration", "400")
+        m, _ = self.run_extract(doc(both, standard="IFRS"))
+        self.assertEqual(m["revenue"][0]["value"], 400)  # 標準の項目があれば、そちらを使う
 
     def test_latest_doc_prefers_newest_period_and_correction(self):
         docs = [
